@@ -37,27 +37,27 @@ leaderboard below is regenerated on each evaluation run, and every run is archiv
 ## Leaderboard
 
 <!-- BENCHMAXX:BEGIN -->
-**Snapshot: 2026-10-17** · **340** callable text models evaluated (296 GI-qualified) · Industry Generational Velocity **+0.45 generations/year**
+**Snapshot: 2026-12-19** · **307** callable text models evaluated (263 GI-qualified) · Industry Generational Velocity **+0.41 generations/year**
 
 #### Track A: Generation Index (GI), Top 10
 
 | Rank | Model | Vendor | GI | NL |
 | --: | :-- | :-- | --: | --: |
-| 🥇 1 | Pareto 26.9 | unbiased | `26.9` | 11 |
-| 🥈 2 | GPT-6.1 Sol | OpenAI | `6.1` | 11 |
-| 🥈 2 | GPT-6.1 Sol Pro | OpenAI | `6.1` | 15 |
-| 4 | GPT-6 Astra | OpenAI | `6` | 11 |
-| 4 | GPT-6 Astra Pro | OpenAI | `6` | 15 |
-| 4 | GPT-6 Luna | OpenAI | `6` | 10 |
-| 4 | GPT-6 Luna Pro | OpenAI | `6` | 14 |
-| 4 | GPT-6 Sol | OpenAI | `6` | 9 |
-| 4 | GPT-6 Sol Pro | OpenAI | `6` | 13 |
-| 10 | GPT-5.6 Luna | OpenAI | `5.6` | 12 |
-| 10 | GPT-5.6 Luna Pro | OpenAI | `5.6` | 16 |
-| 10 | GPT-5.6 Sol | OpenAI | `5.6` | 11 |
-| 10 | GPT-5.6 Sol Pro | OpenAI | `5.6` | 15 |
-| 10 | GPT-5.6 Terra | OpenAI | `5.6` | 13 |
-| 10 | GPT-5.6 Terra Pro | OpenAI | `5.6` | 17 |
+| 🥇 1 | GPT-6.3 Astra | OpenAI | `6.3` | 13 |
+| 🥈 2 | GPT-6.2 Astra | OpenAI | `6.2` | 13 |
+| 🥈 2 | GPT-6.2 Astra Pro | OpenAI | `6.2` | 17 |
+| 🥈 2 | GPT-6.2 Sol | OpenAI | `6.2` | 11 |
+| 🥈 2 | GPT-6.2 Sol Pro | OpenAI | `6.2` | 15 |
+| 6 | GPT-6.1 Sol | OpenAI | `6.1` | 11 |
+| 6 | GPT-6.1 Sol Pro | OpenAI | `6.1` | 15 |
+| 6 | GPT-6.1 Terra | OpenAI | `6.1` | 13 |
+| 6 | GPT-6.1 Terra Pro | OpenAI | `6.1` | 17 |
+| 10 | GPT-6 Astra | OpenAI | `6` | 11 |
+| 10 | GPT-6 Astra Pro | OpenAI | `6` | 15 |
+| 10 | GPT-6 Luna | OpenAI | `6` | 10 |
+| 10 | GPT-6 Luna Pro | OpenAI | `6` | 14 |
+| 10 | GPT-6 Sol | OpenAI | `6` | 9 |
+| 10 | GPT-6 Sol Pro | OpenAI | `6` | 13 |
 
 #### Track B: Nomenclature Length (NL), Top 10
 
@@ -66,16 +66,13 @@ leaderboard below is regenerated on each evaluation run, and every run is archiv
 | 🥇 1 | Gemini 3.1 Pro Preview Custom Tools | Google | 35 | `3.1` |
 | 🥈 2 | Gemini 3.1 Flash Lite Preview | Google | 29 | `3.1` |
 | 🥈 2 | Qwen3 235B A22B Instruct 2507 | Qwen | 29 | `3` |
-| 🥈 2 | Qwen3 235B A22B Thinking 2507 | Qwen | 29 | `3` |
-| 5 | DeepSeek V4 Flash Vision Exp | DeepSeek | 28 | `4` |
-| 5 | Gemini 2.5 Pro Preview 06-05 | Google | 28 | `2.5` |
-| 5 | Qwen3 Coder 30B A3B Instruct | Qwen | 28 | `3` |
-| 8 | GPT-3.5 Turbo (older v0613) | OpenAI | 27 | `3.5` |
-| 8 | Nemotron 3.5 Content Safety | NVIDIA | 27 | `3.5` |
-| 8 | Qwen3 30B A3B Instruct 2507 | Qwen | 27 | `3` |
-| 8 | Qwen3 Next 80B A3B Instruct | Qwen | 27 | `3` |
-| 8 | Qwen3 Next 80B A3B Thinking | Qwen | 27 | `3` |
-| 8 | Qwen3 VL 235B A22B Instruct | Qwen | 27 | `3` |
+| 4 | DeepSeek V4 Flash Vision Exp | DeepSeek | 28 | `4` |
+| 4 | Qwen3 Coder 30B A3B Instruct | Qwen | 28 | `3` |
+| 6 | Qwen3 30B A3B Instruct 2507 | Qwen | 27 | `3` |
+| 6 | Qwen3 Next 80B A3B Instruct | Qwen | 27 | `3` |
+| 6 | Qwen3 VL 235B A22B Instruct | Qwen | 27 | `3` |
+| 9 | Qwen2.5 Coder 32B Instruct | Qwen | 26 | `2.5` |
+| 10 | Qwen3 VL 30B A3B Instruct | Qwen | 25 | `3` |
 
 Complete rankings of all models: [`results/LEADERBOARD.md`](results/LEADERBOARD.md)
 <!-- BENCHMAXX:END -->
@@ -89,7 +86,28 @@ Complete rankings of all models: [`results/LEADERBOARD.md`](results/LEADERBOARD.
   <img src="results/figures/gi_vs_nl.svg" alt="Figure 2: Generation Index vs. Nomenclature Length" width="49%">
 </p>
 
-## Key Findings (inaugural run, 2026-10-10)
+## Highlights (2026-12-19)
+
+1. **The winning score fell from 26.9 to 6.3.** With *Pareto 26.9* absent from this catalogue,
+   *GPT-6.3 Astra* wins Track A. Four GPT-6.2 models share second place. With six models tied
+   for tenth, the top ten has **15 entries**, all from OpenAI.
+2. **Last place wins a prize.** Tencent's *Hy4* ranks **307th** on name length. Four generations
+   in three characters give it the highest Nomenclatural Efficiency at **1.33 generations per character**.
+3. **A long name with staying power.** *Gemini 3.1 Pro Preview Custom Tools* wins Track B for
+   the third snapshot running at **35 characters**. Drop the trailing ` Tools` and it would
+   tie both runners-up at 29.
+4. **The periodic table needs version numbers too.** *Gemini 4 Neon* and *Gemini Helium* tie
+   for 162nd on Track B at 13 characters each. Neon scores 4 on Track A. Helium has no
+   generation number and sits that one out.
+
+Comparing the [October 17](data/snapshots/2026-10-17.json) and [December 19](data/snapshots/2026-12-19.json)
+snapshots by model ID, **53 models entered and 86 left** the leaderboard, taking the total from
+340 to 307. Two of the 86 still appear in the catalogue but have no live endpoints. Protocol v1.0 is unchanged.
+
+<details>
+<summary>Previous findings (2026-10-10 to 2026-10-17)</summary>
+
+### Key Findings (inaugural run, 2026-10-10)
 
 1. **Calendar versioning wins.** *Pareto 26.10 Preview* takes Track A with a GI of 26.1, about
    **4.3×** the runner-up (*GPT-6.1 Sol*, GI 6.1). It gets there by naming itself after the year
@@ -108,7 +126,7 @@ Complete rankings of all models: [`results/LEADERBOARD.md`](results/LEADERBOARD.
 7. **Conscientious objectors.** 40 of 332 models (12%) carry no generation number. Cohere and
    Perplexity have 0% GI coverage.
 
-## Update: 2026-10-17
+### Update: 2026-10-17
 
 1. **The decimal trap, reversed.** *Pareto 26.10 Preview* was delisted and replaced by
    *Pareto 26.9*. Under the Decimal Interpretation Principle, going from 26.10 to 26.9 is an
@@ -122,11 +140,13 @@ Complete rankings of all models: [`results/LEADERBOARD.md`](results/LEADERBOARD.
 5. **Population:** 340 callable models (+14 new, −6 delisted, including *Claude Sonnet 4*).
    All 14 new names parsed under protocol v1.0 without any rule changes.
 
+</details>
+
 ## Methodology at a Glance
 
 ```
 OpenRouter /models ──► exclude aliases, routers,      ──► collapse :free / :batch ──► verify ≥1 live
-   (458 slugs)          non-text output (−40)               variants (332 models)       endpoint
+   (477 slugs)          non-text output (−55)               variants (313 models)       endpoint (307 pass)
                                                                                             │
                      ┌──────────────────────────────────────────────────────────────────────┘
                      ▼
@@ -148,6 +168,7 @@ You need Python 3.10 or newer. There are no dependencies to install.
 
 ```bash
 git clone https://github.com/shuiyue-cmyk/benchmaxx.git
+cd benchmaxx
 ```
 
 ```bash
@@ -163,10 +184,10 @@ This fetches a fresh snapshot, verifies callability, and writes:
 | `results/latest.csv` / `latest.json` | Per-model scores and ranks |
 | `results/figures/*.svg` | Figures (adapt to light/dark mode) |
 
-To re-score an archived snapshot exactly:
+Replay this snapshot offline in `build/replay` without overwriting the current results or READMEs.
 
 ```bash
-python -m benchmaxx --snapshot data/snapshots/2026-10-10.json
+python -m benchmaxx --snapshot data/snapshots/2026-12-19.json --out build/replay --no-readme
 ```
 
 To run the conformance tests:

@@ -24,7 +24,7 @@
 </style>
 <rect class="bg" width="760" height="440" rx="6"/>
 <text class="title" x="64" y="24">Figure 2. Generation Index vs. Nomenclature Length</text>
-<text class="subtitle" x="64" y="40">n = 296 models. Highlighted: longest name and highest Nomenclatural Efficiency</text>
+<text class="subtitle" x="64" y="40">n = 263 models. Highlighted: longest name and highest Nomenclatural Efficiency</text>
 <line class="grid" x1="64" x2="736" y1="384.0" y2="384.0"/>
 <text class="tick" x="56" y="388.0" text-anchor="end">0</text>
 <line class="grid" x1="64" x2="736" y1="301.0" y2="301.0"/>
@@ -48,7 +48,14 @@
 <line class="axis" x1="64" x2="736" y1="384" y2="384"/>
 <text class="axis-label" x="400.0" y="428" text-anchor="middle">Nomenclature Length (NL, characters)</text>
 <text class="axis-label" transform="translate(16 218.0) rotate(-90)" text-anchor="middle">Generation Index (GI)</text>
+<circle class="pt" cx="282.4" cy="122.6" r="3.2"><title>GPT-6.3 Astra (NE 0.485)</title></circle>
+<circle class="pt" cx="349.6" cy="126.7" r="3.2"><title>GPT-6.2 Astra Pro (NE 0.365)</title></circle>
+<circle class="pt" cx="316.0" cy="126.7" r="3.2"><title>GPT-6.2 Sol Pro (NE 0.413)</title></circle>
+<circle class="pt" cx="282.4" cy="126.7" r="3.2"><title>GPT-6.2 Astra (NE 0.477)</title></circle>
+<circle class="pt" cx="248.8" cy="126.7" r="3.2"><title>GPT-6.2 Sol (NE 0.564)</title></circle>
+<circle class="pt" cx="349.6" cy="130.9" r="3.2"><title>GPT-6.1 Terra Pro (NE 0.359)</title></circle>
 <circle class="pt" cx="316.0" cy="130.9" r="3.2"><title>GPT-6.1 Sol Pro (NE 0.407)</title></circle>
+<circle class="pt" cx="282.4" cy="130.9" r="3.2"><title>GPT-6.1 Terra (NE 0.469)</title></circle>
 <circle class="pt" cx="248.8" cy="130.9" r="3.2"><title>GPT-6.1 Sol (NE 0.554)</title></circle>
 <circle class="pt" cx="316.0" cy="135.0" r="3.2"><title>GPT-6 Astra Pro (NE 0.400)</title></circle>
 <circle class="pt" cx="299.2" cy="135.0" r="3.2"><title>GPT-6 Luna Pro (NE 0.429)</title></circle>
@@ -62,6 +69,7 @@
 <circle class="pt" cx="282.4" cy="151.6" r="3.2"><title>GPT-5.6 Terra (NE 0.431)</title></circle>
 <circle class="pt" cx="265.6" cy="151.6" r="3.2"><title>GPT-5.6 Luna (NE 0.467)</title></circle>
 <circle class="pt" cx="248.8" cy="151.6" r="3.2"><title>GPT-5.6 Sol (NE 0.509)</title></circle>
+<circle class="pt" cx="450.4" cy="155.8" r="3.2"><title>ERNIE-5.5-Flash-Preview (NE 0.239)</title></circle>
 <circle class="pt" cx="349.6" cy="155.8" r="3.2"><title>Claude Sonnet 5.5 (NE 0.324)</title></circle>
 <circle class="pt" cx="332.8" cy="155.8" r="3.2"><title>Claude Haiku 5.5 (NE 0.344)</title></circle>
 <circle class="pt" cx="316.0" cy="155.8" r="3.2"><title>Claude Opus 5.5 (NE 0.367)</title></circle>
@@ -71,13 +79,15 @@
 <circle class="pt" cx="265.6" cy="159.9" r="3.2"><title>GPT-5.4 Nano (NE 0.450)</title></circle>
 <circle class="pt" cx="248.8" cy="159.9" r="3.2"><title>GPT-5.4 Pro (NE 0.491)</title></circle>
 <circle class="pt" cx="181.6" cy="159.9" r="3.2"><title>GPT-5.4 (NE 0.771)</title></circle>
+<circle class="pt" cx="181.6" cy="159.9" r="3.2"><title>GLM 5.4 (NE 0.771)</title></circle>
+<circle class="pt" cx="400.0" cy="164.1" r="3.2"><title>GLM 5.3 FlashX Legal (NE 0.265)</title></circle>
 <circle class="pt" cx="299.2" cy="164.1" r="3.2"><title>GLM 5.3 FlashX (NE 0.379)</title></circle>
 <circle class="pt" cx="282.4" cy="164.1" r="3.2"><title>GPT-5.3-Codex (NE 0.408)</title></circle>
 <circle class="pt" cx="282.4" cy="164.1" r="3.2"><title>GLM 5.3 Flash (NE 0.408)</title></circle>
 <circle class="pt" cx="282.4" cy="164.1" r="3.2"><title>GLM 5.3 Prime (NE 0.408)</title></circle>
 <circle class="pt" cx="181.6" cy="164.1" r="3.2"><title>GLM 5.3 (NE 0.757)</title></circle>
+<circle class="pt" cx="332.8" cy="168.2" r="3.2"><title>Claude Fable 5.2 (NE 0.325)</title></circle>
 <circle class="pt" cx="282.4" cy="168.2" r="3.2"><title>GPT-5.2-Codex (NE 0.400)</title></circle>
-<circle class="pt" cx="265.6" cy="168.2" r="3.2"><title>GPT-5.2 Chat (NE 0.433)</title></circle>
 <circle class="pt" cx="248.8" cy="168.2" r="3.2"><title>GPT-5.2 Pro (NE 0.473)</title></circle>
 <circle class="pt" cx="181.6" cy="168.2" r="3.2"><title>GPT-5.2 (NE 0.743)</title></circle>
 <circle class="pt" cx="181.6" cy="168.2" r="3.2"><title>GLM 5.2 (NE 0.743)</title></circle>
@@ -88,15 +98,15 @@
 <circle class="pt" cx="181.6" cy="172.4" r="3.2"><title>GPT-5.1 (NE 0.729)</title></circle>
 <circle class="pt" cx="181.6" cy="172.4" r="3.2"><title>GLM 5.1 (NE 0.729)</title></circle>
 <circle class="pt" cx="316.0" cy="176.5" r="3.2"><title>Claude Sonnet 5 (NE 0.333)</title></circle>
+<circle class="pt" cx="316.0" cy="176.5" r="3.2"><title>Mistral 5 Flash (NE 0.333)</title></circle>
 <circle class="pt" cx="299.2" cy="176.5" r="3.2"><title>Claude Fable 5 (NE 0.357)</title></circle>
-<circle class="pt" cx="299.2" cy="176.5" r="3.2"><title>Step 5 Preview (NE 0.357)</title></circle>
+<circle class="pt" cx="299.2" cy="176.5" r="3.2"><title>Mistral 5 Nano (NE 0.357)</title></circle>
 <circle class="pt" cx="282.4" cy="176.5" r="3.2"><title>Claude Opus 5 (NE 0.385)</title></circle>
 <circle class="pt" cx="265.6" cy="176.5" r="3.2"><title>GLM 5V Turbo (NE 0.417)</title></circle>
-<circle class="pt" cx="248.8" cy="176.5" r="3.2"><title>GLM 5 Turbo (NE 0.455)</title></circle>
 <circle class="pt" cx="232.0" cy="176.5" r="3.2"><title>GPT-5 Mini (NE 0.500)</title></circle>
 <circle class="pt" cx="232.0" cy="176.5" r="3.2"><title>GPT-5 Nano (NE 0.500)</title></circle>
 <circle class="pt" cx="232.0" cy="176.5" r="3.2"><title>Palmyra X5 (NE 0.500)</title></circle>
-<circle class="pt" cx="215.2" cy="176.5" r="3.2"><title>GPT-5 Pro (NE 0.556)</title></circle>
+<circle class="pt" cx="164.8" cy="176.5" r="3.2"><title>Step 5 (NE 0.833)</title></circle>
 <circle class="pt" cx="148.0" cy="176.5" r="3.2"><title>GPT-5 (NE 1.000)</title></circle>
 <circle class="pt" cx="148.0" cy="176.5" r="3.2"><title>GLM 5 (NE 1.000)</title></circle>
 <circle class="pt" cx="316.0" cy="184.8" r="3.2"><title>Claude Opus 4.8 (NE 0.320)</title></circle>
@@ -112,15 +122,15 @@
 <circle class="pt" cx="349.6" cy="197.2" r="3.2"><title>Claude Sonnet 4.5 (NE 0.265)</title></circle>
 <circle class="pt" cx="332.8" cy="197.2" r="3.2"><title>Claude Haiku 4.5 (NE 0.281)</title></circle>
 <circle class="pt" cx="316.0" cy="197.2" r="3.2"><title>Claude Opus 4.5 (NE 0.300)</title></circle>
+<circle class="pt" cx="299.2" cy="197.2" r="3.2"><title>Solar Mini 4.5 (NE 0.321)</title></circle>
 <circle class="pt" cx="248.8" cy="197.2" r="3.2"><title>GLM 4.5 Air (NE 0.409)</title></circle>
 <circle class="pt" cx="198.4" cy="197.2" r="3.2"><title>Grok 4.5 (NE 0.562)</title></circle>
-<circle class="pt" cx="198.4" cy="197.2" r="3.2"><title>GLM 4.5V (NE 0.562)</title></circle>
-<circle class="pt" cx="181.6" cy="197.2" r="3.2"><title>GLM 4.5 (NE 0.643)</title></circle>
 <circle class="pt" cx="198.4" cy="205.6" r="3.2"><title>Grok 4.3 (NE 0.537)</title></circle>
 <circle class="pt" cx="416.8" cy="209.7" r="3.2"><title>Grok 4.20 Multi-Agent (NE 0.200)</title></circle>
 <circle class="pt" cx="299.2" cy="209.7" r="3.2"><title>Granite 4.2 8B (NE 0.300)</title></circle>
 <circle class="pt" cx="215.2" cy="209.7" r="3.2"><title>Grok 4.20 (NE 0.467)</title></circle>
 <circle class="pt" cx="467.2" cy="213.9" r="3.2"><title>DeepSeek V4.1 Flash 1017 (NE 0.171)</title></circle>
+<circle class="pt" cx="467.2" cy="213.9" r="3.2"><title>DeepSeek V4.1 Flash 1214 (NE 0.171)</title></circle>
 <circle class="pt" cx="383.2" cy="213.9" r="3.2"><title>DeepSeek V4.1 Flash (NE 0.216)</title></circle>
 <circle class="pt" cx="332.8" cy="213.9" r="3.2"><title>Cydonia 24B V4.1 (NE 0.256)</title></circle>
 <circle class="pt" cx="316.0" cy="213.9" r="3.2"><title>Claude Opus 4.1 (NE 0.273)</title></circle>
@@ -129,6 +139,7 @@
 <circle class="pt" cx="181.6" cy="213.9" r="3.2"><title>GPT-4.1 (NE 0.586)</title></circle>
 <circle class="pt" cx="534.4" cy="218.0" r="3.2"><title>DeepSeek V4 Flash Vision Exp (NE 0.143)</title></circle>
 <circle class="pt" cx="467.2" cy="218.0" r="3.2"><title>GPT-4o-mini (2024-07-18) (NE 0.167)</title></circle>
+<circle class="pt" cx="450.4" cy="218.0" r="3.2"><title>Solar Pro 4 Contributor (NE 0.174)</title></circle>
 <circle class="pt" cx="433.6" cy="218.0" r="3.2"><title>DeepSeek V4 Flash 0423 (NE 0.182)</title></circle>
 <circle class="pt" cx="433.6" cy="218.0" r="3.2"><title>DeepSeek V4 Flash 0731 (NE 0.182)</title></circle>
 <circle class="pt" cx="400.0" cy="218.0" r="3.2"><title>DeepSeek V4 Pro 0423 (NE 0.200)</title></circle>
@@ -136,28 +147,27 @@
 <circle class="pt" cx="383.2" cy="218.0" r="3.2"><title>GPT-4o (2024-05-13) (NE 0.210)</title></circle>
 <circle class="pt" cx="383.2" cy="218.0" r="3.2"><title>GPT-4o (2024-08-06) (NE 0.210)</title></circle>
 <circle class="pt" cx="383.2" cy="218.0" r="3.2"><title>GPT-4o (2024-11-20) (NE 0.210)</title></circle>
-<circle class="pt" cx="349.6" cy="218.0" r="3.2"><title>Granite 4.0 Micro (NE 0.235)</title></circle>
+<circle class="pt" cx="349.6" cy="218.0" r="3.2"><title>Gemini 4 Hydrogen (NE 0.235)</title></circle>
 <circle class="pt" cx="349.6" cy="218.0" r="3.2"><title>Llama Guard 4 12B (NE 0.235)</title></circle>
 <circle class="pt" cx="332.8" cy="218.0" r="3.2"><title>Llama 4 Maverick (NE 0.250)</title></circle>
+<circle class="pt" cx="316.0" cy="218.0" r="3.2"><title>Gemini 4 Carbon (NE 0.267)</title></circle>
 <circle class="pt" cx="316.0" cy="218.0" r="3.2"><title>Gemma 4 26B A4B (NE 0.267)</title></circle>
 <circle class="pt" cx="316.0" cy="218.0" r="3.2"><title>Mistral Large 4 (NE 0.267)</title></circle>
 <circle class="pt" cx="316.0" cy="218.0" r="3.2"><title>Mistral Small 4 (NE 0.267)</title></circle>
-<circle class="pt" cx="316.0" cy="218.0" r="3.2"><title>Xing4.0 29B A4B (NE 0.267)</title></circle>
 <circle class="pt" cx="299.2" cy="218.0" r="3.2"><title>Gemini 4 Argon (NE 0.286)</title></circle>
-<circle class="pt" cx="282.4" cy="218.0" r="3.2"><title>Magnum v4 72B (NE 0.308)</title></circle>
+<circle class="pt" cx="282.4" cy="218.0" r="3.2"><title>Gemini 4 Neon (NE 0.308)</title></circle>
 <circle class="pt" cx="282.4" cy="218.0" r="3.2"><title>Llama 4 Scout (NE 0.308)</title></circle>
 <circle class="pt" cx="282.4" cy="218.0" r="3.2"><title>Hermes 4 405B (NE 0.308)</title></circle>
-<circle class="pt" cx="265.6" cy="218.0" r="3.2"><title>o4 Mini High (NE 0.333)</title></circle>
-<circle class="pt" cx="265.6" cy="218.0" r="3.2"><title>Solar Mini 4 (NE 0.333)</title></circle>
+<circle class="pt" cx="282.4" cy="218.0" r="3.2"><title>Qwen4 35B A3B (NE 0.308)</title></circle>
 <circle class="pt" cx="248.8" cy="218.0" r="3.2"><title>Gemma 4 31B (NE 0.364)</title></circle>
-<circle class="pt" cx="248.8" cy="218.0" r="3.2"><title>GPT-4 Turbo (NE 0.364)</title></circle>
 <circle class="pt" cx="248.8" cy="218.0" r="3.2"><title>GPT-4o-mini (NE 0.364)</title></circle>
-<circle class="pt" cx="248.8" cy="218.0" r="3.2"><title>Hy4 preview (NE 0.364)</title></circle>
+<circle class="pt" cx="248.8" cy="218.0" r="3.2"><title>INTELLECT-4 (NE 0.364)</title></circle>
 <circle class="pt" cx="248.8" cy="218.0" r="3.2"><title>Solar Pro 4 (NE 0.364)</title></circle>
-<circle class="pt" cx="181.6" cy="218.0" r="3.2"><title>o4 Mini (NE 0.571)</title></circle>
+<circle class="pt" cx="232.0" cy="218.0" r="3.2"><title>MiniMax M4 (NE 0.400)</title></circle>
+<circle class="pt" cx="215.2" cy="218.0" r="3.2"><title>Qwen4 Max (NE 0.444)</title></circle>
+<circle class="pt" cx="215.2" cy="218.0" r="3.2"><title>Hy4 flash (NE 0.444)</title></circle>
 <circle class="pt" cx="164.8" cy="218.0" r="3.2"><title>GPT-4o (NE 0.667)</title></circle>
 <circle class="pt" cx="148.0" cy="218.0" r="3.2"><title>Phi 4 (NE 0.800)</title></circle>
-<circle class="pt" cx="148.0" cy="218.0" r="3.2"><title>GPT-4 (NE 0.800)</title></circle>
 <circle class="pt" cx="366.4" cy="226.3" r="3.2"><title>Qwen3.8 Max (0902) (NE 0.211)</title></circle>
 <circle class="pt" cx="366.4" cy="226.3" r="3.2"><title>Qwen3.8 Omni Flash (NE 0.211)</title></circle>
 <circle class="pt" cx="349.6" cy="226.3" r="3.2"><title>Qwen3.8 2.4T A95B (NE 0.224)</title></circle>
@@ -175,59 +185,48 @@
 <circle class="pt" cx="282.4" cy="234.6" r="3.2"><title>Qwen3.6 Flash (NE 0.277)</title></circle>
 <circle class="pt" cx="265.6" cy="234.6" r="3.2"><title>Qwen3.6 Plus (NE 0.300)</title></circle>
 <circle class="pt" cx="248.8" cy="234.6" r="3.2"><title>Qwen3.6 27B (NE 0.327)</title></circle>
-<circle class="pt" cx="517.6" cy="238.8" r="3.2"><title>Nemotron 3.5 Content Safety (NE 0.130)</title></circle>
-<circle class="pt" cx="517.6" cy="238.8" r="3.2"><title>GPT-3.5 Turbo (older v0613) (NE 0.130)</title></circle>
 <circle class="pt" cx="450.4" cy="238.8" r="3.2"><title>Qwen3.5 Plus 2026-02-15 (NE 0.152)</title></circle>
 <circle class="pt" cx="450.4" cy="238.8" r="3.2"><title>Qwen3.5 Plus 2026-04-20 (NE 0.152)</title></circle>
 <circle class="pt" cx="433.6" cy="238.8" r="3.2"><title>Nemotron 3.5 Lightning (NE 0.159)</title></circle>
-<circle class="pt" cx="433.6" cy="238.8" r="3.2"><title>GPT-3.5 Turbo Instruct (NE 0.159)</title></circle>
 <circle class="pt" cx="416.8" cy="238.8" r="3.2"><title>Gemini 3.5 Flash Lite (NE 0.167)</title></circle>
 <circle class="pt" cx="416.8" cy="238.8" r="3.2"><title>Nemotron 3.5 Super VL (NE 0.167)</title></circle>
 <circle class="pt" cx="366.4" cy="238.8" r="3.2"><title>Mistral Medium 3.5 (NE 0.194)</title></circle>
-<circle class="pt" cx="349.6" cy="238.8" r="3.2"><title>GPT-3.5 Turbo 16k (NE 0.206)</title></circle>
 <circle class="pt" cx="349.6" cy="238.8" r="3.2"><title>Qwen3.5-122B-A10B (NE 0.206)</title></circle>
 <circle class="pt" cx="349.6" cy="238.8" r="3.2"><title>Qwen3.5 397B A17B (NE 0.206)</title></circle>
 <circle class="pt" cx="332.8" cy="238.8" r="3.2"><title>Gemini 3.5 Flash (NE 0.219)</title></circle>
 <circle class="pt" cx="316.0" cy="238.8" r="3.2"><title>Qwen3.5-35B-A3B (NE 0.233)</title></circle>
-<circle class="pt" cx="299.2" cy="238.8" r="3.2"><title>Step 3.5 Flash (NE 0.250)</title></circle>
 <circle class="pt" cx="282.4" cy="238.8" r="3.2"><title>Aion 3.5 Mini (NE 0.269)</title></circle>
-<circle class="pt" cx="282.4" cy="238.8" r="3.2"><title>GPT-3.5 Turbo (NE 0.269)</title></circle>
 <circle class="pt" cx="282.4" cy="238.8" r="3.2"><title>Qwen3.5-Flash (NE 0.269)</title></circle>
 <circle class="pt" cx="248.8" cy="238.8" r="3.2"><title>Qwen3.5-27B (NE 0.318)</title></circle>
 <circle class="pt" cx="232.0" cy="238.8" r="3.2"><title>Qwen3.5-9B (NE 0.350)</title></circle>
 <circle class="pt" cx="198.4" cy="238.8" r="3.2"><title>Aion 3.5 (NE 0.438)</title></circle>
 <circle class="pt" cx="433.6" cy="247.1" r="3.2"><title>Llama 3.3 70B Instruct (NE 0.150)</title></circle>
-<circle class="pt" cx="416.8" cy="247.1" r="3.2"><title>Llama 3.3 Euryale 70B (NE 0.157)</title></circle>
-<circle class="pt" cx="416.8" cy="251.2" r="3.2"><title>Llama 3.2 1B Instruct (NE 0.152)</title></circle>
 <circle class="pt" cx="416.8" cy="251.2" r="3.2"><title>Llama 3.2 3B Instruct (NE 0.152)</title></circle>
 <circle class="pt" cx="416.8" cy="251.2" r="3.2"><title>Mistral Small 3.2 24B (NE 0.152)</title></circle>
 <circle class="pt" cx="349.6" cy="251.2" r="3.2"><title>DeepSeek V3.2 Exp (NE 0.188)</title></circle>
+<circle class="pt" cx="299.2" cy="251.2" r="3.2"><title>Ling 3.2 Flash (NE 0.229)</title></circle>
 <circle class="pt" cx="282.4" cy="251.2" r="3.2"><title>DeepSeek V3.2 (NE 0.246)</title></circle>
+<circle class="pt" cx="265.6" cy="251.2" r="3.2"><title>Ling 3.2 Air (NE 0.267)</title></circle>
 <circle class="pt" cx="551.2" cy="255.3" r="3.2"><title>Gemini 3.1 Flash Lite Preview (NE 0.107)</title></circle>
-<circle class="pt" cx="500.8" cy="255.3" r="3.2"><title>Llama 3.1 Euryale 70B v2.2 (NE 0.119)</title></circle>
 <circle class="pt" cx="433.6" cy="255.3" r="3.2"><title>DeepSeek V3.1 Terminus (NE 0.141)</title></circle>
 <circle class="pt" cx="433.6" cy="255.3" r="3.2"><title>Gemini 3.1 Pro Preview (NE 0.141)</title></circle>
 <circle class="pt" cx="433.6" cy="255.3" r="3.2"><title>Llama 3.1 70B Instruct (NE 0.141)</title></circle>
 <circle class="pt" cx="416.8" cy="255.3" r="3.2"><title>Gemini 3.1 Flash Lite (NE 0.148)</title></circle>
 <circle class="pt" cx="416.8" cy="255.3" r="3.2"><title>Llama 3.1 8B Instruct (NE 0.148)</title></circle>
 <circle class="pt" cx="416.8" cy="255.3" r="3.2"><title>Mistral Small 3.1 24B (NE 0.148)</title></circle>
-<circle class="pt" cx="366.4" cy="255.3" r="3.2"><title>Mistral Medium 3.1 (NE 0.172)</title></circle>
+<circle class="pt" cx="400.0" cy="255.3" r="3.2"><title>LingSante 3.1 Air VL (NE 0.155)</title></circle>
+<circle class="pt" cx="366.4" cy="255.3" r="3.2"><title>MiniMax M3.1 Flash (NE 0.172)</title></circle>
 <circle class="pt" cx="299.2" cy="255.3" r="3.2"><title>Ling 3.1 Flash (NE 0.221)</title></circle>
 <circle class="pt" cx="282.4" cy="255.3" r="3.2"><title>DeepSeek V3.1 (NE 0.238)</title></circle>
-<circle class="pt" cx="282.4" cy="255.3" r="3.2"><title>Moondream 3.1 (NE 0.238)</title></circle>
+<circle class="pt" cx="282.4" cy="255.3" r="3.2"><title>Kimi K3.1 Pro (NE 0.238)</title></circle>
 <circle class="pt" cx="551.2" cy="259.5" r="3.2"><title>Qwen3 235B A22B Instruct 2507 (NE 0.103)</title></circle>
-<circle class="pt" cx="551.2" cy="259.5" r="3.2"><title>Qwen3 235B A22B Thinking 2507 (NE 0.103)</title></circle>
 <circle class="pt" cx="534.4" cy="259.5" r="3.2"><title>Qwen3 Coder 30B A3B Instruct (NE 0.107)</title></circle>
 <circle class="pt" cx="517.6" cy="259.5" r="3.2"><title>Qwen3 30B A3B Instruct 2507 (NE 0.111)</title></circle>
 <circle class="pt" cx="517.6" cy="259.5" r="3.2"><title>Qwen3 Next 80B A3B Instruct (NE 0.111)</title></circle>
-<circle class="pt" cx="517.6" cy="259.5" r="3.2"><title>Qwen3 Next 80B A3B Thinking (NE 0.111)</title></circle>
 <circle class="pt" cx="517.6" cy="259.5" r="3.2"><title>Qwen3 VL 235B A22B Instruct (NE 0.111)</title></circle>
 <circle class="pt" cx="484.0" cy="259.5" r="3.2"><title>Qwen3 VL 30B A3B Instruct (NE 0.120)</title></circle>
-<circle class="pt" cx="484.0" cy="259.5" r="3.2"><title>Qwen3 VL 30B A3B Thinking (NE 0.120)</title></circle>
 <circle class="pt" cx="450.4" cy="259.5" r="3.2"><title>Nemotron 3 Nano 30B A3B (NE 0.130)</title></circle>
 <circle class="pt" cx="433.6" cy="259.5" r="3.2"><title>Gemini 3 Flash Preview (NE 0.136)</title></circle>
-<circle class="pt" cx="433.6" cy="259.5" r="3.2"><title>Hermes 3 405B Instruct (NE 0.136)</title></circle>
-<circle class="pt" cx="416.8" cy="259.5" r="3.2"><title>Hermes 3 70B Instruct (NE 0.143)</title></circle>
 <circle class="pt" cx="416.8" cy="259.5" r="3.2"><title>Qwen3 Coder 480B A35B (NE 0.143)</title></circle>
 <circle class="pt" cx="400.0" cy="259.5" r="3.2"><title>Ministral 3 14B 2512 (NE 0.150)</title></circle>
 <circle class="pt" cx="400.0" cy="259.5" r="3.2"><title>Mistral Large 3 2512 (NE 0.150)</title></circle>
@@ -235,16 +234,13 @@
 <circle class="pt" cx="400.0" cy="259.5" r="3.2"><title>Qwen3 VL 8B Instruct (NE 0.150)</title></circle>
 <circle class="pt" cx="383.2" cy="259.5" r="3.2"><title>Ministral 3 3B 2512 (NE 0.158)</title></circle>
 <circle class="pt" cx="383.2" cy="259.5" r="3.2"><title>Ministral 3 8B 2512 (NE 0.158)</title></circle>
-<circle class="pt" cx="383.2" cy="259.5" r="3.2"><title>Moondream 3 Preview (NE 0.158)</title></circle>
-<circle class="pt" cx="366.4" cy="259.5" r="3.2"><title>Dots3-Note Preview (NE 0.167)</title></circle>
 <circle class="pt" cx="366.4" cy="259.5" r="3.2"><title>Llama 3 8B Lunaris (NE 0.167)</title></circle>
-<circle class="pt" cx="349.6" cy="259.5" r="3.2"><title>Ling 3.0 Flash VL (NE 0.176)</title></circle>
 <circle class="pt" cx="349.6" cy="259.5" r="3.2"><title>Qwen3 Coder Flash (NE 0.176)</title></circle>
 <circle class="pt" cx="332.8" cy="259.5" r="3.2"><title>DeepSeek V3 0324 (NE 0.188)</title></circle>
-<circle class="pt" cx="332.8" cy="259.5" r="3.2"><title>Mistral Medium 3 (NE 0.188)</title></circle>
 <circle class="pt" cx="332.8" cy="259.5" r="3.2"><title>Nemotron 3 Super (NE 0.188)</title></circle>
 <circle class="pt" cx="332.8" cy="259.5" r="3.2"><title>Nemotron 3 Ultra (NE 0.188)</title></circle>
 <circle class="pt" cx="332.8" cy="259.5" r="3.2"><title>Qwen3 Coder Next (NE 0.188)</title></circle>
+<circle class="pt" cx="316.0" cy="259.5" r="3.2"><title>Mi:dm K 3.0 Pro (NE 0.200)</title></circle>
 <circle class="pt" cx="316.0" cy="259.5" r="3.2"><title>Mistral Small 3 (NE 0.200)</title></circle>
 <circle class="pt" cx="299.2" cy="259.5" r="3.2"><title>Ling 3.0 Flash (NE 0.214)</title></circle>
 <circle class="pt" cx="299.2" cy="259.5" r="3.2"><title>Morph V3 Large (NE 0.214)</title></circle>
@@ -252,98 +248,69 @@
 <circle class="pt" cx="282.4" cy="259.5" r="3.2"><title>Aion-3.0-Mini (NE 0.231)</title></circle>
 <circle class="pt" cx="282.4" cy="259.5" r="3.2"><title>Morph V3 Fast (NE 0.231)</title></circle>
 <circle class="pt" cx="282.4" cy="259.5" r="3.2"><title>Qwen3 30B A3B (NE 0.231)</title></circle>
-<circle class="pt" cx="265.6" cy="259.5" r="3.2"><title>o3 Mini High (NE 0.250)</title></circle>
 <circle class="pt" cx="265.6" cy="259.5" r="3.2"><title>Reka Flash 3 (NE 0.250)</title></circle>
 <circle class="pt" cx="248.8" cy="259.5" r="3.2"><title>DeepSeek V3 (NE 0.273)</title></circle>
 <circle class="pt" cx="248.8" cy="259.5" r="3.2"><title>Gemma 3 12B (NE 0.273)</title></circle>
 <circle class="pt" cx="248.8" cy="259.5" r="3.2"><title>Gemma 3 27B (NE 0.273)</title></circle>
-<circle class="pt" cx="248.8" cy="259.5" r="3.2"><title>Hy3 preview (NE 0.273)</title></circle>
-<circle class="pt" cx="248.8" cy="259.5" r="3.2"><title>Solar Pro 3 (NE 0.273)</title></circle>
 <circle class="pt" cx="232.0" cy="259.5" r="3.2"><title>Gemma 3 4B (NE 0.300)</title></circle>
 <circle class="pt" cx="232.0" cy="259.5" r="3.2"><title>MiniMax M3 (NE 0.300)</title></circle>
+<circle class="pt" cx="215.2" cy="259.5" r="3.2"><title>LFM3-1.7B (NE 0.333)</title></circle>
 <circle class="pt" cx="215.2" cy="259.5" r="3.2"><title>Qwen3 14B (NE 0.333)</title></circle>
 <circle class="pt" cx="215.2" cy="259.5" r="3.2"><title>Qwen3 32B (NE 0.333)</title></circle>
 <circle class="pt" cx="198.4" cy="259.5" r="3.2"><title>Aion-3.0 (NE 0.375)</title></circle>
 <circle class="pt" cx="181.6" cy="259.5" r="3.2"><title>Kimi K3 (NE 0.429)</title></circle>
-<circle class="pt" cx="181.6" cy="259.5" r="3.2"><title>o3 Mini (NE 0.429)</title></circle>
-<circle class="pt" cx="164.8" cy="259.5" r="3.2"><title>o3 Pro (NE 0.500)</title></circle>
-<circle class="pt" cx="114.4" cy="259.5" r="3.2"><title>Hy3 (NE 1.000)</title></circle>
-<circle class="pt" cx="97.6" cy="259.5" r="3.2"><title>o3 (NE 1.500)</title></circle>
+<circle class="pt" cx="181.6" cy="259.5" r="3.2"><title>Motif 3 (NE 0.429)</title></circle>
 <circle class="pt" cx="299.2" cy="271.9" r="3.2"><title>Kimi K2.7 Code (NE 0.193)</title></circle>
 <circle class="pt" cx="265.6" cy="271.9" r="3.2"><title>MiniMax M2.7 (NE 0.225)</title></circle>
 <circle class="pt" cx="467.2" cy="276.1" r="3.2"><title>MiMo-V2.6-Pro-UltraSpeed (NE 0.108)</title></circle>
+<circle class="pt" cx="400.0" cy="276.1" r="3.2"><title>MiMo-V2.6-Flash-MOPD (NE 0.130)</title></circle>
 <circle class="pt" cx="316.0" cy="276.1" r="3.2"><title>MiMo-V2.6-Flash (NE 0.173)</title></circle>
 <circle class="pt" cx="282.4" cy="276.1" r="3.2"><title>MiMo-V2.6-Pro (NE 0.200)</title></circle>
 <circle class="pt" cx="215.2" cy="276.1" r="3.2"><title>Kimi K2.6 (NE 0.289)</title></circle>
-<circle class="pt" cx="534.4" cy="280.2" r="3.2"><title>Gemini 2.5 Pro Preview 06-05 (NE 0.089)</title></circle>
 <circle class="pt" cx="500.8" cy="280.2" r="3.2"><title>Qwen2.5 Coder 32B Instruct (NE 0.096)</title></circle>
 <circle class="pt" cx="450.4" cy="280.2" r="3.2"><title>Qwen2.5 VL 72B Instruct (NE 0.109)</title></circle>
 <circle class="pt" cx="416.8" cy="280.2" r="3.2"><title>Gemini 2.5 Flash Lite (NE 0.119)</title></circle>
 <circle class="pt" cx="400.0" cy="280.2" r="3.2"><title>Qwen2.5 72B Instruct (NE 0.125)</title></circle>
-<circle class="pt" cx="383.2" cy="280.2" r="3.2"><title>Qwen2.5 7B Instruct (NE 0.132)</title></circle>
-<circle class="pt" cx="332.8" cy="280.2" r="3.2"><title>Gemini 2.5 Flash (NE 0.156)</title></circle>
-<circle class="pt" cx="299.2" cy="280.2" r="3.2"><title>Gemini 2.5 Pro (NE 0.179)</title></circle>
 <circle class="pt" cx="299.2" cy="280.2" r="3.2"><title>LFM2.5-24B-A2B (NE 0.179)</title></circle>
-<circle class="pt" cx="282.4" cy="280.2" r="3.2"><title>Nex-N2.5-Mini (NE 0.192)</title></circle>
-<circle class="pt" cx="282.4" cy="280.2" r="3.2"><title>MiMo-V2.5-Pro (NE 0.192)</title></circle>
 <circle class="pt" cx="265.6" cy="280.2" r="3.2"><title>MiniMax M2.5 (NE 0.208)</title></circle>
-<circle class="pt" cx="265.6" cy="280.2" r="3.2"><title>Nex-N2.5-Pro (NE 0.208)</title></circle>
-<circle class="pt" cx="248.8" cy="280.2" r="3.2"><title>Mercury 2.5 (NE 0.227)</title></circle>
-<circle class="pt" cx="248.8" cy="280.2" r="3.2"><title>LFM2.5-2.6B (NE 0.227)</title></circle>
 <circle class="pt" cx="215.2" cy="280.2" r="3.2"><title>Kimi K2.5 (NE 0.278)</title></circle>
-<circle class="pt" cx="215.2" cy="280.2" r="3.2"><title>MiMo-V2.5 (NE 0.278)</title></circle>
 <circle class="pt" cx="299.2" cy="296.9" r="3.2"><title>Seed 2.1 Turbo (NE 0.150)</title></circle>
-<circle class="pt" cx="282.4" cy="296.9" r="3.2"><title>Laguna XS 2.1 (NE 0.162)</title></circle>
-<circle class="pt" cx="265.6" cy="296.9" r="3.2"><title>MiniMax M2.1 (NE 0.175)</title></circle>
-<circle class="pt" cx="265.6" cy="296.9" r="3.2"><title>Laguna S 2.1 (NE 0.175)</title></circle>
+<circle class="pt" cx="416.8" cy="301.0" r="3.2"><title>DeepSeek R1T2 Chimera (NE 0.095)</title></circle>
 <circle class="pt" cx="400.0" cy="301.0" r="3.2"><title>Ternary Bonsai 2 27B (NE 0.100)</title></circle>
 <circle class="pt" cx="383.2" cy="301.0" r="3.2"><title>Schematron V2 Small (NE 0.105)</title></circle>
 <circle class="pt" cx="383.2" cy="301.0" r="3.2"><title>Schematron V2 Turbo (NE 0.105)</title></circle>
-<circle class="pt" cx="332.8" cy="301.0" r="3.2"><title>WizardLM-2 8x22B (NE 0.125)</title></circle>
-<circle class="pt" cx="332.8" cy="301.0" r="3.2"><title>Kimi K2 Thinking (NE 0.125)</title></circle>
-<circle class="pt" cx="316.0" cy="301.0" r="3.2"><title>Devstral 2 2512 (NE 0.133)</title></circle>
-<circle class="pt" cx="299.2" cy="301.0" r="3.2"><title>MiniMax M2-her (NE 0.143)</title></circle>
+<circle class="pt" cx="383.2" cy="301.0" r="3.2"><title>Ternary Bonsai 2 9B (NE 0.105)</title></circle>
+<circle class="pt" cx="316.0" cy="301.0" r="3.2"><title>Inkling 2 Small (NE 0.133)</title></circle>
 <circle class="pt" cx="299.2" cy="301.0" r="3.2"><title>Hy-MT2-30B-A3B (NE 0.143)</title></circle>
 <circle class="pt" cx="299.2" cy="301.0" r="3.2"><title>Skyfall 36B V2 (NE 0.143)</title></circle>
-<circle class="pt" cx="282.4" cy="301.0" r="3.2"><title>Seed-2.0-Code (NE 0.154)</title></circle>
+<circle class="pt" cx="299.2" cy="301.0" r="3.2"><title>Inkling 2 Mini (NE 0.143)</title></circle>
 <circle class="pt" cx="282.4" cy="301.0" r="3.2"><title>Seed-2.0-Lite (NE 0.154)</title></circle>
 <circle class="pt" cx="282.4" cy="301.0" r="3.2"><title>Seed-2.0-Mini (NE 0.154)</title></circle>
 <circle class="pt" cx="282.4" cy="301.0" r="3.2"><title>Fugu Ultra v2 (NE 0.154)</title></circle>
-<circle class="pt" cx="265.6" cy="301.0" r="3.2"><title>Kimi K2 0711 (NE 0.167)</title></circle>
-<circle class="pt" cx="265.6" cy="301.0" r="3.2"><title>Kimi K2 0905 (NE 0.167)</title></circle>
 <circle class="pt" cx="248.8" cy="301.0" r="3.2"><title>Nova 2 Lite (NE 0.182)</title></circle>
 <circle class="pt" cx="248.8" cy="301.0" r="3.2"><title>Gemma 2 27B (NE 0.182)</title></circle>
-<circle class="pt" cx="248.8" cy="301.0" r="3.2"><title>LongCat 2.0 (NE 0.182)</title></circle>
 <circle class="pt" cx="248.8" cy="301.0" r="3.2"><title>Hy-MT2-1.8B (NE 0.182)</title></circle>
-<circle class="pt" cx="232.0" cy="301.0" r="3.2"><title>MiniMax M2 (NE 0.200)</title></circle>
-<circle class="pt" cx="215.2" cy="301.0" r="3.2"><title>Mercury 2 (NE 0.222)</title></circle>
 <circle class="pt" cx="215.2" cy="301.0" r="3.2"><title>Hy-MT2-7B (NE 0.222)</title></circle>
 <circle class="pt" cx="198.4" cy="301.0" r="3.2"><title>Aion-2.0 (NE 0.250)</title></circle>
-<circle class="pt" cx="299.2" cy="317.6" r="3.2"><title>Seed 1.6 Flash (NE 0.114)</title></circle>
-<circle class="pt" cx="198.4" cy="317.6" r="3.2"><title>Seed 1.6 (NE 0.200)</title></circle>
 <circle class="pt" cx="332.8" cy="321.8" r="3.2"><title>Perceptron Mk1.5 (NE 0.094)</title></circle>
-<circle class="pt" cx="500.8" cy="330.1" r="3.2"><title>Muse Spark 1.3 Contributor (NE 0.050)</title></circle>
 <circle class="pt" cx="299.2" cy="330.1" r="3.2"><title>Muse Spark 1.3 (NE 0.093)</title></circle>
-<circle class="pt" cx="500.8" cy="334.2" r="3.2"><title>Muse Spark 1.2 Contributor (NE 0.046)</title></circle>
 <circle class="pt" cx="299.2" cy="334.2" r="3.2"><title>Muse Spark 1.2 (NE 0.086)</title></circle>
+<circle class="pt" cx="299.2" cy="338.4" r="3.2"><title>Muse Ember 1.1 (NE 0.079)</title></circle>
 <circle class="pt" cx="299.2" cy="338.4" r="3.2"><title>Muse Spark 1.1 (NE 0.079)</title></circle>
+<circle class="pt" cx="215.2" cy="338.4" r="3.2"><title>Flint 1.1 (NE 0.122)</title></circle>
+<circle class="pt" cx="366.4" cy="342.5" r="3.2"><title>ERNIE-Light-DT-1.0 (NE 0.056)</title></circle>
 <circle class="pt" cx="366.4" cy="342.5" r="3.2"><title>Beam 1.0 501B A23B (NE 0.056)</title></circle>
 <circle class="pt" cx="332.8" cy="342.5" r="3.2"><title>Aion-RP 1.0 (8B) (NE 0.062)</title></circle>
-<circle class="pt" cx="332.8" cy="342.5" r="3.2"><title>Nova Premier 1.0 (NE 0.062)</title></circle>
 <circle class="pt" cx="299.2" cy="342.5" r="3.2"><title>Nova Micro 1.0 (NE 0.071)</title></circle>
 <circle class="pt" cx="299.2" cy="342.5" r="3.2"><title>Perceptron Mk1 (NE 0.071)</title></circle>
 <circle class="pt" cx="282.4" cy="342.5" r="3.2"><title>Nova Lite 1.0 (NE 0.077)</title></circle>
 <circle class="pt" cx="265.6" cy="342.5" r="3.2"><title>Nova Pro 1.0 (NE 0.083)</title></circle>
-<circle class="pt" cx="232.0" cy="342.5" r="3.2"><title>MiniMax-01 (NE 0.100)</title></circle>
-<circle class="pt" cx="232.0" cy="342.5" r="3.2"><title>MiniMax M1 (NE 0.100)</title></circle>
+<circle class="pt" cx="232.0" cy="342.5" r="3.2"><title>Particle-1 (NE 0.100)</title></circle>
 <circle class="pt" cx="181.6" cy="342.5" r="3.2"><title>R1 0528 (NE 0.143)</title></circle>
 <circle class="pt" cx="181.6" cy="342.5" r="3.2"><title>Ember-1 (NE 0.143)</title></circle>
-<circle class="pt" cx="164.8" cy="342.5" r="3.2"><title>o1-pro (NE 0.167)</title></circle>
-<circle class="pt" cx="97.6" cy="342.5" r="3.2"><title>R1 (NE 0.500)</title></circle>
-<circle class="pt" cx="97.6" cy="342.5" r="3.2"><title>o1 (NE 0.500)</title></circle>
-<circle class="pt" cx="299.2" cy="379.9" r="3.2"><title>Grok Build 0.1 (NE 0.007)</title></circle>
-<path class="pt pt-hi" d="M248.8 52.0 L253.8 61.0 L243.8 61.0 Z"><title>Pareto 26.9 (NE 2.446)</title></path>
-<text class="label" x="257.8" y="61.0" text-anchor="start">Pareto 26.9 (NE 2.446), off scale</text>
+<circle class="pt" cx="181.6" cy="342.5" r="3.2"><title>Juice 1 (NE 0.143)</title></circle>
+<circle class="pt pt-hi" cx="114.4" cy="218.0" r="4"><title>Hy4 (NE 1.333)</title></circle>
+<text class="label" x="121.4" y="221.5" text-anchor="start">Hy4 (NE 1.333)</text>
 <circle class="pt pt-hi" cx="652.0" cy="255.3" r="4"><title>Gemini 3.1 Pro Preview Custom Tools (NE 0.089)</title></circle>
 <text class="label" x="645.0" y="258.9" text-anchor="end">Gemini 3.1 Pro Preview Custom Tools (NE 0.089)</text>
 </svg>

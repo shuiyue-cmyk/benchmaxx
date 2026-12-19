@@ -34,27 +34,27 @@
 ## 排行榜
 
 <!-- BENCHMAXX:BEGIN -->
-**快照日期：2026-10-17**　·　共评测 **340** 个可调用文本模型（296 个具备代际数字）　·　行业代际膨胀速度 **+0.45 代/年**
+**快照日期：2026-12-19**　·　共评测 **307** 个可调用文本模型（263 个具备代际数字）　·　行业代际膨胀速度 **+0.41 代/年**
 
 #### 赛道 A：代际指数（GI）Top 10
 
 | 名次 | 模型 | 厂商 | 代际指数 GI | 名称长度 NL |
 | --: | :-- | :-- | --: | --: |
-| 🥇 1 | Pareto 26.9 | unbiased | `26.9` | 11 |
-| 🥈 2 | GPT-6.1 Sol | OpenAI | `6.1` | 11 |
-| 🥈 2 | GPT-6.1 Sol Pro | OpenAI | `6.1` | 15 |
-| 4 | GPT-6 Astra | OpenAI | `6` | 11 |
-| 4 | GPT-6 Astra Pro | OpenAI | `6` | 15 |
-| 4 | GPT-6 Luna | OpenAI | `6` | 10 |
-| 4 | GPT-6 Luna Pro | OpenAI | `6` | 14 |
-| 4 | GPT-6 Sol | OpenAI | `6` | 9 |
-| 4 | GPT-6 Sol Pro | OpenAI | `6` | 13 |
-| 10 | GPT-5.6 Luna | OpenAI | `5.6` | 12 |
-| 10 | GPT-5.6 Luna Pro | OpenAI | `5.6` | 16 |
-| 10 | GPT-5.6 Sol | OpenAI | `5.6` | 11 |
-| 10 | GPT-5.6 Sol Pro | OpenAI | `5.6` | 15 |
-| 10 | GPT-5.6 Terra | OpenAI | `5.6` | 13 |
-| 10 | GPT-5.6 Terra Pro | OpenAI | `5.6` | 17 |
+| 🥇 1 | GPT-6.3 Astra | OpenAI | `6.3` | 13 |
+| 🥈 2 | GPT-6.2 Astra | OpenAI | `6.2` | 13 |
+| 🥈 2 | GPT-6.2 Astra Pro | OpenAI | `6.2` | 17 |
+| 🥈 2 | GPT-6.2 Sol | OpenAI | `6.2` | 11 |
+| 🥈 2 | GPT-6.2 Sol Pro | OpenAI | `6.2` | 15 |
+| 6 | GPT-6.1 Sol | OpenAI | `6.1` | 11 |
+| 6 | GPT-6.1 Sol Pro | OpenAI | `6.1` | 15 |
+| 6 | GPT-6.1 Terra | OpenAI | `6.1` | 13 |
+| 6 | GPT-6.1 Terra Pro | OpenAI | `6.1` | 17 |
+| 10 | GPT-6 Astra | OpenAI | `6` | 11 |
+| 10 | GPT-6 Astra Pro | OpenAI | `6` | 15 |
+| 10 | GPT-6 Luna | OpenAI | `6` | 10 |
+| 10 | GPT-6 Luna Pro | OpenAI | `6` | 14 |
+| 10 | GPT-6 Sol | OpenAI | `6` | 9 |
+| 10 | GPT-6 Sol Pro | OpenAI | `6` | 13 |
 
 #### 赛道 B：名称长度（NL）Top 10
 
@@ -63,16 +63,13 @@
 | 🥇 1 | Gemini 3.1 Pro Preview Custom Tools | Google | 35 | `3.1` |
 | 🥈 2 | Gemini 3.1 Flash Lite Preview | Google | 29 | `3.1` |
 | 🥈 2 | Qwen3 235B A22B Instruct 2507 | Qwen | 29 | `3` |
-| 🥈 2 | Qwen3 235B A22B Thinking 2507 | Qwen | 29 | `3` |
-| 5 | DeepSeek V4 Flash Vision Exp | DeepSeek | 28 | `4` |
-| 5 | Gemini 2.5 Pro Preview 06-05 | Google | 28 | `2.5` |
-| 5 | Qwen3 Coder 30B A3B Instruct | Qwen | 28 | `3` |
-| 8 | GPT-3.5 Turbo (older v0613) | OpenAI | 27 | `3.5` |
-| 8 | Nemotron 3.5 Content Safety | NVIDIA | 27 | `3.5` |
-| 8 | Qwen3 30B A3B Instruct 2507 | Qwen | 27 | `3` |
-| 8 | Qwen3 Next 80B A3B Instruct | Qwen | 27 | `3` |
-| 8 | Qwen3 Next 80B A3B Thinking | Qwen | 27 | `3` |
-| 8 | Qwen3 VL 235B A22B Instruct | Qwen | 27 | `3` |
+| 4 | DeepSeek V4 Flash Vision Exp | DeepSeek | 28 | `4` |
+| 4 | Qwen3 Coder 30B A3B Instruct | Qwen | 28 | `3` |
+| 6 | Qwen3 30B A3B Instruct 2507 | Qwen | 27 | `3` |
+| 6 | Qwen3 Next 80B A3B Instruct | Qwen | 27 | `3` |
+| 6 | Qwen3 VL 235B A22B Instruct | Qwen | 27 | `3` |
+| 9 | Qwen2.5 Coder 32B Instruct | Qwen | 26 | `2.5` |
+| 10 | Qwen3 VL 30B A3B Instruct | Qwen | 25 | `3` |
 
 全部模型的完整榜单见 [`results/LEADERBOARD.md`](results/LEADERBOARD.md)
 <!-- BENCHMAXX:END -->
@@ -86,7 +83,25 @@
   <img src="results/figures/gi_vs_nl.svg" alt="图 2：代际指数与名称长度" width="49%">
 </p>
 
-## 主要发现（首次评测，2026-10-10）
+## 本期看点（2026-12-19）
+
+1. **冠军从 26.9 降到 6.3。** 上期冠军 *Pareto 26.9* 已不在本期目录中。*GPT-6.3 Astra*
+   以 6.3 夺冠，四款 GPT-6.2 并列第二。算上并列第十的六款模型，赛道 A 前十共 **15 席**，全归 OpenAI。
+2. **倒数第一也是冠军。** 腾讯的 *Hy4* 在名称长度榜排第 **307**，却用 3 个字符写出了 4 代，
+   以每字符 **1.33 代** 拿下命名效率冠军。
+3. **名字长，冠军也当得久。** *Gemini 3.1 Pro Preview Custom Tools* 以 **35 个字符** 连续三期夺冠。
+   去掉末尾的 ` Tools`，刚好剩 29 个字符，和本期两位亚军一样长。
+4. **元素周期表也得写版本号。** *Gemini 4 Neon* 和 *Gemini Helium* 都有 13 个字符，在赛道 B 并列第 162。
+   前者在赛道 A 得 4 分，后者没写代际数字，只能参加赛道 B。
+
+对比 [10 月 17 日](data/snapshots/2026-10-17.json)和[本期快照](data/snapshots/2026-12-19.json)，
+按模型标识统计，**53 个入榜，86 个离榜**，总数从 340 降至 307。离榜模型中有 2 个仍在目录中，
+但没有可用端点。本期沿用协议 v1.0。
+
+<details>
+<summary>往期发现（2026-10-10 至 2026-10-17）</summary>
+
+### 主要发现（首次评测，2026-10-10）
 
 1. **日历版本号碾压全场。** *Pareto 26.10 Preview* 以 GI 26.1 夺得赛道 A 冠军，约为亚军
    （*GPT-6.1 Sol*，GI 6.1）的 **4.3 倍**。它的办法是直接用“年.月”当版本号，是古德哈特定律的教科书案例
@@ -101,7 +116,7 @@
 6. **小数陷阱。** 按“十进制解释原则”，*Grok 4.20*（GI 4.2）排在前代 *Grok 4.3* 之后。
 7. **拒绝编号者。** 332 个模型中有 40 个（12%）名称里没有代际数字，Cohere 和 Perplexity 的 GI 覆盖率均为 0%。
 
-## 更新：2026-10-17
+### 更新：2026-10-17
 
 1. **小数陷阱反向生效。** *Pareto 26.10 Preview* 下架，换成了 *Pareto 26.9*。按十进制解释原则，
    从 26.10 变成 26.9 反而是**升级**：GI 从 26.1 涨到 26.9，继续拿下赛道 A 冠军。领先亚军
@@ -114,11 +129,13 @@
 5. **评测范围：** 340 个可调用模型（新增 14 个，下架 6 个，其中包括 *Claude Sonnet 4*）。
    14 个新名字全部按协议 v1.0 正确解析，规则没有任何改动。
 
+</details>
+
 ## 方法概览
 
 ```
 OpenRouter /models ──► 排除别名、路由器、        ──► 合并 :free / :batch ──► 验证至少 1 个
-   （458 个 slug）       非文本输出模型（−40）          变体（332 个模型）       在线 endpoint
+   （477 个条目）        非文本输出模型（−55）          变体（313 个模型）       在线端点（307 个通过）
                                                                                   │
                      ┌────────────────────────────────────────────────────────────┘
                      ▼
@@ -139,6 +156,7 @@ OpenRouter /models ──► 排除别名、路由器、        ──► 合并
 
 ```bash
 git clone https://github.com/shuiyue-cmyk/benchmaxx.git
+cd benchmaxx
 ```
 
 ```bash
@@ -154,10 +172,10 @@ python -m benchmaxx
 | `results/latest.csv` / `latest.json` | 每个模型的得分与排名 |
 | `results/figures/*.svg` | 图表（自动适配浅色/深色模式） |
 
-基于历史快照精确重算：
+离线复算本期快照，结果单独保存在 `build/replay`，保留现有榜单和说明文件。
 
 ```bash
-python -m benchmaxx --snapshot data/snapshots/2026-10-10.json
+python -m benchmaxx --snapshot data/snapshots/2026-12-19.json --out build/replay --no-readme
 ```
 
 运行一致性测试：

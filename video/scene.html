@@ -31,16 +31,18 @@ const F = {
 
 // Injected by render.mjs from results/latest.json; defaults keep the page previewable.
 window.DATA = window.DATA || {
-  catalogue: 458, excluded: { alias: 18, 'platform router': 6, 'meta-router (variable pricing)': 2, 'non-text output': 14 },
-  afterExclusion: 418, evaluated: 332, callable: 332, snapshot: '2026-10-10', velocity: 0.451,
+  catalogue: 477, excluded: { alias: 28, 'platform router': 7, 'meta-router (variable pricing)': 2, 'non-text output': 18 },
+  afterExclusion: 422, eligible: 313, callable: 307, snapshot: '2026-12-19', velocity: 0.412,
+  longest: 'Gemini 3.1 Pro Preview Custom Tools', shortest: [['Hy4', 3], ['GLM 5', 5], ['GPT-5', 5]],
+  efficient: { canonical_name: 'Hy4', gi: 4, nl: 3, ne: 1.3333 }, dnq: 44,
   champions: [
-    { name: 'Pareto 26.10 Preview', vendor: 'unbiased', gi: 26.1, raw: '26.10' },
-    { name: 'GPT-6.1 Sol Pro', vendor: 'OpenAI', gi: 6.1, raw: '6.1' },
+    { name: 'GPT-6.3 Astra', vendor: 'OpenAI', gi: 6.3, raw: '6.3' },
     { name: 'Claude Haiku 5.5', vendor: 'Anthropic', gi: 5.5, raw: '5.5' },
-    { name: 'GLM 5.3 Prime', vendor: 'Z.ai', gi: 5.3, raw: '5.3' },
+    { name: 'ERNIE-5.5-Flash-Preview', vendor: 'Baidu', gi: 5.5, raw: '5.5' },
+    { name: 'GLM 5.4', vendor: 'Z.ai', gi: 5.4, raw: '5.4' },
+    { name: 'Mistral 5 Flash', vendor: 'Mistral', gi: 5, raw: '5' },
     { name: 'Palmyra X5', vendor: 'Writer', gi: 5, raw: '5' },
-    { name: 'Step 5 Preview', vendor: 'StepFun', gi: 5, raw: '5' },
-    { name: 'Grok 4.7', vendor: 'SpaceXAI', gi: 4.7, raw: '4.7' },
+    { name: 'Step 5', vendor: 'StepFun', gi: 5, raw: '5' },
   ],
 };
 
@@ -57,23 +59,26 @@ const SCENES = [
 ];
 const DURATION = 71;
 
+const { catalogue, eligible, callable, efficient, longest, dnq, velocity } = window.DATA;
+const winner = window.DATA.champions[0];
+const lengthB = Array.from(longest).length;
 const SUBS = [
   [0.4, 3.3,  '每个基准测试，都在衡量模型能做什么。', 'Every benchmark measures what a model can do.'],
   [3.5, 6.3,  '我们只衡量它叫什么。', 'We measure what it is called.'],
   [6.8, 11.8, 'BenchMaxx：以命名为中心的大语言模型评测基准', 'BenchMaxx: a nomenclature-centric evaluation of large language models'],
-  [12.3, 16.2, '数据来自 OpenRouter：458 个条目，排除别名、路由器与非文本模型。', 'Source: OpenRouter. 458 entries; aliases, routers and non-text models excluded.'],
-  [16.4, 20.8, '合并 :free / :batch 变体，并逐一验证可调用：332 个模型。', 'Variants merged, every endpoint verified: 332 callable models.'],
+  [12.3, 16.2, `从 OpenRouter 的 ${catalogue} 个条目中排除别名、路由器和非文本输出模型。`, `We filter aliases, routers and non-text outputs from ${catalogue} OpenRouter entries.`],
+  [16.4, 20.8, `合并变体后剩下 ${eligible} 个模型，其中 ${callable} 个有可用端点。`, `After merging variants, ${callable} of ${eligible} models have a live endpoint.`],
   [21.5, 26.8, '赛道 A · 代际指数：取名称中的第一个代际数字。', 'Track A · Generation Index: the first generation number in the name.'],
   [27.0, 30.5, '参数量、日期、构建号，一律跳过。', 'Parameter counts, dates and build stamps are skipped.'],
   [30.7, 33.8, '按十进制解读：Grok 4.20 记为 4.2。', 'Read as a decimal: Grok 4.20 scores 4.2.'],
   [34.3, 38.5, '赛道 B · 名称长度：每一个字符都算数。', 'Track B · Nomenclature Length: every character counts.'],
   [38.7, 41.8, '空格、连字符、括号，一视同仁。', 'Spaces, hyphens and parentheses included.'],
   [42.4, 46.0, '各厂商最佳模型，按代际指数排名。', 'Best model per vendor, ranked by Generation Index.'],
-  [46.2, 50.0, '冠军 Pareto 26.10 Preview：以年月为版本号，GI 是亚军的 4.3 倍。', 'Champion: Pareto 26.10 Preview. Calendar versioning, 4.3× the runner-up.'],
-  [50.2, 53.8, '赛道 B 冠军：Gemini 3.1 Pro Preview Custom Tools，35 个字符。', 'Track B champion: Gemini 3.1 Pro Preview Custom Tools, 35 characters.'],
-  [54.4, 57.1, '命名效率之王 o3：两个字符，三代。', 'Most efficient name: o3. Three generations, two characters.'],
-  [57.3, 59.9, '全行业版本号，每年膨胀 0.45 代。', 'Industry-wide, version numbers inflate 0.45 generations per year.'],
-  [60.1, 62.9, 'Meta 出现代际倒退：Llama 4 → Muse Spark 1.x。', 'Meta regressed: Llama 4 → Muse Spark 1.x.'],
+  [46.2, 50.0, `${winner.name} 以 ${winner.gi} 的代际指数拿下赛道 A 冠军。`, `${winner.name} wins Track A with a Generation Index of ${winner.gi}.`],
+  [50.2, 53.8, `${longest} 以 ${lengthB} 个字符拿下赛道 B 冠军。`, `${longest} wins Track B with ${lengthB} characters.`],
+  [54.4, 57.1, `${efficient.canonical_name} 用 ${efficient.nl} 个字符写出 ${efficient.gi} 代，命名效率最高。`, `${efficient.canonical_name} wins on efficiency with ${efficient.gi} generations in ${efficient.nl} characters.`],
+  [57.3, 59.9, `全行业版本号每年膨胀 ${velocity.toFixed(2)} 代。`, `Version numbers rise by ${velocity.toFixed(2)} generations per year.`],
+  [60.1, 62.9, `还有 ${dnq} 个模型没写代际数字，只参加赛道 B。`, `${dnq} names have no generation number and compete only on Track B.`],
   [63.3, 65.8, '零推理，零污染，零 token。', 'Zero inference. Zero contamination. Zero tokens.'],
   [66.2, 70.5, '只看名字。已在 GitHub 开源。', 'Names only. Open source on GitHub.'],
 ];
@@ -230,7 +235,7 @@ function title(t, s) {
   line(W / 2 - lw / 2, 580, W / 2 + lw / 2, 580, C.accent, 4);
   text('A Nomenclature-Centric Evaluation of Large Language Models', W / 2, 650,
        { font: F.serif, size: 50, align: 'center', italic: true, color: C.ink2, alpha: easeOut(prog(t, 8.0, 8.8)) });
-  const tags = ['protocol v1.0', '0 dependencies', '0 tokens spent', '332 models'];
+  const tags = ['protocol v1.0', '0 dependencies', '0 tokens spent', `${callable} models`];
   const gap = 28, tw = tags.map(x => measure(x, F.mono, 22) + 44);
   let x = W / 2 - (tw.reduce((a, b) => a + b) + gap * (tags.length - 1)) / 2;
   tags.forEach((tag, i) => {
@@ -258,8 +263,8 @@ function population(t, s) {
     { at: 14.4, label: 'platform routers', val: `− ${ex['platform router'] || 0}`, kind: 'minus' },
     { at: 14.9, label: 'meta-routers  (variable pricing)', val: `− ${ex['meta-router (variable pricing)'] || 0}`, kind: 'minus' },
     { at: 15.4, label: 'non-text output', val: `− ${ex['non-text output'] || 0}`, kind: 'minus' },
-    { at: 16.6, label: 'collapse :free / :batch variants', val: `→ ${D.evaluated}`, kind: 'merge' },
-    { at: 18.0, label: 'live endpoint check', val: `${D.callable} / ${D.evaluated}  ✓`, kind: 'check' },
+    { at: 16.6, label: 'collapse :free / :batch variants', val: `→ ${eligible}`, kind: 'merge' },
+    { at: 18.0, label: 'live endpoint check', val: `${callable} / ${eligible}  ✓`, kind: 'check' },
   ];
   rows.forEach((r, i) => {
     const q = easeOut(prog(t, r.at, r.at + 0.45));
@@ -273,17 +278,18 @@ function population(t, s) {
   let n = D.catalogue * easeOut(prog(t, 12.3, 13.4));
   const minus = D.catalogue - D.afterExclusion;
   n -= minus * easeInOut(prog(t, 13.9, 15.8));
-  n -= (D.afterExclusion - D.evaluated) * easeInOut(prog(t, 16.6, 17.6));
+  n -= (D.afterExclusion - eligible) * easeInOut(prog(t, 16.6, 17.6));
+  n -= (eligible - callable) * easeInOut(prog(t, 18.0, 19.6));
   const big = Math.round(n);
   text(String(big), 1560, 610, { font: F.serif, size: 300, align: 'center', color: t > 17.6 ? C.accent : C.ink });
-  text(t > 17.6 ? 'models evaluated' : 'in the population', 1560, 680, { font: F.mono, size: 26, align: 'center', color: C.ink2 });
+  text(t >= 19.6 ? 'models evaluated' : 'in the population', 1560, 680, { font: F.mono, size: 26, align: 'center', color: C.ink2 });
   // endpoint check dots
   const pc = prog(t, 18.0, 19.6);
   if (pc > 0) {
-    const cols = 42, size = 8, gap = 4, total = D.evaluated;
+    const cols = 42, size = 8, gap = 4, total = eligible;
     const gx = 1560 - (cols * (size + gap)) / 2, gy = 730;
     for (let i = 0; i < total; i++) {
-      const on = i < total * pc;
+      const on = i < callable * pc;
       rect(gx + (i % cols) * (size + gap), gy + Math.floor(i / cols) * (size + gap), size, size, on ? C.accent : C.rule, on ? 0.9 : 0.6, 2);
     }
   }
@@ -372,7 +378,7 @@ function trackB(t, s) {
   ctx.save(); ctx.globalAlpha = A;
   text('Track B', 160, 230, { font: F.serif, size: 64 });
   text('Nomenclature Length (NL): every character counts', 400, 228, { font: F.serif, size: 38, italic: true, color: C.ink2 });
-  const name = 'Gemini 3.1 Pro Preview Custom Tools';
+  const name = Array.from(longest);
   const size = 66, cw = measure('M', F.mono, size);
   const x0 = W / 2 - (name.length * cw) / 2, y = 520;
   const n = Math.floor(clamp((t - 34.9) / 3.3) * name.length + (t >= 38.2 ? 1 : 0));
@@ -388,7 +394,7 @@ function trackB(t, s) {
   // contrast: the shortest names
   const q = easeOut(prog(t, 39.0, 39.6));
   if (q > 0) {
-    const items = [['o3', 2], ['R1', 2], ['Hy3', 3]];
+    const items = window.DATA.shortest;
     items.forEach(([nm, v], i) => {
       const x = W / 2 - 360 + i * 360;
       const qi = easeOut(prog(t, 39.0 + i * 0.3, 39.6 + i * 0.3));
@@ -443,7 +449,7 @@ function results(t, s) {
   const nq = easeBack(prog(t, 47.8, 48.3));
   if (nq > 0) {
     ctx.save(); ctx.globalAlpha *= clamp(nq);
-    text('calendar versioning (YY.MM)  ·  4.3× the runner-up  ·  not to scale', x0 + 10, y0 - 46, { font: F.mono, size: 22, color: C.accent });
+    text(`Track A champion  ·  ${winner.vendor}  ·  GI = ${winner.gi}`, x0 + 10, y0 - 46, { font: F.mono, size: 22, color: C.accent });
     ctx.restore();
   }
   // Track B card
@@ -454,8 +460,8 @@ function results(t, s) {
     rect(160, cy - 42, 1600, 72, C.paperDeep, 1, 10);
     rect(160, cy - 42, 8, 72, C.accent, 1, 2);
     text('TRACK B CHAMPION', 200, cy - 2, { font: F.mono, size: 20, color: C.accent, spacing: 3 });
-    text('Gemini 3.1 Pro Preview Custom Tools', 520, cy + 6, { font: F.sans, size: 34, weight: 600 });
-    text('NL = 35', 1720, cy + 8, { font: F.serif, size: 46, align: 'right', color: C.accent });
+    text(longest, 520, cy + 6, { font: F.sans, size: 34, weight: 600 });
+    text(`NL = ${lengthB}`, 1720, cy + 8, { font: F.serif, size: 46, align: 'right', color: C.accent });
     ctx.restore();
   }
   ctx.restore();
@@ -466,9 +472,9 @@ function findings(t, s) {
   ctx.save(); ctx.globalAlpha = A;
   text('Findings', 160, 230, { font: F.serif, size: 64 });
   const cards = [
-    { at: 54.5, big: 'o3', unit: 'NE = 1.50', line1: 'Nomenclatural Efficiency', line2: 'three generations, two characters' },
+    { at: 54.5, big: efficient.canonical_name, unit: `NE = ${efficient.ne.toFixed(2)}`, line1: 'Nomenclatural Efficiency', line2: `${efficient.gi} generations, ${efficient.nl} characters` },
     { at: 57.3, big: `+${(window.DATA.velocity).toFixed(2)}`, unit: 'generations / year', line1: 'Industry Generational Velocity', line2: 'OLS fit of GI against listing date' },
-    { at: 60.1, big: '−1.13', unit: 'generations / year', line1: 'Meta: generational regression', line2: 'Llama 4  →  Muse Spark 1.x' },
+    { at: 60.1, big: String(dnq), unit: `of ${callable} models`, line1: 'No generation number', line2: 'Still eligible for Track B' },
   ];
   const cw = 500, gap = 50, x0 = W / 2 - (cw * 3 + gap * 2) / 2;
   cards.forEach((c, i) => {

@@ -2,30 +2,37 @@
   "meta": {
     "benchmaxx_version": "1.0.0",
     "protocol_version": "1.0",
-    "snapshot_date": "2026-10-17",
-    "retrieved_at": "2026-10-17T16:25:23+00:00",
+    "snapshot_date": "2026-12-19",
+    "retrieved_at": "2026-12-19T06:57:53+00:00",
     "callability_verified": true
   },
   "census": {
-    "catalogue_size": 470,
+    "catalogue_size": 477,
     "excluded": {
-      "alias": 19,
+      "alias": 28,
       "meta-router (variable pricing)": 2,
-      "non-text output": 14,
-      "platform router": 6
+      "non-text output": 18,
+      "platform router": 7
     },
-    "eligible_models": 340,
-    "uncallable": [],
-    "evaluated_models": 340,
-    "gi_qualified": 296,
+    "eligible_models": 313,
+    "uncallable": [
+      "anthropic/claude-mythos-5",
+      "anthropic/claude-mythos-5.1",
+      "anthropic/claude-mythos-5.2",
+      "google/gemini-2.5-pro-preview",
+      "openai/gpt-5.2-chat",
+      "openai/gpt-5.6-cyber"
+    ],
+    "evaluated_models": 307,
+    "gi_qualified": 263,
     "dnq": 44
   },
   "statistics": {
-    "gi_mean": 3.54,
-    "gi_median": 3.5,
-    "nl_mean": 14.51,
-    "nl_median": 14.0,
-    "velocity": 0.452
+    "gi_mean": 3.713,
+    "gi_median": 3.7,
+    "nl_mean": 14.43,
+    "nl_median": 14,
+    "velocity": 0.412
   },
   "vendors": [
     {
@@ -33,60 +40,72 @@
       "vendor_slugs": [
         "openai"
       ],
-      "models": 60,
-      "gi_coverage": 0.933,
-      "gi_max": 6.1,
-      "gi_median": 5.1,
-      "nl_mean": 12.07,
-      "velocity": 0.922
+      "models": 51,
+      "gi_coverage": 0.922,
+      "gi_max": 6.3,
+      "gi_median": 5.4,
+      "nl_mean": 12.8,
+      "velocity": 0.961
     },
     {
       "vendor": "Anthropic",
       "vendor_slugs": [
         "anthropic"
       ],
-      "models": 15,
+      "models": 16,
       "gi_coverage": 1.0,
       "gi_max": 5.5,
-      "gi_median": 4.8,
-      "nl_mean": 15.4,
-      "velocity": 1.009
+      "gi_median": 4.9,
+      "nl_mean": 15.44,
+      "velocity": 0.959
     },
     {
       "vendor": "Z.ai",
       "vendor_slugs": [
         "z-ai"
       ],
-      "models": 16,
+      "models": 15,
       "gi_coverage": 1.0,
-      "gi_max": 5.3,
-      "gi_median": 5.0,
-      "nl_mean": 9.38,
-      "velocity": 0.765
+      "gi_max": 5.4,
+      "gi_median": 5.1,
+      "nl_mean": 10.07,
+      "velocity": 0.728
     },
     {
-      "vendor": "StepFun",
+      "vendor": "Mistral",
       "vendor_slugs": [
-        "stepfun"
+        "mistralai"
       ],
-      "models": 3,
-      "gi_coverage": 1.0,
+      "models": 16,
+      "gi_coverage": 0.75,
       "gi_max": 5.0,
-      "gi_median": 3.7,
-      "nl_mean": 14,
-      "velocity": 2.2
+      "gi_median": 3.1500000000000004,
+      "nl_mean": 17.38,
+      "velocity": 1.022
     },
     {
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slugs": [
         "x-ai"
       ],
-      "models": 7,
+      "models": 6,
       "gi_coverage": 1.0,
       "gi_max": 4.7,
-      "gi_median": 4.3,
-      "nl_mean": 10.86,
-      "velocity": 2.161
+      "gi_median": 4.4,
+      "nl_mean": 10.33,
+      "velocity": 1.059
+    },
+    {
+      "vendor": "Upstage",
+      "vendor_slugs": [
+        "upstage"
+      ],
+      "models": 3,
+      "gi_coverage": 1.0,
+      "gi_max": 4.5,
+      "gi_median": 4.0,
+      "nl_mean": 16,
+      "velocity": 0.861
     },
     {
       "vendor": "DeepSeek",
@@ -96,9 +115,9 @@
       "models": 15,
       "gi_coverage": 1.0,
       "gi_max": 4.1,
-      "gi_median": 3.2,
-      "nl_mean": 17.07,
-      "velocity": 1.281
+      "gi_median": 4.0,
+      "nl_mean": 18.53,
+      "velocity": 1.01
     },
     {
       "vendor": "TheDrummer",
@@ -113,28 +132,28 @@
       "velocity": null
     },
     {
+      "vendor": "Qwen",
+      "vendor_slugs": [
+        "qwen"
+      ],
+      "models": 40,
+      "gi_coverage": 0.975,
+      "gi_max": 4.0,
+      "gi_median": 3.5,
+      "nl_mean": 16.95,
+      "velocity": 0.723
+    },
+    {
       "vendor": "Google",
       "vendor_slugs": [
         "google"
       ],
-      "models": 21,
-      "gi_coverage": 1.0,
+      "models": 22,
+      "gi_coverage": 0.955,
       "gi_max": 4.0,
-      "gi_median": 3.1,
-      "nl_mean": 17.9,
-      "velocity": 0.763
-    },
-    {
-      "vendor": "Mistral",
-      "vendor_slugs": [
-        "mistralai"
-      ],
-      "models": 20,
-      "gi_coverage": 0.65,
-      "gi_max": 4.0,
-      "gi_median": 3.0,
-      "nl_mean": 16.85,
-      "velocity": 0.495
+      "gi_median": 3.5,
+      "nl_mean": 17.09,
+      "velocity": 0.725
     },
     {
       "vendor": "Meta",
@@ -142,72 +161,48 @@
         "meta",
         "meta-llama"
       ],
-      "models": 16,
-      "gi_coverage": 0.812,
+      "models": 15,
+      "gi_coverage": 0.733,
       "gi_max": 4.0,
       "gi_median": 3.1,
-      "nl_mean": 18.06,
-      "velocity": -1.131
+      "nl_mean": 16,
+      "velocity": -1.127
+    },
+    {
+      "vendor": "MiniMax",
+      "vendor_slugs": [
+        "minimax"
+      ],
+      "models": 5,
+      "gi_coverage": 1.0,
+      "gi_max": 4.0,
+      "gi_median": 3.0,
+      "nl_mean": 12.4,
+      "velocity": 1.449
     },
     {
       "vendor": "Tencent",
       "vendor_slugs": [
         "tencent"
       ],
-      "models": 7,
-      "gi_coverage": 0.857,
-      "gi_max": 4.0,
-      "gi_median": 2.5,
-      "nl_mean": 11.43,
-      "velocity": -1.293
-    },
-    {
-      "vendor": "Nous",
-      "vendor_slugs": [
-        "nousresearch"
-      ],
-      "models": 3,
+      "models": 5,
       "gi_coverage": 1.0,
       "gi_max": 4.0,
-      "gi_median": 3.0,
-      "nl_mean": 18.67,
-      "velocity": 0.977
-    },
-    {
-      "vendor": "Upstage",
-      "vendor_slugs": [
-        "upstage"
-      ],
-      "models": 3,
-      "gi_coverage": 1.0,
-      "gi_max": 4.0,
-      "gi_median": 4.0,
-      "nl_mean": 11.33,
-      "velocity": 1.632
-    },
-    {
-      "vendor": "Qwen",
-      "vendor_slugs": [
-        "qwen"
-      ],
-      "models": 42,
-      "gi_coverage": 0.976,
-      "gi_max": 3.8,
-      "gi_median": 3.5,
-      "nl_mean": 18,
-      "velocity": 0.72
+      "gi_median": 2.0,
+      "nl_mean": 9.2,
+      "velocity": 8.788
     },
     {
       "vendor": "NVIDIA",
       "vendor_slugs": [
         "nvidia"
       ],
-      "models": 7,
+      "models": 6,
       "gi_coverage": 1.0,
       "gi_max": 3.5,
       "gi_median": 3.0,
-      "nl_mean": 20.71,
-      "velocity": 0.742
+      "nl_mean": 19.67,
+      "velocity": 0.717
     },
     {
       "vendor": "AionLabs",
@@ -222,76 +217,52 @@
       "velocity": 1.535
     },
     {
-      "vendor": "Sao10K",
-      "vendor_slugs": [
-        "sao10k"
-      ],
-      "models": 3,
-      "gi_coverage": 1.0,
-      "gi_max": 3.3,
-      "gi_median": 3.1,
-      "nl_mean": 21.67,
-      "velocity": 0.785
-    },
-    {
       "vendor": "inclusionAI",
       "vendor_slugs": [
         "inclusionai"
       ],
-      "models": 3,
+      "models": 5,
       "gi_coverage": 1.0,
-      "gi_max": 3.1,
-      "gi_median": 3.0,
-      "nl_mean": 15,
-      "velocity": 0.428
-    },
-    {
-      "vendor": "MiniMax",
-      "vendor_slugs": [
-        "minimax"
-      ],
-      "models": 8,
-      "gi_coverage": 1.0,
-      "gi_max": 3.0,
-      "gi_median": 2.05,
-      "nl_mean": 11.25,
-      "velocity": 1.56
+      "gi_max": 3.2,
+      "gi_median": 3.1,
+      "nl_mean": 14.8,
+      "velocity": 0.481
     },
     {
       "vendor": "MoonshotAI",
       "vendor_slugs": [
         "moonshotai"
       ],
-      "models": 7,
+      "models": 5,
       "gi_coverage": 1.0,
-      "gi_max": 3.0,
-      "gi_median": 2.5,
-      "nl_mean": 11.29,
-      "velocity": 0.989
+      "gi_max": 3.1,
+      "gi_median": 2.7,
+      "nl_mean": 10.4,
+      "velocity": 0.89
     },
     {
       "vendor": "Xiaomi",
       "vendor_slugs": [
         "xiaomi"
       ],
-      "models": 5,
+      "models": 4,
       "gi_coverage": 1.0,
       "gi_max": 2.6,
       "gi_median": 2.6,
-      "nl_mean": 14.8,
-      "velocity": 0.24
+      "nl_mean": 18,
+      "velocity": 0.0
     },
     {
       "vendor": "ByteDance Seed",
       "vendor_slugs": [
         "bytedance-seed"
       ],
-      "models": 6,
+      "models": 3,
       "gi_coverage": 1.0,
       "gi_max": 2.1,
       "gi_median": 2.0,
-      "nl_mean": 12.5,
-      "velocity": 0.606
+      "nl_mean": 13.33,
+      "velocity": 0.226
     },
     {
       "vendor": "Amazon",
@@ -299,11 +270,23 @@
         "amazon"
       ],
       "models": 5,
-      "gi_coverage": 1.0,
+      "gi_coverage": 0.8,
       "gi_max": 2.0,
       "gi_median": 1.0,
-      "nl_mean": 13.2,
-      "velocity": 0.566
+      "nl_mean": 12.2,
+      "velocity": 1.008
+    },
+    {
+      "vendor": "Thinking Machines",
+      "vendor_slugs": [
+        "thinkingmachines"
+      ],
+      "models": 4,
+      "gi_coverage": 0.5,
+      "gi_max": 2.0,
+      "gi_median": 2.0,
+      "nl_mean": 12.25,
+      "velocity": null
     },
     {
       "vendor": "Sakana",
@@ -322,11 +305,11 @@
       "vendor_slugs": [
         "cohere"
       ],
-      "models": 6,
+      "models": 5,
       "gi_coverage": 0.0,
       "gi_max": null,
       "gi_median": null,
-      "nl_mean": 15.67,
+      "nl_mean": 15.8,
       "velocity": null
     },
     {
@@ -340,27 +323,140 @@
       "gi_median": null,
       "nl_mean": 13.6,
       "velocity": null
+    },
+    {
+      "vendor": "ScaleDown",
+      "vendor_slugs": [
+        "scaledown"
+      ],
+      "models": 4,
+      "gi_coverage": 0.0,
+      "gi_max": null,
+      "gi_median": null,
+      "nl_mean": 9.25,
+      "velocity": null
     }
   ],
   "models": [
     {
-      "model_id": "unbiased/pareto-26.9",
-      "display_name": "Pareto 26.9",
-      "canonical_name": "Pareto 26.9",
-      "vendor": "unbiased",
-      "vendor_slug": "unbiased",
-      "released": "2026-10-13",
+      "model_id": "openai/gpt-6.3-astra",
+      "display_name": "OpenAI: GPT-6.3 Astra",
+      "canonical_name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-12-11",
       "slugs": [
-        "unbiased/pareto-26.9"
+        "openai/gpt-6.3-astra",
+        "openai/gpt-6.3-astra:batch"
       ],
-      "endpoints": 1,
-      "gi_raw": "26.9",
-      "gi": 26.9,
-      "nl": 11,
-      "ne": 2.4455,
+      "endpoints": 6,
+      "gi_raw": "6.3",
+      "gi": 6.3,
+      "nl": 13,
+      "ne": 0.4846,
       "rank_gi": 1,
-      "rank_nl": 238,
-      "rank_ne": 1
+      "rank_nl": 162,
+      "rank_ne": 34
+    },
+    {
+      "model_id": "openai/gpt-6.2-astra-pro",
+      "display_name": "OpenAI: GPT-6.2 Astra Pro",
+      "canonical_name": "GPT-6.2 Astra Pro",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-11-17",
+      "slugs": [
+        "openai/gpt-6.2-astra-pro",
+        "openai/gpt-6.2-astra-pro:batch"
+      ],
+      "endpoints": 5,
+      "gi_raw": "6.2",
+      "gi": 6.2,
+      "nl": 17,
+      "ne": 0.3647,
+      "rank_gi": 2,
+      "rank_nl": 77,
+      "rank_ne": 66
+    },
+    {
+      "model_id": "openai/gpt-6.2-sol-pro",
+      "display_name": "OpenAI: GPT-6.2 Sol Pro",
+      "canonical_name": "GPT-6.2 Sol Pro",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-11-17",
+      "slugs": [
+        "openai/gpt-6.2-sol-pro",
+        "openai/gpt-6.2-sol-pro:batch"
+      ],
+      "endpoints": 5,
+      "gi_raw": "6.2",
+      "gi": 6.2,
+      "nl": 15,
+      "ne": 0.4133,
+      "rank_gi": 2,
+      "rank_nl": 111,
+      "rank_ne": 51
+    },
+    {
+      "model_id": "openai/gpt-6.2-astra",
+      "display_name": "OpenAI: GPT-6.2 Astra",
+      "canonical_name": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-11-17",
+      "slugs": [
+        "openai/gpt-6.2-astra",
+        "openai/gpt-6.2-astra:batch"
+      ],
+      "endpoints": 7,
+      "gi_raw": "6.2",
+      "gi": 6.2,
+      "nl": 13,
+      "ne": 0.4769,
+      "rank_gi": 2,
+      "rank_nl": 162,
+      "rank_ne": 35
+    },
+    {
+      "model_id": "openai/gpt-6.2-sol",
+      "display_name": "OpenAI: GPT-6.2 Sol",
+      "canonical_name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-11-17",
+      "slugs": [
+        "openai/gpt-6.2-sol",
+        "openai/gpt-6.2-sol:batch"
+      ],
+      "endpoints": 7,
+      "gi_raw": "6.2",
+      "gi": 6.2,
+      "nl": 11,
+      "ne": 0.5636,
+      "rank_gi": 2,
+      "rank_nl": 216,
+      "rank_ne": 23
+    },
+    {
+      "model_id": "openai/gpt-6.1-terra-pro",
+      "display_name": "OpenAI: GPT-6.1 Terra Pro",
+      "canonical_name": "GPT-6.1 Terra Pro",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-10-26",
+      "slugs": [
+        "openai/gpt-6.1-terra-pro",
+        "openai/gpt-6.1-terra-pro:batch"
+      ],
+      "endpoints": 5,
+      "gi_raw": "6.1",
+      "gi": 6.1,
+      "nl": 17,
+      "ne": 0.3588,
+      "rank_gi": 6,
+      "rank_nl": 77,
+      "rank_ne": 72
     },
     {
       "model_id": "openai/gpt-6.1-sol-pro",
@@ -373,14 +469,34 @@
         "openai/gpt-6.1-sol-pro",
         "openai/gpt-6.1-sol-pro:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 6,
       "gi_raw": "6.1",
       "gi": 6.1,
       "nl": 15,
       "ne": 0.4067,
-      "rank_gi": 2,
-      "rank_nl": 125,
-      "rank_ne": 59
+      "rank_gi": 6,
+      "rank_nl": 111,
+      "rank_ne": 56
+    },
+    {
+      "model_id": "openai/gpt-6.1-terra",
+      "display_name": "OpenAI: GPT-6.1 Terra",
+      "canonical_name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "released": "2026-10-26",
+      "slugs": [
+        "openai/gpt-6.1-terra",
+        "openai/gpt-6.1-terra:batch"
+      ],
+      "endpoints": 6,
+      "gi_raw": "6.1",
+      "gi": 6.1,
+      "nl": 13,
+      "ne": 0.4692,
+      "rank_gi": 6,
+      "rank_nl": 162,
+      "rank_ne": 37
     },
     {
       "model_id": "openai/gpt-6.1-sol",
@@ -393,14 +509,14 @@
         "openai/gpt-6.1-sol",
         "openai/gpt-6.1-sol:batch"
       ],
-      "endpoints": 9,
+      "endpoints": 7,
       "gi_raw": "6.1",
       "gi": 6.1,
       "nl": 11,
       "ne": 0.5545,
-      "rank_gi": 2,
-      "rank_nl": 238,
-      "rank_ne": 29
+      "rank_gi": 6,
+      "rank_nl": 216,
+      "rank_ne": 25
     },
     {
       "model_id": "openai/gpt-6-astra-pro",
@@ -413,14 +529,14 @@
         "openai/gpt-6-astra-pro",
         "openai/gpt-6-astra-pro:batch"
       ],
-      "endpoints": 7,
+      "endpoints": 6,
       "gi_raw": "6",
       "gi": 6.0,
       "nl": 15,
       "ne": 0.4,
-      "rank_gi": 4,
-      "rank_nl": 125,
-      "rank_ne": 60
+      "rank_gi": 10,
+      "rank_nl": 111,
+      "rank_ne": 57
     },
     {
       "model_id": "openai/gpt-6-luna-pro",
@@ -433,14 +549,14 @@
         "openai/gpt-6-luna-pro",
         "openai/gpt-6-luna-pro:batch"
       ],
-      "endpoints": 7,
+      "endpoints": 5,
       "gi_raw": "6",
       "gi": 6.0,
       "nl": 14,
       "ne": 0.4286,
-      "rank_gi": 4,
-      "rank_nl": 147,
-      "rank_ne": 51
+      "rank_gi": 10,
+      "rank_nl": 135,
+      "rank_ne": 47
     },
     {
       "model_id": "openai/gpt-6-sol-pro",
@@ -453,14 +569,14 @@
         "openai/gpt-6-sol-pro",
         "openai/gpt-6-sol-pro:batch"
       ],
-      "endpoints": 7,
+      "endpoints": 5,
       "gi_raw": "6",
       "gi": 6.0,
       "nl": 13,
       "ne": 0.4615,
-      "rank_gi": 4,
-      "rank_nl": 177,
-      "rank_ne": 44
+      "rank_gi": 10,
+      "rank_nl": 162,
+      "rank_ne": 40
     },
     {
       "model_id": "openai/gpt-6-astra",
@@ -473,14 +589,14 @@
         "openai/gpt-6-astra",
         "openai/gpt-6-astra:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 7,
       "gi_raw": "6",
       "gi": 6.0,
       "nl": 11,
       "ne": 0.5455,
-      "rank_gi": 4,
-      "rank_nl": 238,
-      "rank_ne": 30
+      "rank_gi": 10,
+      "rank_nl": 216,
+      "rank_ne": 26
     },
     {
       "model_id": "openai/gpt-6-luna",
@@ -493,14 +609,14 @@
         "openai/gpt-6-luna",
         "openai/gpt-6-luna:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 7,
       "gi_raw": "6",
       "gi": 6.0,
       "nl": 10,
       "ne": 0.6,
-      "rank_gi": 4,
-      "rank_nl": 269,
-      "rank_ne": 20
+      "rank_gi": 10,
+      "rank_nl": 241,
+      "rank_ne": 18
     },
     {
       "model_id": "openai/gpt-6-sol",
@@ -513,14 +629,14 @@
         "openai/gpt-6-sol",
         "openai/gpt-6-sol:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 6,
       "gi_raw": "6",
       "gi": 6.0,
       "nl": 9,
       "ne": 0.6667,
-      "rank_gi": 4,
-      "rank_nl": 283,
-      "rank_ne": 16
+      "rank_gi": 10,
+      "rank_nl": 255,
+      "rank_ne": 15
     },
     {
       "model_id": "openai/gpt-5.6-terra-pro",
@@ -533,14 +649,14 @@
         "openai/gpt-5.6-terra-pro",
         "openai/gpt-5.6-terra-pro:batch"
       ],
-      "endpoints": 6,
+      "endpoints": 5,
       "gi_raw": "5.6",
       "gi": 5.6,
       "nl": 17,
       "ne": 0.3294,
-      "rank_gi": 10,
-      "rank_nl": 87,
-      "rank_ne": 88
+      "rank_gi": 16,
+      "rank_nl": 77,
+      "rank_ne": 87
     },
     {
       "model_id": "openai/gpt-5.6-luna-pro",
@@ -553,14 +669,14 @@
         "openai/gpt-5.6-luna-pro",
         "openai/gpt-5.6-luna-pro:batch"
       ],
-      "endpoints": 6,
+      "endpoints": 5,
       "gi_raw": "5.6",
       "gi": 5.6,
       "nl": 16,
       "ne": 0.35,
-      "rank_gi": 10,
-      "rank_nl": 102,
-      "rank_ne": 76
+      "rank_gi": 16,
+      "rank_nl": 92,
+      "rank_ne": 75
     },
     {
       "model_id": "openai/gpt-5.6-sol-pro",
@@ -573,14 +689,14 @@
         "openai/gpt-5.6-sol-pro",
         "openai/gpt-5.6-sol-pro:batch"
       ],
-      "endpoints": 6,
+      "endpoints": 5,
       "gi_raw": "5.6",
       "gi": 5.6,
       "nl": 15,
       "ne": 0.3733,
-      "rank_gi": 10,
-      "rank_nl": 125,
-      "rank_ne": 66
+      "rank_gi": 16,
+      "rank_nl": 111,
+      "rank_ne": 64
     },
     {
       "model_id": "openai/gpt-5.6-terra",
@@ -593,14 +709,14 @@
         "openai/gpt-5.6-terra",
         "openai/gpt-5.6-terra:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 5,
       "gi_raw": "5.6",
       "gi": 5.6,
       "nl": 13,
       "ne": 0.4308,
-      "rank_gi": 10,
-      "rank_nl": 177,
-      "rank_ne": 50
+      "rank_gi": 16,
+      "rank_nl": 162,
+      "rank_ne": 46
     },
     {
       "model_id": "openai/gpt-5.6-luna",
@@ -613,14 +729,14 @@
         "openai/gpt-5.6-luna",
         "openai/gpt-5.6-luna:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 6,
       "gi_raw": "5.6",
       "gi": 5.6,
       "nl": 12,
       "ne": 0.4667,
-      "rank_gi": 10,
-      "rank_nl": 214,
-      "rank_ne": 42
+      "rank_gi": 16,
+      "rank_nl": 200,
+      "rank_ne": 38
     },
     {
       "model_id": "openai/gpt-5.6-sol",
@@ -633,14 +749,33 @@
         "openai/gpt-5.6-sol",
         "openai/gpt-5.6-sol:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 6,
       "gi_raw": "5.6",
       "gi": 5.6,
       "nl": 11,
       "ne": 0.5091,
-      "rank_gi": 10,
-      "rank_nl": 238,
-      "rank_ne": 32
+      "rank_gi": 16,
+      "rank_nl": 216,
+      "rank_ne": 28
+    },
+    {
+      "model_id": "baidu/ernie-5.5-flash-preview",
+      "display_name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "canonical_name": "ERNIE-5.5-Flash-Preview",
+      "vendor": "Baidu",
+      "vendor_slug": "baidu",
+      "released": "2026-11-10",
+      "slugs": [
+        "baidu/ernie-5.5-flash-preview"
+      ],
+      "endpoints": 1,
+      "gi_raw": "5.5",
+      "gi": 5.5,
+      "nl": 23,
+      "ne": 0.2391,
+      "rank_gi": 22,
+      "rank_nl": 15,
+      "rank_ne": 137
     },
     {
       "model_id": "anthropic/claude-sonnet-5.5",
@@ -653,13 +788,13 @@
         "anthropic/claude-sonnet-5.5",
         "anthropic/claude-sonnet-5.5:batch"
       ],
-      "endpoints": 9,
+      "endpoints": 6,
       "gi_raw": "5.5",
       "gi": 5.5,
       "nl": 17,
       "ne": 0.3235,
-      "rank_gi": 16,
-      "rank_nl": 87,
+      "rank_gi": 22,
+      "rank_nl": 77,
       "rank_ne": 90
     },
     {
@@ -673,14 +808,14 @@
         "anthropic/claude-haiku-5.5",
         "anthropic/claude-haiku-5.5:batch"
       ],
-      "endpoints": 11,
+      "endpoints": 6,
       "gi_raw": "5.5",
       "gi": 5.5,
       "nl": 16,
       "ne": 0.3438,
-      "rank_gi": 16,
-      "rank_nl": 102,
-      "rank_ne": 79
+      "rank_gi": 22,
+      "rank_nl": 92,
+      "rank_ne": 78
     },
     {
       "model_id": "anthropic/claude-opus-5.5",
@@ -693,14 +828,14 @@
         "anthropic/claude-opus-5.5",
         "anthropic/claude-opus-5.5:batch"
       ],
-      "endpoints": 12,
+      "endpoints": 7,
       "gi_raw": "5.5",
       "gi": 5.5,
       "nl": 15,
       "ne": 0.3667,
-      "rank_gi": 16,
-      "rank_nl": 125,
-      "rank_ne": 67
+      "rank_gi": 22,
+      "rank_nl": 111,
+      "rank_ne": 65
     },
     {
       "model_id": "openai/gpt-5.5-pro",
@@ -713,14 +848,14 @@
         "openai/gpt-5.5-pro",
         "openai/gpt-5.5-pro:batch"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": "5.5",
       "gi": 5.5,
       "nl": 11,
       "ne": 0.5,
-      "rank_gi": 16,
-      "rank_nl": 238,
-      "rank_ne": 33
+      "rank_gi": 22,
+      "rank_nl": 216,
+      "rank_ne": 29
     },
     {
       "model_id": "openai/gpt-5.5",
@@ -733,14 +868,14 @@
         "openai/gpt-5.5",
         "openai/gpt-5.5:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 4,
       "gi_raw": "5.5",
       "gi": 5.5,
       "nl": 7,
       "ne": 0.7857,
-      "rank_gi": 16,
-      "rank_nl": 309,
-      "rank_ne": 8
+      "rank_gi": 22,
+      "rank_nl": 281,
+      "rank_ne": 6
     },
     {
       "model_id": "openai/gpt-5.4-mini",
@@ -753,14 +888,14 @@
         "openai/gpt-5.4-mini",
         "openai/gpt-5.4-mini:batch"
       ],
-      "endpoints": 6,
+      "endpoints": 4,
       "gi_raw": "5.4",
       "gi": 5.4,
       "nl": 12,
       "ne": 0.45,
-      "rank_gi": 21,
-      "rank_nl": 214,
-      "rank_ne": 46
+      "rank_gi": 28,
+      "rank_nl": 200,
+      "rank_ne": 41
     },
     {
       "model_id": "openai/gpt-5.4-nano",
@@ -773,14 +908,14 @@
         "openai/gpt-5.4-nano",
         "openai/gpt-5.4-nano:batch"
       ],
-      "endpoints": 5,
+      "endpoints": 3,
       "gi_raw": "5.4",
       "gi": 5.4,
       "nl": 12,
       "ne": 0.45,
-      "rank_gi": 21,
-      "rank_nl": 214,
-      "rank_ne": 46
+      "rank_gi": 28,
+      "rank_nl": 200,
+      "rank_ne": 41
     },
     {
       "model_id": "openai/gpt-5.4-pro",
@@ -793,14 +928,14 @@
         "openai/gpt-5.4-pro",
         "openai/gpt-5.4-pro:batch"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "5.4",
       "gi": 5.4,
       "nl": 11,
       "ne": 0.4909,
-      "rank_gi": 21,
-      "rank_nl": 238,
-      "rank_ne": 40
+      "rank_gi": 28,
+      "rank_nl": 216,
+      "rank_ne": 33
     },
     {
       "model_id": "openai/gpt-5.4",
@@ -813,14 +948,52 @@
         "openai/gpt-5.4",
         "openai/gpt-5.4:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 4,
       "gi_raw": "5.4",
       "gi": 5.4,
       "nl": 7,
       "ne": 0.7714,
-      "rank_gi": 21,
-      "rank_nl": 309,
-      "rank_ne": 9
+      "rank_gi": 28,
+      "rank_nl": 281,
+      "rank_ne": 7
+    },
+    {
+      "model_id": "z-ai/glm-5.4",
+      "display_name": "Z.ai: GLM 5.4",
+      "canonical_name": "GLM 5.4",
+      "vendor": "Z.ai",
+      "vendor_slug": "z-ai",
+      "released": "2026-12-02",
+      "slugs": [
+        "z-ai/glm-5.4"
+      ],
+      "endpoints": 12,
+      "gi_raw": "5.4",
+      "gi": 5.4,
+      "nl": 7,
+      "ne": 0.7714,
+      "rank_gi": 28,
+      "rank_nl": 281,
+      "rank_ne": 7
+    },
+    {
+      "model_id": "z-ai/glm-5.3-flashx-legal",
+      "display_name": "Z.ai: GLM 5.3 FlashX Legal",
+      "canonical_name": "GLM 5.3 FlashX Legal",
+      "vendor": "Z.ai",
+      "vendor_slug": "z-ai",
+      "released": "2026-11-02",
+      "slugs": [
+        "z-ai/glm-5.3-flashx-legal"
+      ],
+      "endpoints": 1,
+      "gi_raw": "5.3",
+      "gi": 5.3,
+      "nl": 20,
+      "ne": 0.265,
+      "rank_gi": 33,
+      "rank_nl": 43,
+      "rank_ne": 128
     },
     {
       "model_id": "z-ai/glm-5.3-flashx",
@@ -837,9 +1010,9 @@
       "gi": 5.3,
       "nl": 14,
       "ne": 0.3786,
-      "rank_gi": 25,
-      "rank_nl": 147,
-      "rank_ne": 64
+      "rank_gi": 33,
+      "rank_nl": 135,
+      "rank_ne": 62
     },
     {
       "model_id": "openai/gpt-5.3-codex",
@@ -856,9 +1029,9 @@
       "gi": 5.3,
       "nl": 13,
       "ne": 0.4077,
-      "rank_gi": 25,
-      "rank_nl": 177,
-      "rank_ne": 56
+      "rank_gi": 33,
+      "rank_nl": 162,
+      "rank_ne": 53
     },
     {
       "model_id": "z-ai/glm-5.3-flash",
@@ -869,16 +1042,17 @@
       "released": "2026-08-26",
       "slugs": [
         "z-ai/glm-5.3-flash",
-        "z-ai/glm-5.3-flash:batch"
+        "z-ai/glm-5.3-flash:batch",
+        "z-ai/glm-5.3-flash:tee"
       ],
-      "endpoints": 36,
+      "endpoints": 50,
       "gi_raw": "5.3",
       "gi": 5.3,
       "nl": 13,
       "ne": 0.4077,
-      "rank_gi": 25,
-      "rank_nl": 177,
-      "rank_ne": 56
+      "rank_gi": 33,
+      "rank_nl": 162,
+      "rank_ne": 53
     },
     {
       "model_id": "z-ai/glm-5.3-prime",
@@ -895,9 +1069,9 @@
       "gi": 5.3,
       "nl": 13,
       "ne": 0.4077,
-      "rank_gi": 25,
-      "rank_nl": 177,
-      "rank_ne": 56
+      "rank_gi": 33,
+      "rank_nl": 162,
+      "rank_ne": 53
     },
     {
       "model_id": "z-ai/glm-5.3",
@@ -908,16 +1082,37 @@
       "released": "2026-08-18",
       "slugs": [
         "z-ai/glm-5.3",
-        "z-ai/glm-5.3:batch"
+        "z-ai/glm-5.3:batch",
+        "z-ai/glm-5.3:free"
       ],
-      "endpoints": 47,
+      "endpoints": 56,
       "gi_raw": "5.3",
       "gi": 5.3,
       "nl": 7,
       "ne": 0.7571,
-      "rank_gi": 25,
-      "rank_nl": 309,
-      "rank_ne": 10
+      "rank_gi": 33,
+      "rank_nl": 281,
+      "rank_ne": 9
+    },
+    {
+      "model_id": "anthropic/claude-fable-5.2",
+      "display_name": "Anthropic: Claude Fable 5.2",
+      "canonical_name": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "vendor_slug": "anthropic",
+      "released": "2026-11-09",
+      "slugs": [
+        "anthropic/claude-fable-5.2",
+        "anthropic/claude-fable-5.2:batch"
+      ],
+      "endpoints": 5,
+      "gi_raw": "5.2",
+      "gi": 5.2,
+      "nl": 16,
+      "ne": 0.325,
+      "rank_gi": 39,
+      "rank_nl": 92,
+      "rank_ne": 89
     },
     {
       "model_id": "openai/gpt-5.2-codex",
@@ -934,28 +1129,9 @@
       "gi": 5.2,
       "nl": 13,
       "ne": 0.4,
-      "rank_gi": 30,
-      "rank_nl": 177,
-      "rank_ne": 60
-    },
-    {
-      "model_id": "openai/gpt-5.2-chat",
-      "display_name": "OpenAI: GPT-5.2 Chat",
-      "canonical_name": "GPT-5.2 Chat",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-12-10",
-      "slugs": [
-        "openai/gpt-5.2-chat"
-      ],
-      "endpoints": 1,
-      "gi_raw": "5.2",
-      "gi": 5.2,
-      "nl": 12,
-      "ne": 0.4333,
-      "rank_gi": 30,
-      "rank_nl": 214,
-      "rank_ne": 49
+      "rank_gi": 39,
+      "rank_nl": 162,
+      "rank_ne": 57
     },
     {
       "model_id": "openai/gpt-5.2-pro",
@@ -968,14 +1144,14 @@
         "openai/gpt-5.2-pro",
         "openai/gpt-5.2-pro:batch"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "5.2",
       "gi": 5.2,
       "nl": 11,
       "ne": 0.4727,
-      "rank_gi": 30,
-      "rank_nl": 238,
-      "rank_ne": 41
+      "rank_gi": 39,
+      "rank_nl": 216,
+      "rank_ne": 36
     },
     {
       "model_id": "openai/gpt-5.2",
@@ -988,14 +1164,14 @@
         "openai/gpt-5.2",
         "openai/gpt-5.2:batch"
       ],
-      "endpoints": 5,
+      "endpoints": 4,
       "gi_raw": "5.2",
       "gi": 5.2,
       "nl": 7,
       "ne": 0.7429,
-      "rank_gi": 30,
-      "rank_nl": 309,
-      "rank_ne": 11
+      "rank_gi": 39,
+      "rank_nl": 281,
+      "rank_ne": 10
     },
     {
       "model_id": "z-ai/glm-5.2",
@@ -1007,14 +1183,14 @@
       "slugs": [
         "z-ai/glm-5.2"
       ],
-      "endpoints": 34,
+      "endpoints": 23,
       "gi_raw": "5.2",
       "gi": 5.2,
       "nl": 7,
       "ne": 0.7429,
-      "rank_gi": 30,
-      "rank_nl": 309,
-      "rank_ne": 11
+      "rank_gi": 39,
+      "rank_nl": 281,
+      "rank_ne": 10
     },
     {
       "model_id": "openai/gpt-5.1-codex-mini",
@@ -1031,9 +1207,9 @@
       "gi": 5.1,
       "nl": 18,
       "ne": 0.2833,
-      "rank_gi": 35,
-      "rank_nl": 78,
-      "rank_ne": 110
+      "rank_gi": 44,
+      "rank_nl": 67,
+      "rank_ne": 112
     },
     {
       "model_id": "openai/gpt-5.1-codex-max",
@@ -1050,9 +1226,9 @@
       "gi": 5.1,
       "nl": 17,
       "ne": 0.3,
-      "rank_gi": 35,
-      "rank_nl": 87,
-      "rank_ne": 100
+      "rank_gi": 44,
+      "rank_nl": 77,
+      "rank_ne": 102
     },
     {
       "model_id": "anthropic/claude-fable-5.1",
@@ -1065,14 +1241,14 @@
         "anthropic/claude-fable-5.1",
         "anthropic/claude-fable-5.1:batch"
       ],
-      "endpoints": 5,
+      "endpoints": 4,
       "gi_raw": "5.1",
       "gi": 5.1,
       "nl": 16,
       "ne": 0.3187,
-      "rank_gi": 35,
-      "rank_nl": 102,
-      "rank_ne": 92
+      "rank_gi": 44,
+      "rank_nl": 92,
+      "rank_ne": 93
     },
     {
       "model_id": "openai/gpt-5.1-codex",
@@ -1089,9 +1265,9 @@
       "gi": 5.1,
       "nl": 13,
       "ne": 0.3923,
-      "rank_gi": 35,
-      "rank_nl": 177,
-      "rank_ne": 62
+      "rank_gi": 44,
+      "rank_nl": 162,
+      "rank_ne": 60
     },
     {
       "model_id": "openai/gpt-5.1",
@@ -1104,14 +1280,14 @@
         "openai/gpt-5.1",
         "openai/gpt-5.1:batch"
       ],
-      "endpoints": 6,
+      "endpoints": 4,
       "gi_raw": "5.1",
       "gi": 5.1,
       "nl": 7,
       "ne": 0.7286,
-      "rank_gi": 35,
-      "rank_nl": 309,
-      "rank_ne": 13
+      "rank_gi": 44,
+      "rank_nl": 281,
+      "rank_ne": 12
     },
     {
       "model_id": "z-ai/glm-5.1",
@@ -1121,16 +1297,17 @@
       "vendor_slug": "z-ai",
       "released": "2026-04-07",
       "slugs": [
-        "z-ai/glm-5.1"
+        "z-ai/glm-5.1",
+        "z-ai/glm-5.1:tee"
       ],
-      "endpoints": 13,
+      "endpoints": 6,
       "gi_raw": "5.1",
       "gi": 5.1,
       "nl": 7,
       "ne": 0.7286,
-      "rank_gi": 35,
-      "rank_nl": 309,
-      "rank_ne": 13
+      "rank_gi": 44,
+      "rank_nl": 281,
+      "rank_ne": 12
     },
     {
       "model_id": "anthropic/claude-sonnet-5",
@@ -1143,14 +1320,33 @@
         "anthropic/claude-sonnet-5",
         "anthropic/claude-sonnet-5:batch"
       ],
-      "endpoints": 11,
+      "endpoints": 5,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 15,
       "ne": 0.3333,
-      "rank_gi": 41,
-      "rank_nl": 125,
-      "rank_ne": 83
+      "rank_gi": 50,
+      "rank_nl": 111,
+      "rank_ne": 82
+    },
+    {
+      "model_id": "mistralai/mistral-5-flash",
+      "display_name": "Mistral: Mistral 5 Flash",
+      "canonical_name": "Mistral 5 Flash",
+      "vendor": "Mistral",
+      "vendor_slug": "mistralai",
+      "released": "2026-12-17",
+      "slugs": [
+        "mistralai/mistral-5-flash"
+      ],
+      "endpoints": 2,
+      "gi_raw": "5",
+      "gi": 5.0,
+      "nl": 15,
+      "ne": 0.3333,
+      "rank_gi": 50,
+      "rank_nl": 111,
+      "rank_ne": 82
     },
     {
       "model_id": "anthropic/claude-fable-5",
@@ -1163,33 +1359,33 @@
         "anthropic/claude-fable-5",
         "anthropic/claude-fable-5:batch"
       ],
-      "endpoints": 7,
-      "gi_raw": "5",
-      "gi": 5.0,
-      "nl": 14,
-      "ne": 0.3571,
-      "rank_gi": 41,
-      "rank_nl": 147,
-      "rank_ne": 74
-    },
-    {
-      "model_id": "stepfun/step-5-preview",
-      "display_name": "StepFun: Step 5 Preview",
-      "canonical_name": "Step 5 Preview",
-      "vendor": "StepFun",
-      "vendor_slug": "stepfun",
-      "released": "2026-10-08",
-      "slugs": [
-        "stepfun/step-5-preview"
-      ],
       "endpoints": 4,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 14,
       "ne": 0.3571,
-      "rank_gi": 41,
-      "rank_nl": 147,
-      "rank_ne": 74
+      "rank_gi": 50,
+      "rank_nl": 135,
+      "rank_ne": 73
+    },
+    {
+      "model_id": "mistralai/mistral-5-nano",
+      "display_name": "Mistral: Mistral 5 Nano",
+      "canonical_name": "Mistral 5 Nano",
+      "vendor": "Mistral",
+      "vendor_slug": "mistralai",
+      "released": "2026-12-17",
+      "slugs": [
+        "mistralai/mistral-5-nano"
+      ],
+      "endpoints": 2,
+      "gi_raw": "5",
+      "gi": 5.0,
+      "nl": 14,
+      "ne": 0.3571,
+      "rank_gi": 50,
+      "rank_nl": 135,
+      "rank_ne": 73
     },
     {
       "model_id": "anthropic/claude-opus-5",
@@ -1202,14 +1398,14 @@
         "anthropic/claude-opus-5",
         "anthropic/claude-opus-5:batch"
       ],
-      "endpoints": 12,
+      "endpoints": 7,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 13,
       "ne": 0.3846,
-      "rank_gi": 41,
-      "rank_nl": 177,
-      "rank_ne": 63
+      "rank_gi": 50,
+      "rank_nl": 162,
+      "rank_ne": 61
     },
     {
       "model_id": "z-ai/glm-5v-turbo",
@@ -1226,28 +1422,9 @@
       "gi": 5.0,
       "nl": 12,
       "ne": 0.4167,
-      "rank_gi": 41,
-      "rank_nl": 214,
-      "rank_ne": 54
-    },
-    {
-      "model_id": "z-ai/glm-5-turbo",
-      "display_name": "Z.ai: GLM 5 Turbo",
-      "canonical_name": "GLM 5 Turbo",
-      "vendor": "Z.ai",
-      "vendor_slug": "z-ai",
-      "released": "2026-03-15",
-      "slugs": [
-        "z-ai/glm-5-turbo"
-      ],
-      "endpoints": 1,
-      "gi_raw": "5",
-      "gi": 5.0,
-      "nl": 11,
-      "ne": 0.4545,
-      "rank_gi": 41,
-      "rank_nl": 238,
-      "rank_ne": 45
+      "rank_gi": 50,
+      "rank_nl": 200,
+      "rank_ne": 50
     },
     {
       "model_id": "openai/gpt-5-mini",
@@ -1257,17 +1434,16 @@
       "vendor_slug": "openai",
       "released": "2025-08-07",
       "slugs": [
-        "openai/gpt-5-mini",
-        "openai/gpt-5-mini:batch"
+        "openai/gpt-5-mini"
       ],
-      "endpoints": 5,
+      "endpoints": 1,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 10,
       "ne": 0.5,
-      "rank_gi": 41,
-      "rank_nl": 269,
-      "rank_ne": 33
+      "rank_gi": 50,
+      "rank_nl": 241,
+      "rank_ne": 29
     },
     {
       "model_id": "openai/gpt-5-nano",
@@ -1277,17 +1453,16 @@
       "vendor_slug": "openai",
       "released": "2025-08-07",
       "slugs": [
-        "openai/gpt-5-nano",
-        "openai/gpt-5-nano:batch"
+        "openai/gpt-5-nano"
       ],
-      "endpoints": 5,
+      "endpoints": 1,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 10,
       "ne": 0.5,
-      "rank_gi": 41,
-      "rank_nl": 269,
-      "rank_ne": 33
+      "rank_gi": 50,
+      "rank_nl": 241,
+      "rank_ne": 29
     },
     {
       "model_id": "writer/palmyra-x5",
@@ -1304,29 +1479,28 @@
       "gi": 5.0,
       "nl": 10,
       "ne": 0.5,
-      "rank_gi": 41,
-      "rank_nl": 269,
-      "rank_ne": 33
+      "rank_gi": 50,
+      "rank_nl": 241,
+      "rank_ne": 29
     },
     {
-      "model_id": "openai/gpt-5-pro",
-      "display_name": "OpenAI: GPT-5 Pro",
-      "canonical_name": "GPT-5 Pro",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-10-06",
+      "model_id": "stepfun/step-5",
+      "display_name": "StepFun: Step 5",
+      "canonical_name": "Step 5",
+      "vendor": "StepFun",
+      "vendor_slug": "stepfun",
+      "released": "2026-11-30",
       "slugs": [
-        "openai/gpt-5-pro",
-        "openai/gpt-5-pro:batch"
+        "stepfun/step-5"
       ],
       "endpoints": 2,
       "gi_raw": "5",
       "gi": 5.0,
-      "nl": 9,
-      "ne": 0.5556,
-      "rank_gi": 41,
-      "rank_nl": 283,
-      "rank_ne": 28
+      "nl": 6,
+      "ne": 0.8333,
+      "rank_gi": 50,
+      "rank_nl": 300,
+      "rank_ne": 4
     },
     {
       "model_id": "openai/gpt-5",
@@ -1336,17 +1510,16 @@
       "vendor_slug": "openai",
       "released": "2025-08-07",
       "slugs": [
-        "openai/gpt-5",
-        "openai/gpt-5:batch"
+        "openai/gpt-5"
       ],
-      "endpoints": 4,
+      "endpoints": 1,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 5,
       "ne": 1.0,
-      "rank_gi": 41,
-      "rank_nl": 331,
-      "rank_ne": 3
+      "rank_gi": 50,
+      "rank_nl": 303,
+      "rank_ne": 2
     },
     {
       "model_id": "z-ai/glm-5",
@@ -1358,14 +1531,14 @@
       "slugs": [
         "z-ai/glm-5"
       ],
-      "endpoints": 8,
+      "endpoints": 4,
       "gi_raw": "5",
       "gi": 5.0,
       "nl": 5,
       "ne": 1.0,
-      "rank_gi": 41,
-      "rank_nl": 331,
-      "rank_ne": 3
+      "rank_gi": 50,
+      "rank_nl": 303,
+      "rank_ne": 2
     },
     {
       "model_id": "anthropic/claude-opus-4.8",
@@ -1378,14 +1551,14 @@
         "anthropic/claude-opus-4.8",
         "anthropic/claude-opus-4.8:batch"
       ],
-      "endpoints": 12,
+      "endpoints": 5,
       "gi_raw": "4.8",
       "gi": 4.8,
       "nl": 15,
       "ne": 0.32,
-      "rank_gi": 53,
-      "rank_nl": 125,
-      "rank_ne": 91
+      "rank_gi": 62,
+      "rank_nl": 111,
+      "rank_ne": 92
     },
     {
       "model_id": "anthropic/claude-opus-4.7",
@@ -1398,14 +1571,14 @@
         "anthropic/claude-opus-4.7",
         "anthropic/claude-opus-4.7:batch"
       ],
-      "endpoints": 9,
+      "endpoints": 5,
       "gi_raw": "4.7",
       "gi": 4.7,
       "nl": 15,
       "ne": 0.3133,
-      "rank_gi": 54,
-      "rank_nl": 125,
-      "rank_ne": 94
+      "rank_gi": 63,
+      "rank_nl": 111,
+      "rank_ne": 95
     },
     {
       "model_id": "z-ai/glm-4.7-flash",
@@ -1417,33 +1590,34 @@
       "slugs": [
         "z-ai/glm-4.7-flash"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": "4.7",
       "gi": 4.7,
       "nl": 13,
       "ne": 0.3615,
-      "rank_gi": 54,
-      "rank_nl": 177,
-      "rank_ne": 73
+      "rank_gi": 63,
+      "rank_nl": 162,
+      "rank_ne": 71
     },
     {
       "model_id": "x-ai/grok-4.7",
-      "display_name": "SpaceXAI: Grok 4.7",
+      "display_name": "SpaceXSI: Grok 4.7",
       "canonical_name": "Grok 4.7",
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slug": "x-ai",
       "released": "2026-09-21",
       "slugs": [
-        "x-ai/grok-4.7"
+        "x-ai/grok-4.7",
+        "x-ai/grok-4.7:batch"
       ],
-      "endpoints": 5,
+      "endpoints": 7,
       "gi_raw": "4.7",
       "gi": 4.7,
       "nl": 8,
       "ne": 0.5875,
-      "rank_gi": 54,
-      "rank_nl": 298,
-      "rank_ne": 21
+      "rank_gi": 63,
+      "rank_nl": 271,
+      "rank_ne": 19
     },
     {
       "model_id": "z-ai/glm-4.7",
@@ -1455,14 +1629,14 @@
       "slugs": [
         "z-ai/glm-4.7"
       ],
-      "endpoints": 7,
+      "endpoints": 2,
       "gi_raw": "4.7",
       "gi": 4.7,
       "nl": 7,
       "ne": 0.6714,
-      "rank_gi": 54,
-      "rank_nl": 309,
-      "rank_ne": 15
+      "rank_gi": 63,
+      "rank_nl": 281,
+      "rank_ne": 14
     },
     {
       "model_id": "anthropic/claude-sonnet-4.6",
@@ -1475,14 +1649,14 @@
         "anthropic/claude-sonnet-4.6",
         "anthropic/claude-sonnet-4.6:batch"
       ],
-      "endpoints": 10,
+      "endpoints": 5,
       "gi_raw": "4.6",
       "gi": 4.6,
       "nl": 17,
       "ne": 0.2706,
-      "rank_gi": 58,
-      "rank_nl": 87,
-      "rank_ne": 121
+      "rank_gi": 67,
+      "rank_nl": 77,
+      "rank_ne": 120
     },
     {
       "model_id": "anthropic/claude-opus-4.6",
@@ -1495,33 +1669,34 @@
         "anthropic/claude-opus-4.6",
         "anthropic/claude-opus-4.6:batch"
       ],
-      "endpoints": 7,
+      "endpoints": 5,
       "gi_raw": "4.6",
       "gi": 4.6,
       "nl": 15,
       "ne": 0.3067,
-      "rank_gi": 58,
-      "rank_nl": 125,
-      "rank_ne": 99
+      "rank_gi": 67,
+      "rank_nl": 111,
+      "rank_ne": 101
     },
     {
       "model_id": "x-ai/grok-4.6",
-      "display_name": "SpaceXAI: Grok 4.6",
+      "display_name": "SpaceXSI: Grok 4.6",
       "canonical_name": "Grok 4.6",
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slug": "x-ai",
       "released": "2026-08-12",
       "slugs": [
-        "x-ai/grok-4.6"
+        "x-ai/grok-4.6",
+        "x-ai/grok-4.6:batch"
       ],
-      "endpoints": 6,
+      "endpoints": 5,
       "gi_raw": "4.6",
       "gi": 4.6,
       "nl": 8,
       "ne": 0.575,
-      "rank_gi": 58,
-      "rank_nl": 298,
-      "rank_ne": 23
+      "rank_gi": 67,
+      "rank_nl": 271,
+      "rank_ne": 21
     },
     {
       "model_id": "z-ai/glm-4.6v",
@@ -1533,14 +1708,14 @@
       "slugs": [
         "z-ai/glm-4.6v"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "4.6",
       "gi": 4.6,
       "nl": 8,
       "ne": 0.575,
-      "rank_gi": 58,
-      "rank_nl": 298,
-      "rank_ne": 23
+      "rank_gi": 67,
+      "rank_nl": 271,
+      "rank_ne": 21
     },
     {
       "model_id": "z-ai/glm-4.6",
@@ -1552,14 +1727,14 @@
       "slugs": [
         "z-ai/glm-4.6"
       ],
-      "endpoints": 5,
+      "endpoints": 2,
       "gi_raw": "4.6",
       "gi": 4.6,
       "nl": 7,
       "ne": 0.6571,
-      "rank_gi": 58,
-      "rank_nl": 309,
-      "rank_ne": 18
+      "rank_gi": 67,
+      "rank_nl": 281,
+      "rank_ne": 17
     },
     {
       "model_id": "anthropic/claude-sonnet-4.5",
@@ -1569,16 +1744,15 @@
       "vendor_slug": "anthropic",
       "released": "2025-09-29",
       "slugs": [
-        "anthropic/claude-sonnet-4.5",
-        "anthropic/claude-sonnet-4.5:batch"
+        "anthropic/claude-sonnet-4.5"
       ],
-      "endpoints": 8,
+      "endpoints": 1,
       "gi_raw": "4.5",
       "gi": 4.5,
       "nl": 17,
       "ne": 0.2647,
-      "rank_gi": 63,
-      "rank_nl": 87,
+      "rank_gi": 72,
+      "rank_nl": 77,
       "rank_ne": 129
     },
     {
@@ -1592,14 +1766,14 @@
         "anthropic/claude-haiku-4.5",
         "anthropic/claude-haiku-4.5:batch"
       ],
-      "endpoints": 9,
+      "endpoints": 4,
       "gi_raw": "4.5",
       "gi": 4.5,
       "nl": 16,
       "ne": 0.2812,
-      "rank_gi": 63,
-      "rank_nl": 102,
-      "rank_ne": 111
+      "rank_gi": 72,
+      "rank_nl": 92,
+      "rank_ne": 113
     },
     {
       "model_id": "anthropic/claude-opus-4.5",
@@ -1612,14 +1786,33 @@
         "anthropic/claude-opus-4.5",
         "anthropic/claude-opus-4.5:batch"
       ],
-      "endpoints": 7,
+      "endpoints": 5,
       "gi_raw": "4.5",
       "gi": 4.5,
       "nl": 15,
       "ne": 0.3,
-      "rank_gi": 63,
-      "rank_nl": 125,
-      "rank_ne": 100
+      "rank_gi": 72,
+      "rank_nl": 111,
+      "rank_ne": 102
+    },
+    {
+      "model_id": "upstage/solar-mini-4-5",
+      "display_name": "Upstage: Solar Mini 4.5",
+      "canonical_name": "Solar Mini 4.5",
+      "vendor": "Upstage",
+      "vendor_slug": "upstage",
+      "released": "2026-11-24",
+      "slugs": [
+        "upstage/solar-mini-4-5"
+      ],
+      "endpoints": 1,
+      "gi_raw": "4.5",
+      "gi": 4.5,
+      "nl": 14,
+      "ne": 0.3214,
+      "rank_gi": 72,
+      "rank_nl": 135,
+      "rank_ne": 91
     },
     {
       "model_id": "z-ai/glm-4.5-air",
@@ -1631,20 +1824,20 @@
       "slugs": [
         "z-ai/glm-4.5-air"
       ],
-      "endpoints": 3,
+      "endpoints": 2,
       "gi_raw": "4.5",
       "gi": 4.5,
       "nl": 11,
       "ne": 0.4091,
-      "rank_gi": 63,
-      "rank_nl": 238,
-      "rank_ne": 55
+      "rank_gi": 72,
+      "rank_nl": 216,
+      "rank_ne": 52
     },
     {
       "model_id": "x-ai/grok-4.5",
-      "display_name": "SpaceXAI: Grok 4.5",
+      "display_name": "SpaceXSI: Grok 4.5",
       "canonical_name": "Grok 4.5",
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slug": "x-ai",
       "released": "2026-07-08",
       "slugs": [
@@ -1655,53 +1848,15 @@
       "gi": 4.5,
       "nl": 8,
       "ne": 0.5625,
-      "rank_gi": 63,
-      "rank_nl": 298,
-      "rank_ne": 26
-    },
-    {
-      "model_id": "z-ai/glm-4.5v",
-      "display_name": "Z.ai: GLM 4.5V",
-      "canonical_name": "GLM 4.5V",
-      "vendor": "Z.ai",
-      "vendor_slug": "z-ai",
-      "released": "2025-08-11",
-      "slugs": [
-        "z-ai/glm-4.5v"
-      ],
-      "endpoints": 2,
-      "gi_raw": "4.5",
-      "gi": 4.5,
-      "nl": 8,
-      "ne": 0.5625,
-      "rank_gi": 63,
-      "rank_nl": 298,
-      "rank_ne": 26
-    },
-    {
-      "model_id": "z-ai/glm-4.5",
-      "display_name": "Z.ai: GLM 4.5",
-      "canonical_name": "GLM 4.5",
-      "vendor": "Z.ai",
-      "vendor_slug": "z-ai",
-      "released": "2025-07-25",
-      "slugs": [
-        "z-ai/glm-4.5"
-      ],
-      "endpoints": 1,
-      "gi_raw": "4.5",
-      "gi": 4.5,
-      "nl": 7,
-      "ne": 0.6429,
-      "rank_gi": 63,
-      "rank_nl": 309,
-      "rank_ne": 19
+      "rank_gi": 72,
+      "rank_nl": 271,
+      "rank_ne": 24
     },
     {
       "model_id": "x-ai/grok-4.3",
-      "display_name": "SpaceXAI: Grok 4.3",
+      "display_name": "SpaceXSI: Grok 4.3",
       "canonical_name": "Grok 4.3",
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slug": "x-ai",
       "released": "2026-04-30",
       "slugs": [
@@ -1713,15 +1868,15 @@
       "gi": 4.3,
       "nl": 8,
       "ne": 0.5375,
-      "rank_gi": 70,
-      "rank_nl": 298,
-      "rank_ne": 31
+      "rank_gi": 78,
+      "rank_nl": 271,
+      "rank_ne": 27
     },
     {
       "model_id": "x-ai/grok-4.20-multi-agent",
-      "display_name": "SpaceXAI: Grok 4.20 Multi-Agent",
+      "display_name": "SpaceXSI: Grok 4.20 Multi-Agent",
       "canonical_name": "Grok 4.20 Multi-Agent",
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slug": "x-ai",
       "released": "2026-03-31",
       "slugs": [
@@ -1732,9 +1887,9 @@
       "gi": 4.2,
       "nl": 21,
       "ne": 0.2,
-      "rank_gi": 71,
-      "rank_nl": 40,
-      "rank_ne": 173
+      "rank_gi": 79,
+      "rank_nl": 30,
+      "rank_ne": 168
     },
     {
       "model_id": "ibm-granite/granite-4.2-8b",
@@ -1746,20 +1901,20 @@
       "slugs": [
         "ibm-granite/granite-4.2-8b"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "4.2",
       "gi": 4.2,
       "nl": 14,
       "ne": 0.3,
-      "rank_gi": 71,
-      "rank_nl": 147,
-      "rank_ne": 100
+      "rank_gi": 79,
+      "rank_nl": 135,
+      "rank_ne": 102
     },
     {
       "model_id": "x-ai/grok-4.20",
-      "display_name": "SpaceXAI: Grok 4.20",
+      "display_name": "SpaceXSI: Grok 4.20",
       "canonical_name": "Grok 4.20",
-      "vendor": "SpaceXAI",
+      "vendor": "SpaceXSI",
       "vendor_slug": "x-ai",
       "released": "2026-03-31",
       "slugs": [
@@ -1770,9 +1925,9 @@
       "gi": 4.2,
       "nl": 9,
       "ne": 0.4667,
-      "rank_gi": 71,
-      "rank_nl": 283,
-      "rank_ne": 42
+      "rank_gi": 79,
+      "rank_nl": 255,
+      "rank_ne": 38
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1782,16 +1937,39 @@
       "vendor_slug": "deepseek",
       "released": "2026-10-17",
       "slugs": [
-        "deepseek/deepseek-v4.1-flash-1017"
+        "deepseek/deepseek-v4.1-flash-1017",
+        "deepseek/deepseek-v4.1-flash-1017:batch",
+        "deepseek/deepseek-v4.1-flash-1017:tee"
       ],
-      "endpoints": 8,
+      "endpoints": 65,
       "gi_raw": "4.1",
       "gi": 4.1,
       "nl": 24,
       "ne": 0.1708,
-      "rank_gi": 74,
-      "rank_nl": 20,
-      "rank_ne": 204
+      "rank_gi": 82,
+      "rank_nl": 11,
+      "rank_ne": 191
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "display_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "canonical_name": "DeepSeek V4.1 Flash 1214",
+      "vendor": "DeepSeek",
+      "vendor_slug": "deepseek",
+      "released": "2026-12-14",
+      "slugs": [
+        "deepseek/deepseek-v4.1-flash-1214",
+        "deepseek/deepseek-v4.1-flash-1214:batch",
+        "deepseek/deepseek-v4.1-flash-1214:tee"
+      ],
+      "endpoints": 67,
+      "gi_raw": "4.1",
+      "gi": 4.1,
+      "nl": 24,
+      "ne": 0.1708,
+      "rank_gi": 82,
+      "rank_nl": 11,
+      "rank_ne": 191
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash",
@@ -1804,14 +1982,14 @@
         "deepseek/deepseek-v4.1-flash",
         "deepseek/deepseek-v4.1-flash:batch"
       ],
-      "endpoints": 37,
+      "endpoints": 34,
       "gi_raw": "4.1",
       "gi": 4.1,
       "nl": 19,
       "ne": 0.2158,
-      "rank_gi": 74,
-      "rank_nl": 65,
-      "rank_ne": 159
+      "rank_gi": 82,
+      "rank_nl": 55,
+      "rank_ne": 156
     },
     {
       "model_id": "thedrummer/cydonia-24b-v4.1",
@@ -1828,8 +2006,8 @@
       "gi": 4.1,
       "nl": 16,
       "ne": 0.2562,
-      "rank_gi": 74,
-      "rank_nl": 102,
+      "rank_gi": 82,
+      "rank_nl": 92,
       "rank_ne": 131
     },
     {
@@ -1843,14 +2021,14 @@
         "anthropic/claude-opus-4.1",
         "anthropic/claude-opus-4.1:batch"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "4.1",
       "gi": 4.1,
       "nl": 15,
       "ne": 0.2733,
-      "rank_gi": 74,
-      "rank_nl": 125,
-      "rank_ne": 115
+      "rank_gi": 82,
+      "rank_nl": 111,
+      "rank_ne": 116
     },
     {
       "model_id": "openai/gpt-4.1-mini",
@@ -1863,14 +2041,14 @@
         "openai/gpt-4.1-mini",
         "openai/gpt-4.1-mini:batch"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "4.1",
       "gi": 4.1,
       "nl": 12,
       "ne": 0.3417,
-      "rank_gi": 74,
-      "rank_nl": 214,
-      "rank_ne": 80
+      "rank_gi": 82,
+      "rank_nl": 200,
+      "rank_ne": 79
     },
     {
       "model_id": "openai/gpt-4.1-nano",
@@ -1880,17 +2058,16 @@
       "vendor_slug": "openai",
       "released": "2025-04-14",
       "slugs": [
-        "openai/gpt-4.1-nano",
-        "openai/gpt-4.1-nano:batch"
+        "openai/gpt-4.1-nano"
       ],
-      "endpoints": 4,
+      "endpoints": 1,
       "gi_raw": "4.1",
       "gi": 4.1,
       "nl": 12,
       "ne": 0.3417,
-      "rank_gi": 74,
-      "rank_nl": 214,
-      "rank_ne": 80
+      "rank_gi": 82,
+      "rank_nl": 200,
+      "rank_ne": 79
     },
     {
       "model_id": "openai/gpt-4.1",
@@ -1903,14 +2080,14 @@
         "openai/gpt-4.1",
         "openai/gpt-4.1:batch"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "4.1",
       "gi": 4.1,
       "nl": 7,
       "ne": 0.5857,
-      "rank_gi": 74,
-      "rank_nl": 309,
-      "rank_ne": 22
+      "rank_gi": 82,
+      "rank_nl": 281,
+      "rank_ne": 20
     },
     {
       "model_id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -1927,9 +2104,9 @@
       "gi": 4.0,
       "nl": 28,
       "ne": 0.1429,
-      "rank_gi": 81,
-      "rank_nl": 5,
-      "rank_ne": 239
+      "rank_gi": 90,
+      "rank_nl": 4,
+      "rank_ne": 217
     },
     {
       "model_id": "openai/gpt-4o-mini-2024-07-18",
@@ -1946,9 +2123,28 @@
       "gi": 4.0,
       "nl": 24,
       "ne": 0.1667,
-      "rank_gi": 81,
-      "rank_nl": 20,
-      "rank_ne": 205
+      "rank_gi": 90,
+      "rank_nl": 11,
+      "rank_ne": 193
+    },
+    {
+      "model_id": "upstage/solar-pro-4-contributor",
+      "display_name": "Upstage: Solar Pro 4 Contributor",
+      "canonical_name": "Solar Pro 4 Contributor",
+      "vendor": "Upstage",
+      "vendor_slug": "upstage",
+      "released": "2026-11-24",
+      "slugs": [
+        "upstage/solar-pro-4-contributor"
+      ],
+      "endpoints": 1,
+      "gi_raw": "4",
+      "gi": 4.0,
+      "nl": 23,
+      "ne": 0.1739,
+      "rank_gi": 90,
+      "rank_nl": 15,
+      "rank_ne": 188
     },
     {
       "model_id": "deepseek/deepseek-v4-flash",
@@ -1960,14 +2156,14 @@
       "slugs": [
         "deepseek/deepseek-v4-flash"
       ],
-      "endpoints": 16,
+      "endpoints": 9,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 22,
       "ne": 0.1818,
-      "rank_gi": 81,
-      "rank_nl": 27,
-      "rank_ne": 190
+      "rank_gi": 90,
+      "rank_nl": 21,
+      "rank_ne": 181
     },
     {
       "model_id": "deepseek/deepseek-v4-flash-0731",
@@ -1977,16 +2173,17 @@
       "vendor_slug": "deepseek",
       "released": "2026-07-31",
       "slugs": [
-        "deepseek/deepseek-v4-flash-0731"
+        "deepseek/deepseek-v4-flash-0731",
+        "deepseek/deepseek-v4-flash-0731:batch"
       ],
-      "endpoints": 27,
+      "endpoints": 21,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 22,
       "ne": 0.1818,
-      "rank_gi": 81,
-      "rank_nl": 27,
-      "rank_ne": 190
+      "rank_gi": 90,
+      "rank_nl": 21,
+      "rank_ne": 181
     },
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -1998,14 +2195,14 @@
       "slugs": [
         "deepseek/deepseek-v4-pro"
       ],
-      "endpoints": 16,
+      "endpoints": 10,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 20,
       "ne": 0.2,
-      "rank_gi": 81,
-      "rank_nl": 56,
-      "rank_ne": 173
+      "rank_gi": 90,
+      "rank_nl": 43,
+      "rank_ne": 168
     },
     {
       "model_id": "deepseek/deepseek-v4-pro-0813",
@@ -2017,14 +2214,14 @@
       "slugs": [
         "deepseek/deepseek-v4-pro-0813"
       ],
-      "endpoints": 23,
+      "endpoints": 20,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 20,
       "ne": 0.2,
-      "rank_gi": 81,
-      "rank_nl": 56,
-      "rank_ne": 173
+      "rank_gi": 90,
+      "rank_nl": 43,
+      "rank_ne": 168
     },
     {
       "model_id": "openai/gpt-4o-2024-05-13",
@@ -2036,14 +2233,14 @@
       "slugs": [
         "openai/gpt-4o-2024-05-13"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 19,
       "ne": 0.2105,
-      "rank_gi": 81,
-      "rank_nl": 65,
-      "rank_ne": 165
+      "rank_gi": 90,
+      "rank_nl": 55,
+      "rank_ne": 162
     },
     {
       "model_id": "openai/gpt-4o-2024-08-06",
@@ -2060,9 +2257,9 @@
       "gi": 4.0,
       "nl": 19,
       "ne": 0.2105,
-      "rank_gi": 81,
-      "rank_nl": 65,
-      "rank_ne": 165
+      "rank_gi": 90,
+      "rank_nl": 55,
+      "rank_ne": 162
     },
     {
       "model_id": "openai/gpt-4o-2024-11-20",
@@ -2079,28 +2276,29 @@
       "gi": 4.0,
       "nl": 19,
       "ne": 0.2105,
-      "rank_gi": 81,
-      "rank_nl": 65,
-      "rank_ne": 165
+      "rank_gi": 90,
+      "rank_nl": 55,
+      "rank_ne": 162
     },
     {
-      "model_id": "ibm-granite/granite-4.0-h-micro",
-      "display_name": "IBM: Granite 4.0 Micro",
-      "canonical_name": "Granite 4.0 Micro",
-      "vendor": "IBM",
-      "vendor_slug": "ibm-granite",
-      "released": "2025-10-20",
+      "model_id": "google/gemini-4-hydrogen",
+      "display_name": "Google: Gemini 4 Hydrogen",
+      "canonical_name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "released": "2026-11-12",
       "slugs": [
-        "ibm-granite/granite-4.0-h-micro"
+        "google/gemini-4-hydrogen",
+        "google/gemini-4-hydrogen:batch"
       ],
-      "endpoints": 1,
-      "gi_raw": "4.0",
+      "endpoints": 6,
+      "gi_raw": "4",
       "gi": 4.0,
       "nl": 17,
       "ne": 0.2353,
-      "rank_gi": 81,
-      "rank_nl": 87,
-      "rank_ne": 142
+      "rank_gi": 90,
+      "rank_nl": 77,
+      "rank_ne": 141
     },
     {
       "model_id": "meta-llama/llama-guard-4-12b",
@@ -2117,9 +2315,9 @@
       "gi": 4.0,
       "nl": 17,
       "ne": 0.2353,
-      "rank_gi": 81,
-      "rank_nl": 87,
-      "rank_ne": 142
+      "rank_gi": 90,
+      "rank_nl": 77,
+      "rank_ne": 141
     },
     {
       "model_id": "meta-llama/llama-4-maverick",
@@ -2131,14 +2329,34 @@
       "slugs": [
         "meta-llama/llama-4-maverick"
       ],
-      "endpoints": 4,
+      "endpoints": 1,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 16,
       "ne": 0.25,
-      "rank_gi": 81,
-      "rank_nl": 102,
+      "rank_gi": 90,
+      "rank_nl": 92,
       "rank_ne": 132
+    },
+    {
+      "model_id": "google/gemini-4-carbon",
+      "display_name": "Google: Gemini 4 Carbon",
+      "canonical_name": "Gemini 4 Carbon",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "released": "2026-11-10",
+      "slugs": [
+        "google/gemini-4-carbon",
+        "google/gemini-4-carbon:batch"
+      ],
+      "endpoints": 6,
+      "gi_raw": "4",
+      "gi": 4.0,
+      "nl": 15,
+      "ne": 0.2667,
+      "rank_gi": 90,
+      "rank_nl": 111,
+      "rank_ne": 123
     },
     {
       "model_id": "google/gemma-4-26b-a4b-it",
@@ -2149,16 +2367,17 @@
       "released": "2026-04-03",
       "slugs": [
         "google/gemma-4-26b-a4b-it",
-        "google/gemma-4-26b-a4b-it:free"
+        "google/gemma-4-26b-a4b-it:free",
+        "google/gemma-4-26b-a4b-it:tee"
       ],
-      "endpoints": 14,
+      "endpoints": 18,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 15,
       "ne": 0.2667,
-      "rank_gi": 81,
-      "rank_nl": 125,
-      "rank_ne": 125
+      "rank_gi": 90,
+      "rank_nl": 111,
+      "rank_ne": 123
     },
     {
       "model_id": "mistralai/mistral-large-4-0",
@@ -2170,14 +2389,14 @@
       "slugs": [
         "mistralai/mistral-large-4-0"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 15,
       "ne": 0.2667,
-      "rank_gi": 81,
-      "rank_nl": 125,
-      "rank_ne": 125
+      "rank_gi": 90,
+      "rank_nl": 111,
+      "rank_ne": 123
     },
     {
       "model_id": "mistralai/mistral-small-2603",
@@ -2190,33 +2409,14 @@
         "mistralai/mistral-small-2603",
         "mistralai/mistral-small-2603:batch"
       ],
-      "endpoints": 5,
+      "endpoints": 2,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 15,
       "ne": 0.2667,
-      "rank_gi": 81,
-      "rank_nl": 125,
-      "rank_ne": 125
-    },
-    {
-      "model_id": "xingchen-agi/xing4.0-29b-a4b",
-      "display_name": "XingChen: Xing4.0 29B A4B (free)",
-      "canonical_name": "Xing4.0 29B A4B",
-      "vendor": "XingChen",
-      "vendor_slug": "xingchen-agi",
-      "released": "2026-10-16",
-      "slugs": [
-        "xingchen-agi/xing4.0-29b-a4b:free"
-      ],
-      "endpoints": 1,
-      "gi_raw": "4.0",
-      "gi": 4.0,
-      "nl": 15,
-      "ne": 0.2667,
-      "rank_gi": 81,
-      "rank_nl": 125,
-      "rank_ne": 125
+      "rank_gi": 90,
+      "rank_nl": 111,
+      "rank_ne": 123
     },
     {
       "model_id": "google/gemini-4-argon",
@@ -2229,33 +2429,34 @@
         "google/gemini-4-argon",
         "google/gemini-4-argon:batch"
       ],
-      "endpoints": 7,
+      "endpoints": 3,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 14,
       "ne": 0.2857,
-      "rank_gi": 81,
-      "rank_nl": 147,
-      "rank_ne": 108
+      "rank_gi": 90,
+      "rank_nl": 135,
+      "rank_ne": 110
     },
     {
-      "model_id": "anthracite-org/magnum-v4-72b",
-      "display_name": "Magnum v4 72B",
-      "canonical_name": "Magnum v4 72B",
-      "vendor": "anthracite-org",
-      "vendor_slug": "anthracite-org",
-      "released": "2024-10-22",
+      "model_id": "google/gemini-4-neon",
+      "display_name": "Google: Gemini 4 Neon",
+      "canonical_name": "Gemini 4 Neon",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "released": "2026-11-18",
       "slugs": [
-        "anthracite-org/magnum-v4-72b"
+        "google/gemini-4-neon",
+        "google/gemini-4-neon:batch"
       ],
-      "endpoints": 1,
+      "endpoints": 6,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 13,
       "ne": 0.3077,
-      "rank_gi": 81,
-      "rank_nl": 177,
-      "rank_ne": 96
+      "rank_gi": 90,
+      "rank_nl": 162,
+      "rank_ne": 97
     },
     {
       "model_id": "meta-llama/llama-4-scout",
@@ -2267,14 +2468,14 @@
       "slugs": [
         "meta-llama/llama-4-scout"
       ],
-      "endpoints": 5,
+      "endpoints": 3,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 13,
       "ne": 0.3077,
-      "rank_gi": 81,
-      "rank_nl": 177,
-      "rank_ne": 96
+      "rank_gi": 90,
+      "rank_nl": 162,
+      "rank_ne": 97
     },
     {
       "model_id": "nousresearch/hermes-4-405b",
@@ -2291,47 +2492,29 @@
       "gi": 4.0,
       "nl": 13,
       "ne": 0.3077,
-      "rank_gi": 81,
-      "rank_nl": 177,
-      "rank_ne": 96
+      "rank_gi": 90,
+      "rank_nl": 162,
+      "rank_ne": 97
     },
     {
-      "model_id": "openai/o4-mini-high",
-      "display_name": "OpenAI: o4 Mini High",
-      "canonical_name": "o4 Mini High",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-04-16",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "display_name": "Qwen: Qwen4 35B A3B",
+      "canonical_name": "Qwen4 35B A3B",
+      "vendor": "Qwen",
+      "vendor_slug": "qwen",
+      "released": "2026-12-04",
       "slugs": [
-        "openai/o4-mini-high"
+        "qwen/qwen4-35b-a3b",
+        "qwen/qwen4-35b-a3b:tee"
       ],
-      "endpoints": 1,
+      "endpoints": 20,
       "gi_raw": "4",
       "gi": 4.0,
-      "nl": 12,
-      "ne": 0.3333,
-      "rank_gi": 81,
-      "rank_nl": 214,
-      "rank_ne": 83
-    },
-    {
-      "model_id": "upstage/solar-mini4",
-      "display_name": "Upstage: Solar Mini 4",
-      "canonical_name": "Solar Mini 4",
-      "vendor": "Upstage",
-      "vendor_slug": "upstage",
-      "released": "2026-09-23",
-      "slugs": [
-        "upstage/solar-mini4"
-      ],
-      "endpoints": 2,
-      "gi_raw": "4",
-      "gi": 4.0,
-      "nl": 12,
-      "ne": 0.3333,
-      "rank_gi": 81,
-      "rank_nl": 214,
-      "rank_ne": 83
+      "nl": 13,
+      "ne": 0.3077,
+      "rank_gi": 90,
+      "rank_nl": 162,
+      "rank_ne": 97
     },
     {
       "model_id": "google/gemma-4-31b-it",
@@ -2342,36 +2525,17 @@
       "released": "2026-04-02",
       "slugs": [
         "google/gemma-4-31b-it",
-        "google/gemma-4-31b-it:free"
+        "google/gemma-4-31b-it:free",
+        "google/gemma-4-31b-it:tee"
       ],
-      "endpoints": 16,
+      "endpoints": 26,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 11,
       "ne": 0.3636,
-      "rank_gi": 81,
-      "rank_nl": 238,
-      "rank_ne": 68
-    },
-    {
-      "model_id": "openai/gpt-4-turbo",
-      "display_name": "OpenAI: GPT-4 Turbo",
-      "canonical_name": "GPT-4 Turbo",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2024-04-09",
-      "slugs": [
-        "openai/gpt-4-turbo",
-        "openai/gpt-4-turbo:batch"
-      ],
-      "endpoints": 2,
-      "gi_raw": "4",
-      "gi": 4.0,
-      "nl": 11,
-      "ne": 0.3636,
-      "rank_gi": 81,
-      "rank_nl": 238,
-      "rank_ne": 68
+      "rank_gi": 90,
+      "rank_nl": 216,
+      "rank_ne": 67
     },
     {
       "model_id": "openai/gpt-4o-mini",
@@ -2384,33 +2548,34 @@
         "openai/gpt-4o-mini",
         "openai/gpt-4o-mini:batch"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 11,
       "ne": 0.3636,
-      "rank_gi": 81,
-      "rank_nl": 238,
-      "rank_ne": 68
+      "rank_gi": 90,
+      "rank_nl": 216,
+      "rank_ne": 67
     },
     {
-      "model_id": "tencent/hy4-preview",
-      "display_name": "Tencent: Hy4 preview",
-      "canonical_name": "Hy4 preview",
-      "vendor": "Tencent",
-      "vendor_slug": "tencent",
-      "released": "2026-08-28",
+      "model_id": "prime-intellect/intellect-4",
+      "display_name": "Prime Intellect: INTELLECT-4",
+      "canonical_name": "INTELLECT-4",
+      "vendor": "Prime Intellect",
+      "vendor_slug": "prime-intellect",
+      "released": "2026-12-19",
       "slugs": [
-        "tencent/hy4-preview"
+        "prime-intellect/intellect-4",
+        "prime-intellect/intellect-4:free"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 11,
       "ne": 0.3636,
-      "rank_gi": 81,
-      "rank_nl": 238,
-      "rank_ne": 68
+      "rank_gi": 90,
+      "rank_nl": 216,
+      "rank_ne": 67
     },
     {
       "model_id": "upstage/solar-pro4",
@@ -2427,29 +2592,66 @@
       "gi": 4.0,
       "nl": 11,
       "ne": 0.3636,
-      "rank_gi": 81,
-      "rank_nl": 238,
-      "rank_ne": 68
+      "rank_gi": 90,
+      "rank_nl": 216,
+      "rank_ne": 67
     },
     {
-      "model_id": "openai/o4-mini",
-      "display_name": "OpenAI: o4 Mini",
-      "canonical_name": "o4 Mini",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-04-16",
+      "model_id": "minimax/minimax-m4",
+      "display_name": "MiniMax: MiniMax M4",
+      "canonical_name": "MiniMax M4",
+      "vendor": "MiniMax",
+      "vendor_slug": "minimax",
+      "released": "2026-12-03",
       "slugs": [
-        "openai/o4-mini",
-        "openai/o4-mini:batch"
+        "minimax/minimax-m4"
       ],
       "endpoints": 2,
       "gi_raw": "4",
       "gi": 4.0,
-      "nl": 7,
-      "ne": 0.5714,
-      "rank_gi": 81,
-      "rank_nl": 309,
-      "rank_ne": 25
+      "nl": 10,
+      "ne": 0.4,
+      "rank_gi": 90,
+      "rank_nl": 241,
+      "rank_ne": 57
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "display_name": "Qwen: Qwen4 Max",
+      "canonical_name": "Qwen4 Max",
+      "vendor": "Qwen",
+      "vendor_slug": "qwen",
+      "released": "2026-11-16",
+      "slugs": [
+        "qwen/qwen4-max"
+      ],
+      "endpoints": 2,
+      "gi_raw": "4",
+      "gi": 4.0,
+      "nl": 9,
+      "ne": 0.4444,
+      "rank_gi": 90,
+      "rank_nl": 255,
+      "rank_ne": 43
+    },
+    {
+      "model_id": "tencent/hy4-flash",
+      "display_name": "Tencent: Hy4 flash",
+      "canonical_name": "Hy4 flash",
+      "vendor": "Tencent",
+      "vendor_slug": "tencent",
+      "released": "2026-11-16",
+      "slugs": [
+        "tencent/hy4-flash"
+      ],
+      "endpoints": 5,
+      "gi_raw": "4",
+      "gi": 4.0,
+      "nl": 9,
+      "ne": 0.4444,
+      "rank_gi": 90,
+      "rank_nl": 255,
+      "rank_ne": 43
     },
     {
       "model_id": "openai/gpt-4o",
@@ -2462,14 +2664,14 @@
         "openai/gpt-4o",
         "openai/gpt-4o:batch"
       ],
-      "endpoints": 3,
+      "endpoints": 2,
       "gi_raw": "4",
       "gi": 4.0,
       "nl": 6,
       "ne": 0.6667,
-      "rank_gi": 81,
-      "rank_nl": 328,
-      "rank_ne": 16
+      "rank_gi": 90,
+      "rank_nl": 300,
+      "rank_ne": 15
     },
     {
       "model_id": "microsoft/phi-4",
@@ -2486,28 +2688,28 @@
       "gi": 4.0,
       "nl": 5,
       "ne": 0.8,
-      "rank_gi": 81,
-      "rank_nl": 331,
-      "rank_ne": 6
+      "rank_gi": 90,
+      "rank_nl": 303,
+      "rank_ne": 5
     },
     {
-      "model_id": "openai/gpt-4",
-      "display_name": "OpenAI: GPT-4",
-      "canonical_name": "GPT-4",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2023-05-28",
+      "model_id": "tencent/hy4",
+      "display_name": "Tencent: Hy4",
+      "canonical_name": "Hy4",
+      "vendor": "Tencent",
+      "vendor_slug": "tencent",
+      "released": "2026-11-04",
       "slugs": [
-        "openai/gpt-4"
+        "tencent/hy4"
       ],
-      "endpoints": 2,
+      "endpoints": 3,
       "gi_raw": "4",
       "gi": 4.0,
-      "nl": 5,
-      "ne": 0.8,
-      "rank_gi": 81,
-      "rank_nl": 331,
-      "rank_ne": 6
+      "nl": 3,
+      "ne": 1.3333,
+      "rank_gi": 90,
+      "rank_nl": 307,
+      "rank_ne": 1
     },
     {
       "model_id": "qwen/qwen3.8-max-0902",
@@ -2517,16 +2719,17 @@
       "vendor_slug": "qwen",
       "released": "2026-09-03",
       "slugs": [
-        "qwen/qwen3.8-max-0902"
+        "qwen/qwen3.8-max-0902",
+        "qwen/qwen3.8-max-0902:batch"
       ],
-      "endpoints": 2,
+      "endpoints": 3,
       "gi_raw": "3.8",
       "gi": 3.8,
       "nl": 18,
       "ne": 0.2111,
-      "rank_gi": 112,
-      "rank_nl": 78,
-      "rank_ne": 163
+      "rank_gi": 122,
+      "rank_nl": 67,
+      "rank_ne": 160
     },
     {
       "model_id": "qwen/qwen3.8-omni-flash",
@@ -2543,9 +2746,9 @@
       "gi": 3.8,
       "nl": 18,
       "ne": 0.2111,
-      "rank_gi": 112,
-      "rank_nl": 78,
-      "rank_ne": 163
+      "rank_gi": 122,
+      "rank_nl": 67,
+      "rank_ne": 160
     },
     {
       "model_id": "qwen/qwen3.8-2.4t-a95b",
@@ -2557,14 +2760,14 @@
       "slugs": [
         "qwen/qwen3.8-2.4t-a95b"
       ],
-      "endpoints": 5,
+      "endpoints": 3,
       "gi_raw": "3.8",
       "gi": 3.8,
       "nl": 17,
       "ne": 0.2235,
-      "rank_gi": 112,
-      "rank_nl": 87,
-      "rank_ne": 153
+      "rank_gi": 122,
+      "rank_nl": 77,
+      "rank_ne": 151
     },
     {
       "model_id": "qwen/qwen3.8-max-prime",
@@ -2581,9 +2784,9 @@
       "gi": 3.8,
       "nl": 17,
       "ne": 0.2235,
-      "rank_gi": 112,
-      "rank_nl": 87,
-      "rank_ne": 153
+      "rank_gi": 122,
+      "rank_nl": 77,
+      "rank_ne": 151
     },
     {
       "model_id": "google/gemini-3.8-flash",
@@ -2596,14 +2799,14 @@
         "google/gemini-3.8-flash",
         "google/gemini-3.8-flash:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 7,
       "gi_raw": "3.8",
       "gi": 3.8,
       "nl": 16,
       "ne": 0.2375,
-      "rank_gi": 112,
-      "rank_nl": 102,
-      "rank_ne": 141
+      "rank_gi": 122,
+      "rank_nl": 92,
+      "rank_ne": 140
     },
     {
       "model_id": "qwen/qwen3.8-flash",
@@ -2620,9 +2823,9 @@
       "gi": 3.8,
       "nl": 13,
       "ne": 0.2923,
-      "rank_gi": 112,
-      "rank_nl": 177,
-      "rank_ne": 106
+      "rank_gi": 122,
+      "rank_nl": 162,
+      "rank_ne": 108
     },
     {
       "model_id": "qwen/qwen3.8-27b",
@@ -2632,16 +2835,18 @@
       "vendor_slug": "qwen",
       "released": "2026-08-14",
       "slugs": [
-        "qwen/qwen3.8-27b"
+        "qwen/qwen3.8-27b",
+        "qwen/qwen3.8-27b:batch",
+        "qwen/qwen3.8-27b:tee"
       ],
-      "endpoints": 20,
+      "endpoints": 25,
       "gi_raw": "3.8",
       "gi": 3.8,
       "nl": 11,
       "ne": 0.3455,
-      "rank_gi": 112,
-      "rank_nl": 238,
-      "rank_ne": 78
+      "rank_gi": 122,
+      "rank_nl": 216,
+      "rank_ne": 77
     },
     {
       "model_id": "google/gemini-3.7-flash",
@@ -2654,14 +2859,14 @@
         "google/gemini-3.7-flash",
         "google/gemini-3.7-flash:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 7,
       "gi_raw": "3.7",
       "gi": 3.7,
       "nl": 16,
       "ne": 0.2313,
-      "rank_gi": 119,
-      "rank_nl": 102,
-      "rank_ne": 145
+      "rank_gi": 129,
+      "rank_nl": 92,
+      "rank_ne": 144
     },
     {
       "model_id": "stepfun/step-3.7-flash",
@@ -2673,13 +2878,13 @@
       "slugs": [
         "stepfun/step-3.7-flash"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.7",
       "gi": 3.7,
       "nl": 14,
       "ne": 0.2643,
-      "rank_gi": 119,
-      "rank_nl": 147,
+      "rank_gi": 129,
+      "rank_nl": 135,
       "rank_ne": 130
     },
     {
@@ -2692,14 +2897,14 @@
       "slugs": [
         "qwen/qwen3.7-flash"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.7",
       "gi": 3.7,
       "nl": 13,
       "ne": 0.2846,
-      "rank_gi": 119,
-      "rank_nl": 177,
-      "rank_ne": 109
+      "rank_gi": 129,
+      "rank_nl": 162,
+      "rank_ne": 111
     },
     {
       "model_id": "qwen/qwen3.7-plus",
@@ -2717,9 +2922,9 @@
       "gi": 3.7,
       "nl": 12,
       "ne": 0.3083,
-      "rank_gi": 119,
-      "rank_nl": 214,
-      "rank_ne": 95
+      "rank_gi": 129,
+      "rank_nl": 200,
+      "rank_ne": 96
     },
     {
       "model_id": "qwen/qwen3.7-max",
@@ -2731,14 +2936,14 @@
       "slugs": [
         "qwen/qwen3.7-max"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.7",
       "gi": 3.7,
       "nl": 11,
       "ne": 0.3364,
-      "rank_gi": 119,
-      "rank_nl": 238,
-      "rank_ne": 82
+      "rank_gi": 129,
+      "rank_nl": 216,
+      "rank_ne": 81
     },
     {
       "model_id": "google/gemini-3.6-flash",
@@ -2751,14 +2956,14 @@
         "google/gemini-3.6-flash",
         "google/gemini-3.6-flash:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 7,
       "gi_raw": "3.6",
       "gi": 3.6,
       "nl": 16,
       "ne": 0.225,
-      "rank_gi": 124,
-      "rank_nl": 102,
-      "rank_ne": 151
+      "rank_gi": 134,
+      "rank_nl": 92,
+      "rank_ne": 149
     },
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
@@ -2770,14 +2975,14 @@
       "slugs": [
         "qwen/qwen3.6-35b-a3b"
       ],
-      "endpoints": 10,
+      "endpoints": 12,
       "gi_raw": "3.6",
       "gi": 3.6,
       "nl": 15,
       "ne": 0.24,
-      "rank_gi": 124,
-      "rank_nl": 125,
-      "rank_ne": 138
+      "rank_gi": 134,
+      "rank_nl": 111,
+      "rank_ne": 136
     },
     {
       "model_id": "qwen/qwen3.6-flash",
@@ -2794,9 +2999,9 @@
       "gi": 3.6,
       "nl": 13,
       "ne": 0.2769,
-      "rank_gi": 124,
-      "rank_nl": 177,
-      "rank_ne": 114
+      "rank_gi": 134,
+      "rank_nl": 162,
+      "rank_ne": 115
     },
     {
       "model_id": "qwen/qwen3.6-plus",
@@ -2813,9 +3018,9 @@
       "gi": 3.6,
       "nl": 12,
       "ne": 0.3,
-      "rank_gi": 124,
-      "rank_nl": 214,
-      "rank_ne": 100
+      "rank_gi": 134,
+      "rank_nl": 200,
+      "rank_ne": 102
     },
     {
       "model_id": "qwen/qwen3.6-27b",
@@ -2825,55 +3030,17 @@
       "vendor_slug": "qwen",
       "released": "2026-04-27",
       "slugs": [
-        "qwen/qwen3.6-27b"
+        "qwen/qwen3.6-27b",
+        "qwen/qwen3.6-27b:tee"
       ],
-      "endpoints": 7,
+      "endpoints": 8,
       "gi_raw": "3.6",
       "gi": 3.6,
       "nl": 11,
       "ne": 0.3273,
-      "rank_gi": 124,
-      "rank_nl": 238,
-      "rank_ne": 89
-    },
-    {
-      "model_id": "nvidia/nemotron-3.5-content-safety",
-      "display_name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "canonical_name": "Nemotron 3.5 Content Safety",
-      "vendor": "NVIDIA",
-      "vendor_slug": "nvidia",
-      "released": "2026-06-04",
-      "slugs": [
-        "nvidia/nemotron-3.5-content-safety",
-        "nvidia/nemotron-3.5-content-safety:free"
-      ],
-      "endpoints": 2,
-      "gi_raw": "3.5",
-      "gi": 3.5,
-      "nl": 27,
-      "ne": 0.1296,
-      "rank_gi": 129,
-      "rank_nl": 8,
-      "rank_ne": 255
-    },
-    {
-      "model_id": "openai/gpt-3.5-turbo-0613",
-      "display_name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "canonical_name": "GPT-3.5 Turbo (older v0613)",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2024-01-25",
-      "slugs": [
-        "openai/gpt-3.5-turbo-0613"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.5",
-      "gi": 3.5,
-      "nl": 27,
-      "ne": 0.1296,
-      "rank_gi": 129,
-      "rank_nl": 8,
-      "rank_ne": 255
+      "rank_gi": 134,
+      "rank_nl": 216,
+      "rank_ne": 88
     },
     {
       "model_id": "qwen/qwen3.5-plus-02-15",
@@ -2890,9 +3057,9 @@
       "gi": 3.5,
       "nl": 23,
       "ne": 0.1522,
-      "rank_gi": 129,
-      "rank_nl": 23,
-      "rank_ne": 228
+      "rank_gi": 139,
+      "rank_nl": 15,
+      "rank_ne": 206
     },
     {
       "model_id": "qwen/qwen3.5-plus-20260420",
@@ -2909,9 +3076,9 @@
       "gi": 3.5,
       "nl": 23,
       "ne": 0.1522,
-      "rank_gi": 129,
-      "rank_nl": 23,
-      "rank_ne": 228
+      "rank_gi": 139,
+      "rank_nl": 15,
+      "rank_ne": 206
     },
     {
       "model_id": "nvidia/nemotron-3.5-lightning",
@@ -2924,33 +3091,14 @@
         "nvidia/nemotron-3.5-lightning",
         "nvidia/nemotron-3.5-lightning:free"
       ],
-      "endpoints": 5,
+      "endpoints": 6,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 22,
       "ne": 0.1591,
-      "rank_gi": 129,
-      "rank_nl": 27,
-      "rank_ne": 214
-    },
-    {
-      "model_id": "openai/gpt-3.5-turbo-instruct",
-      "display_name": "OpenAI: GPT-3.5 Turbo Instruct",
-      "canonical_name": "GPT-3.5 Turbo Instruct",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2023-09-28",
-      "slugs": [
-        "openai/gpt-3.5-turbo-instruct"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.5",
-      "gi": 3.5,
-      "nl": 22,
-      "ne": 0.1591,
-      "rank_gi": 129,
-      "rank_nl": 27,
-      "rank_ne": 214
+      "rank_gi": 139,
+      "rank_nl": 21,
+      "rank_ne": 197
     },
     {
       "model_id": "google/gemini-3.5-flash-lite",
@@ -2963,14 +3111,14 @@
         "google/gemini-3.5-flash-lite",
         "google/gemini-3.5-flash-lite:batch"
       ],
-      "endpoints": 9,
+      "endpoints": 7,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 21,
       "ne": 0.1667,
-      "rank_gi": 129,
-      "rank_nl": 40,
-      "rank_ne": 205
+      "rank_gi": 139,
+      "rank_nl": 30,
+      "rank_ne": 193
     },
     {
       "model_id": "nvidia/nemotron-3.5-super-vl",
@@ -2983,14 +3131,14 @@
         "nvidia/nemotron-3.5-super-vl",
         "nvidia/nemotron-3.5-super-vl:free"
       ],
-      "endpoints": 6,
+      "endpoints": 10,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 21,
       "ne": 0.1667,
-      "rank_gi": 129,
-      "rank_nl": 40,
-      "rank_ne": 205
+      "rank_gi": 139,
+      "rank_nl": 30,
+      "rank_ne": 193
     },
     {
       "model_id": "mistralai/mistral-medium-3-5",
@@ -3003,33 +3151,14 @@
         "mistralai/mistral-medium-3-5",
         "mistralai/mistral-medium-3-5:batch"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 18,
       "ne": 0.1944,
-      "rank_gi": 129,
-      "rank_nl": 78,
-      "rank_ne": 180
-    },
-    {
-      "model_id": "openai/gpt-3.5-turbo-16k",
-      "display_name": "OpenAI: GPT-3.5 Turbo 16k",
-      "canonical_name": "GPT-3.5 Turbo 16k",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2023-08-28",
-      "slugs": [
-        "openai/gpt-3.5-turbo-16k"
-      ],
-      "endpoints": 2,
-      "gi_raw": "3.5",
-      "gi": 3.5,
-      "nl": 17,
-      "ne": 0.2059,
-      "rank_gi": 129,
-      "rank_nl": 87,
-      "rank_ne": 170
+      "rank_gi": 139,
+      "rank_nl": 67,
+      "rank_ne": 174
     },
     {
       "model_id": "qwen/qwen3.5-122b-a10b",
@@ -3041,14 +3170,14 @@
       "slugs": [
         "qwen/qwen3.5-122b-a10b"
       ],
-      "endpoints": 4,
+      "endpoints": 1,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 17,
       "ne": 0.2059,
-      "rank_gi": 129,
-      "rank_nl": 87,
-      "rank_ne": 170
+      "rank_gi": 139,
+      "rank_nl": 77,
+      "rank_ne": 166
     },
     {
       "model_id": "qwen/qwen3.5-397b-a17b",
@@ -3060,14 +3189,14 @@
       "slugs": [
         "qwen/qwen3.5-397b-a17b"
       ],
-      "endpoints": 10,
+      "endpoints": 6,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 17,
       "ne": 0.2059,
-      "rank_gi": 129,
-      "rank_nl": 87,
-      "rank_ne": 170
+      "rank_gi": 139,
+      "rank_nl": 77,
+      "rank_ne": 166
     },
     {
       "model_id": "google/gemini-3.5-flash",
@@ -3080,14 +3209,14 @@
         "google/gemini-3.5-flash",
         "google/gemini-3.5-flash:batch"
       ],
-      "endpoints": 8,
+      "endpoints": 7,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 16,
       "ne": 0.2188,
-      "rank_gi": 129,
-      "rank_nl": 102,
-      "rank_ne": 158
+      "rank_gi": 139,
+      "rank_nl": 92,
+      "rank_ne": 155
     },
     {
       "model_id": "qwen/qwen3.5-35b-a3b",
@@ -3104,28 +3233,9 @@
       "gi": 3.5,
       "nl": 15,
       "ne": 0.2333,
-      "rank_gi": 129,
-      "rank_nl": 125,
-      "rank_ne": 144
-    },
-    {
-      "model_id": "stepfun/step-3.5-flash",
-      "display_name": "StepFun: Step 3.5 Flash",
-      "canonical_name": "Step 3.5 Flash",
-      "vendor": "StepFun",
-      "vendor_slug": "stepfun",
-      "released": "2026-01-29",
-      "slugs": [
-        "stepfun/step-3.5-flash"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.5",
-      "gi": 3.5,
-      "nl": 14,
-      "ne": 0.25,
-      "rank_gi": 129,
-      "rank_nl": 147,
-      "rank_ne": 132
+      "rank_gi": 139,
+      "rank_nl": 111,
+      "rank_ne": 143
     },
     {
       "model_id": "aion-labs/aion-3.5-mini",
@@ -3142,29 +3252,9 @@
       "gi": 3.5,
       "nl": 13,
       "ne": 0.2692,
-      "rank_gi": 129,
-      "rank_nl": 177,
-      "rank_ne": 122
-    },
-    {
-      "model_id": "openai/gpt-3.5-turbo",
-      "display_name": "OpenAI: GPT-3.5 Turbo",
-      "canonical_name": "GPT-3.5 Turbo",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2023-05-28",
-      "slugs": [
-        "openai/gpt-3.5-turbo",
-        "openai/gpt-3.5-turbo:batch"
-      ],
-      "endpoints": 2,
-      "gi_raw": "3.5",
-      "gi": 3.5,
-      "nl": 13,
-      "ne": 0.2692,
-      "rank_gi": 129,
-      "rank_nl": 177,
-      "rank_ne": 122
+      "rank_gi": 139,
+      "rank_nl": 162,
+      "rank_ne": 121
     },
     {
       "model_id": "qwen/qwen3.5-flash-02-23",
@@ -3181,9 +3271,9 @@
       "gi": 3.5,
       "nl": 13,
       "ne": 0.2692,
-      "rank_gi": 129,
-      "rank_nl": 177,
-      "rank_ne": 122
+      "rank_gi": 139,
+      "rank_nl": 162,
+      "rank_ne": 121
     },
     {
       "model_id": "qwen/qwen3.5-27b",
@@ -3193,16 +3283,17 @@
       "vendor_slug": "qwen",
       "released": "2026-02-25",
       "slugs": [
-        "qwen/qwen3.5-27b"
+        "qwen/qwen3.5-27b",
+        "qwen/qwen3.5-27b:tee"
       ],
       "endpoints": 7,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 11,
       "ne": 0.3182,
-      "rank_gi": 129,
-      "rank_nl": 238,
-      "rank_ne": 93
+      "rank_gi": 139,
+      "rank_nl": 216,
+      "rank_ne": 94
     },
     {
       "model_id": "qwen/qwen3.5-9b",
@@ -3214,14 +3305,14 @@
       "slugs": [
         "qwen/qwen3.5-9b"
       ],
-      "endpoints": 6,
+      "endpoints": 10,
       "gi_raw": "3.5",
       "gi": 3.5,
       "nl": 10,
       "ne": 0.35,
-      "rank_gi": 129,
-      "rank_nl": 269,
-      "rank_ne": 76
+      "rank_gi": 139,
+      "rank_nl": 241,
+      "rank_ne": 75
     },
     {
       "model_id": "aion-labs/aion-3.5",
@@ -3238,9 +3329,9 @@
       "gi": 3.5,
       "nl": 8,
       "ne": 0.4375,
-      "rank_gi": 129,
-      "rank_nl": 298,
-      "rank_ne": 48
+      "rank_gi": 139,
+      "rank_nl": 271,
+      "rank_ne": 45
     },
     {
       "model_id": "meta-llama/llama-3.3-70b-instruct",
@@ -3252,52 +3343,14 @@
       "slugs": [
         "meta-llama/llama-3.3-70b-instruct"
       ],
-      "endpoints": 11,
+      "endpoints": 7,
       "gi_raw": "3.3",
       "gi": 3.3,
       "nl": 22,
       "ne": 0.15,
-      "rank_gi": 150,
-      "rank_nl": 27,
-      "rank_ne": 230
-    },
-    {
-      "model_id": "sao10k/l3.3-euryale-70b",
-      "display_name": "Sao10K: Llama 3.3 Euryale 70B",
-      "canonical_name": "Llama 3.3 Euryale 70B",
-      "vendor": "Sao10K",
-      "vendor_slug": "sao10k",
-      "released": "2024-12-18",
-      "slugs": [
-        "sao10k/l3.3-euryale-70b"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.3",
-      "gi": 3.3,
-      "nl": 21,
-      "ne": 0.1571,
-      "rank_gi": 150,
-      "rank_nl": 40,
-      "rank_ne": 219
-    },
-    {
-      "model_id": "meta-llama/llama-3.2-1b-instruct",
-      "display_name": "Meta: Llama 3.2 1B Instruct",
-      "canonical_name": "Llama 3.2 1B Instruct",
-      "vendor": "Meta",
-      "vendor_slug": "meta-llama",
-      "released": "2024-09-25",
-      "slugs": [
-        "meta-llama/llama-3.2-1b-instruct"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.2",
-      "gi": 3.2,
-      "nl": 21,
-      "ne": 0.1524,
-      "rank_gi": 152,
-      "rank_nl": 40,
-      "rank_ne": 225
+      "rank_gi": 154,
+      "rank_nl": 21,
+      "rank_ne": 208
     },
     {
       "model_id": "meta-llama/llama-3.2-3b-instruct",
@@ -3309,14 +3362,14 @@
       "slugs": [
         "meta-llama/llama-3.2-3b-instruct"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.2",
       "gi": 3.2,
       "nl": 21,
       "ne": 0.1524,
-      "rank_gi": 152,
-      "rank_nl": 40,
-      "rank_ne": 225
+      "rank_gi": 155,
+      "rank_nl": 30,
+      "rank_ne": 204
     },
     {
       "model_id": "mistralai/mistral-small-3.2-24b-instruct",
@@ -3333,9 +3386,9 @@
       "gi": 3.2,
       "nl": 21,
       "ne": 0.1524,
-      "rank_gi": 152,
-      "rank_nl": 40,
-      "rank_ne": 225
+      "rank_gi": 155,
+      "rank_nl": 30,
+      "rank_ne": 204
     },
     {
       "model_id": "deepseek/deepseek-v3.2-exp",
@@ -3352,9 +3405,28 @@
       "gi": 3.2,
       "nl": 17,
       "ne": 0.1882,
-      "rank_gi": 152,
-      "rank_nl": 87,
-      "rank_ne": 184
+      "rank_gi": 155,
+      "rank_nl": 77,
+      "rank_ne": 176
+    },
+    {
+      "model_id": "inclusionai/ling-3.2-flash",
+      "display_name": "inclusionAI: Ling 3.2 Flash",
+      "canonical_name": "Ling 3.2 Flash",
+      "vendor": "inclusionAI",
+      "vendor_slug": "inclusionai",
+      "released": "2026-11-13",
+      "slugs": [
+        "inclusionai/ling-3.2-flash"
+      ],
+      "endpoints": 1,
+      "gi_raw": "3.2",
+      "gi": 3.2,
+      "nl": 14,
+      "ne": 0.2286,
+      "rank_gi": 155,
+      "rank_nl": 135,
+      "rank_ne": 148
     },
     {
       "model_id": "deepseek/deepseek-v3.2",
@@ -3366,14 +3438,33 @@
       "slugs": [
         "deepseek/deepseek-v3.2"
       ],
-      "endpoints": 12,
+      "endpoints": 4,
       "gi_raw": "3.2",
       "gi": 3.2,
       "nl": 13,
       "ne": 0.2462,
-      "rank_gi": 152,
-      "rank_nl": 177,
-      "rank_ne": 137
+      "rank_gi": 155,
+      "rank_nl": 162,
+      "rank_ne": 135
+    },
+    {
+      "model_id": "inclusionai/ling-3.2-air",
+      "display_name": "inclusionAI: Ling 3.2 Air",
+      "canonical_name": "Ling 3.2 Air",
+      "vendor": "inclusionAI",
+      "vendor_slug": "inclusionai",
+      "released": "2026-11-25",
+      "slugs": [
+        "inclusionai/ling-3.2-air"
+      ],
+      "endpoints": 1,
+      "gi_raw": "3.2",
+      "gi": 3.2,
+      "nl": 12,
+      "ne": 0.2667,
+      "rank_gi": 155,
+      "rank_nl": 200,
+      "rank_ne": 123
     },
     {
       "model_id": "google/gemini-3.1-pro-preview-customtools",
@@ -3390,9 +3481,9 @@
       "gi": 3.1,
       "nl": 35,
       "ne": 0.0886,
-      "rank_gi": 157,
+      "rank_gi": 161,
       "rank_nl": 1,
-      "rank_ne": 284
+      "rank_ne": 253
     },
     {
       "model_id": "google/gemini-3.1-flash-lite-preview",
@@ -3409,28 +3500,9 @@
       "gi": 3.1,
       "nl": 29,
       "ne": 0.1069,
-      "rank_gi": 157,
+      "rank_gi": 161,
       "rank_nl": 2,
-      "rank_ne": 272
-    },
-    {
-      "model_id": "sao10k/l3.1-euryale-70b",
-      "display_name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "canonical_name": "Llama 3.1 Euryale 70B v2.2",
-      "vendor": "Sao10K",
-      "vendor_slug": "sao10k",
-      "released": "2024-08-28",
-      "slugs": [
-        "sao10k/l3.1-euryale-70b"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.1",
-      "gi": 3.1,
-      "nl": 26,
-      "ne": 0.1192,
-      "rank_gi": 157,
-      "rank_nl": 14,
-      "rank_ne": 262
+      "rank_ne": 242
     },
     {
       "model_id": "deepseek/deepseek-v3.1-terminus",
@@ -3442,14 +3514,14 @@
       "slugs": [
         "deepseek/deepseek-v3.1-terminus"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 22,
       "ne": 0.1409,
-      "rank_gi": 157,
-      "rank_nl": 27,
-      "rank_ne": 247
+      "rank_gi": 161,
+      "rank_nl": 21,
+      "rank_ne": 225
     },
     {
       "model_id": "google/gemini-3.1-pro-preview",
@@ -3467,9 +3539,9 @@
       "gi": 3.1,
       "nl": 22,
       "ne": 0.1409,
-      "rank_gi": 157,
-      "rank_nl": 27,
-      "rank_ne": 247
+      "rank_gi": 161,
+      "rank_nl": 21,
+      "rank_ne": 225
     },
     {
       "model_id": "meta-llama/llama-3.1-70b-instruct",
@@ -3481,14 +3553,14 @@
       "slugs": [
         "meta-llama/llama-3.1-70b-instruct"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 22,
       "ne": 0.1409,
-      "rank_gi": 157,
-      "rank_nl": 27,
-      "rank_ne": 247
+      "rank_gi": 161,
+      "rank_nl": 21,
+      "rank_ne": 225
     },
     {
       "model_id": "google/gemini-3.1-flash-lite",
@@ -3501,14 +3573,14 @@
         "google/gemini-3.1-flash-lite",
         "google/gemini-3.1-flash-lite:batch"
       ],
-      "endpoints": 9,
+      "endpoints": 7,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 21,
       "ne": 0.1476,
-      "rank_gi": 157,
-      "rank_nl": 40,
-      "rank_ne": 236
+      "rank_gi": 161,
+      "rank_nl": 30,
+      "rank_ne": 214
     },
     {
       "model_id": "meta-llama/llama-3.1-8b-instruct",
@@ -3520,14 +3592,14 @@
       "slugs": [
         "meta-llama/llama-3.1-8b-instruct"
       ],
-      "endpoints": 5,
+      "endpoints": 4,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 21,
       "ne": 0.1476,
-      "rank_gi": 157,
-      "rank_nl": 40,
-      "rank_ne": 236
+      "rank_gi": 161,
+      "rank_nl": 30,
+      "rank_ne": 214
     },
     {
       "model_id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -3544,29 +3616,47 @@
       "gi": 3.1,
       "nl": 21,
       "ne": 0.1476,
-      "rank_gi": 157,
-      "rank_nl": 40,
-      "rank_ne": 236
+      "rank_gi": 161,
+      "rank_nl": 30,
+      "rank_ne": 214
     },
     {
-      "model_id": "mistralai/mistral-medium-3.1",
-      "display_name": "Mistral: Mistral Medium 3.1",
-      "canonical_name": "Mistral Medium 3.1",
-      "vendor": "Mistral",
-      "vendor_slug": "mistralai",
-      "released": "2025-08-13",
+      "model_id": "inclusionai/lingsante-3.1-air-vl",
+      "display_name": "inclusionAI: LingSante 3.1 Air VL",
+      "canonical_name": "LingSante 3.1 Air VL",
+      "vendor": "inclusionAI",
+      "vendor_slug": "inclusionai",
+      "released": "2026-11-26",
       "slugs": [
-        "mistralai/mistral-medium-3.1",
-        "mistralai/mistral-medium-3.1:batch"
+        "inclusionai/lingsante-3.1-air-vl"
       ],
-      "endpoints": 4,
+      "endpoints": 1,
+      "gi_raw": "3.1",
+      "gi": 3.1,
+      "nl": 20,
+      "ne": 0.155,
+      "rank_gi": 161,
+      "rank_nl": 43,
+      "rank_ne": 200
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "display_name": "MiniMax: MiniMax M3.1 Flash",
+      "canonical_name": "MiniMax M3.1 Flash",
+      "vendor": "MiniMax",
+      "vendor_slug": "minimax",
+      "released": "2026-10-19",
+      "slugs": [
+        "minimax/minimax-m3.1-flash"
+      ],
+      "endpoints": 11,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 18,
       "ne": 0.1722,
-      "rank_gi": 157,
-      "rank_nl": 78,
-      "rank_ne": 203
+      "rank_gi": 161,
+      "rank_nl": 67,
+      "rank_ne": 190
     },
     {
       "model_id": "inclusionai/ling-3.1-flash",
@@ -3578,14 +3668,14 @@
       "slugs": [
         "inclusionai/ling-3.1-flash"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 14,
       "ne": 0.2214,
-      "rank_gi": 157,
-      "rank_nl": 147,
-      "rank_ne": 157
+      "rank_gi": 161,
+      "rank_nl": 135,
+      "rank_ne": 154
     },
     {
       "model_id": "deepseek/deepseek-chat-v3.1",
@@ -3597,33 +3687,34 @@
       "slugs": [
         "deepseek/deepseek-chat-v3.1"
       ],
-      "endpoints": 5,
+      "endpoints": 2,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 13,
       "ne": 0.2385,
-      "rank_gi": 157,
-      "rank_nl": 177,
-      "rank_ne": 139
+      "rank_gi": 161,
+      "rank_nl": 162,
+      "rank_ne": 138
     },
     {
-      "model_id": "moondream/moondream3.1-9b-a2b",
-      "display_name": "Moondream: Moondream 3.1",
-      "canonical_name": "Moondream 3.1",
-      "vendor": "Moondream",
-      "vendor_slug": "moondream",
-      "released": "2026-10-15",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "display_name": "MoonshotAI: Kimi K3.1 Pro",
+      "canonical_name": "Kimi K3.1 Pro",
+      "vendor": "MoonshotAI",
+      "vendor_slug": "moonshotai",
+      "released": "2026-10-23",
       "slugs": [
-        "moondream/moondream3.1-9b-a2b"
+        "moonshotai/kimi-k3.1-pro",
+        "moonshotai/kimi-k3.1-pro:batch"
       ],
-      "endpoints": 1,
+      "endpoints": 48,
       "gi_raw": "3.1",
       "gi": 3.1,
       "nl": 13,
       "ne": 0.2385,
-      "rank_gi": 157,
-      "rank_nl": 177,
-      "rank_ne": 139
+      "rank_gi": 161,
+      "rank_nl": 162,
+      "rank_ne": 138
     },
     {
       "model_id": "qwen/qwen3-235b-a22b-2507",
@@ -3635,33 +3726,14 @@
       "slugs": [
         "qwen/qwen3-235b-a22b-2507"
       ],
-      "endpoints": 7,
+      "endpoints": 4,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 29,
       "ne": 0.1034,
-      "rank_gi": 170,
+      "rank_gi": 174,
       "rank_nl": 2,
-      "rank_ne": 275
-    },
-    {
-      "model_id": "qwen/qwen3-235b-a22b-thinking-2507",
-      "display_name": "Qwen: Qwen3 235B A22B Thinking 2507",
-      "canonical_name": "Qwen3 235B A22B Thinking 2507",
-      "vendor": "Qwen",
-      "vendor_slug": "qwen",
-      "released": "2025-07-25",
-      "slugs": [
-        "qwen/qwen3-235b-a22b-thinking-2507"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 29,
-      "ne": 0.1034,
-      "rank_gi": 170,
-      "rank_nl": 2,
-      "rank_ne": 275
+      "rank_ne": 246
     },
     {
       "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -3678,9 +3750,9 @@
       "gi": 3.0,
       "nl": 28,
       "ne": 0.1071,
-      "rank_gi": 170,
-      "rank_nl": 5,
-      "rank_ne": 271
+      "rank_gi": 174,
+      "rank_nl": 4,
+      "rank_ne": 241
     },
     {
       "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -3692,14 +3764,14 @@
       "slugs": [
         "qwen/qwen3-30b-a3b-instruct-2507"
       ],
-      "endpoints": 3,
+      "endpoints": 2,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 27,
       "ne": 0.1111,
-      "rank_gi": 170,
-      "rank_nl": 8,
-      "rank_ne": 265
+      "rank_gi": 174,
+      "rank_nl": 6,
+      "rank_ne": 236
     },
     {
       "model_id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -3711,33 +3783,14 @@
       "slugs": [
         "qwen/qwen3-next-80b-a3b-instruct"
       ],
-      "endpoints": 5,
+      "endpoints": 4,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 27,
       "ne": 0.1111,
-      "rank_gi": 170,
-      "rank_nl": 8,
-      "rank_ne": 265
-    },
-    {
-      "model_id": "qwen/qwen3-next-80b-a3b-thinking",
-      "display_name": "Qwen: Qwen3 Next 80B A3B Thinking",
-      "canonical_name": "Qwen3 Next 80B A3B Thinking",
-      "vendor": "Qwen",
-      "vendor_slug": "qwen",
-      "released": "2025-09-11",
-      "slugs": [
-        "qwen/qwen3-next-80b-a3b-thinking"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 27,
-      "ne": 0.1111,
-      "rank_gi": 170,
-      "rank_nl": 8,
-      "rank_ne": 265
+      "rank_gi": 174,
+      "rank_nl": 6,
+      "rank_ne": 236
     },
     {
       "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -3749,14 +3802,14 @@
       "slugs": [
         "qwen/qwen3-vl-235b-a22b-instruct"
       ],
-      "endpoints": 3,
+      "endpoints": 2,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 27,
       "ne": 0.1111,
-      "rank_gi": 170,
-      "rank_nl": 8,
-      "rank_ne": 265
+      "rank_gi": 174,
+      "rank_nl": 6,
+      "rank_ne": 236
     },
     {
       "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -3768,33 +3821,14 @@
       "slugs": [
         "qwen/qwen3-vl-30b-a3b-instruct"
       ],
-      "endpoints": 3,
+      "endpoints": 2,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 25,
       "ne": 0.12,
-      "rank_gi": 170,
-      "rank_nl": 18,
-      "rank_ne": 260
-    },
-    {
-      "model_id": "qwen/qwen3-vl-30b-a3b-thinking",
-      "display_name": "Qwen: Qwen3 VL 30B A3B Thinking",
-      "canonical_name": "Qwen3 VL 30B A3B Thinking",
-      "vendor": "Qwen",
-      "vendor_slug": "qwen",
-      "released": "2025-10-06",
-      "slugs": [
-        "qwen/qwen3-vl-30b-a3b-thinking"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 25,
-      "ne": 0.12,
-      "rank_gi": 170,
-      "rank_nl": 18,
-      "rank_ne": 260
+      "rank_gi": 174,
+      "rank_nl": 10,
+      "rank_ne": 234
     },
     {
       "model_id": "nvidia/nemotron-3-nano-30b-a3b",
@@ -3806,14 +3840,14 @@
       "slugs": [
         "nvidia/nemotron-3-nano-30b-a3b"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 23,
       "ne": 0.1304,
-      "rank_gi": 170,
-      "rank_nl": 23,
-      "rank_ne": 254
+      "rank_gi": 174,
+      "rank_nl": 15,
+      "rank_ne": 230
     },
     {
       "model_id": "google/gemini-3-flash-preview",
@@ -3831,47 +3865,9 @@
       "gi": 3.0,
       "nl": 22,
       "ne": 0.1364,
-      "rank_gi": 170,
-      "rank_nl": 27,
-      "rank_ne": 250
-    },
-    {
-      "model_id": "nousresearch/hermes-3-llama-3.1-405b",
-      "display_name": "Nous: Hermes 3 405B Instruct",
-      "canonical_name": "Hermes 3 405B Instruct",
-      "vendor": "Nous",
-      "vendor_slug": "nousresearch",
-      "released": "2024-08-16",
-      "slugs": [
-        "nousresearch/hermes-3-llama-3.1-405b"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 22,
-      "ne": 0.1364,
-      "rank_gi": 170,
-      "rank_nl": 27,
-      "rank_ne": 250
-    },
-    {
-      "model_id": "nousresearch/hermes-3-llama-3.1-70b",
-      "display_name": "Nous: Hermes 3 70B Instruct",
-      "canonical_name": "Hermes 3 70B Instruct",
-      "vendor": "Nous",
-      "vendor_slug": "nousresearch",
-      "released": "2024-08-18",
-      "slugs": [
-        "nousresearch/hermes-3-llama-3.1-70b"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 21,
-      "ne": 0.1429,
-      "rank_gi": 170,
-      "rank_nl": 40,
-      "rank_ne": 239
+      "rank_gi": 174,
+      "rank_nl": 21,
+      "rank_ne": 228
     },
     {
       "model_id": "qwen/qwen3-coder",
@@ -3883,14 +3879,14 @@
       "slugs": [
         "qwen/qwen3-coder"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 21,
       "ne": 0.1429,
-      "rank_gi": 170,
-      "rank_nl": 40,
-      "rank_ne": 239
+      "rank_gi": 174,
+      "rank_nl": 30,
+      "rank_ne": 217
     },
     {
       "model_id": "mistralai/ministral-14b-2512",
@@ -3902,14 +3898,14 @@
       "slugs": [
         "mistralai/ministral-14b-2512"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 20,
       "ne": 0.15,
-      "rank_gi": 170,
-      "rank_nl": 56,
-      "rank_ne": 230
+      "rank_gi": 174,
+      "rank_nl": 43,
+      "rank_ne": 208
     },
     {
       "model_id": "mistralai/mistral-large-2512",
@@ -3922,14 +3918,14 @@
         "mistralai/mistral-large-2512",
         "mistralai/mistral-large-2512:batch"
       ],
-      "endpoints": 3,
+      "endpoints": 4,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 20,
       "ne": 0.15,
-      "rank_gi": 170,
-      "rank_nl": 56,
-      "rank_ne": 230
+      "rank_gi": 174,
+      "rank_nl": 43,
+      "rank_ne": 208
     },
     {
       "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -3946,9 +3942,9 @@
       "gi": 3.0,
       "nl": 20,
       "ne": 0.15,
-      "rank_gi": 170,
-      "rank_nl": 56,
-      "rank_ne": 230
+      "rank_gi": 174,
+      "rank_nl": 43,
+      "rank_ne": 208
     },
     {
       "model_id": "qwen/qwen3-vl-8b-instruct",
@@ -3965,9 +3961,9 @@
       "gi": 3.0,
       "nl": 20,
       "ne": 0.15,
-      "rank_gi": 170,
-      "rank_nl": 56,
-      "rank_ne": 230
+      "rank_gi": 174,
+      "rank_nl": 43,
+      "rank_ne": 208
     },
     {
       "model_id": "mistralai/ministral-3b-2512",
@@ -3979,14 +3975,14 @@
       "slugs": [
         "mistralai/ministral-3b-2512"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 19,
       "ne": 0.1579,
-      "rank_gi": 170,
-      "rank_nl": 65,
-      "rank_ne": 216
+      "rank_gi": 174,
+      "rank_nl": 55,
+      "rank_ne": 198
     },
     {
       "model_id": "mistralai/ministral-8b-2512",
@@ -3999,52 +3995,14 @@
         "mistralai/ministral-8b-2512",
         "mistralai/ministral-8b-2512:batch"
       ],
-      "endpoints": 4,
+      "endpoints": 2,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 19,
       "ne": 0.1579,
-      "rank_gi": 170,
-      "rank_nl": 65,
-      "rank_ne": 216
-    },
-    {
-      "model_id": "moondream/moondream3-preview",
-      "display_name": "Moondream: Moondream 3 Preview",
-      "canonical_name": "Moondream 3 Preview",
-      "vendor": "Moondream",
-      "vendor_slug": "moondream",
-      "released": "2026-10-15",
-      "slugs": [
-        "moondream/moondream3-preview"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 19,
-      "ne": 0.1579,
-      "rank_gi": 170,
-      "rank_nl": 65,
-      "rank_ne": 216
-    },
-    {
-      "model_id": "dots-studio/dots-3-note-preview",
-      "display_name": "Dots Studio: Dots3-Note Preview (free)",
-      "canonical_name": "Dots3-Note Preview",
-      "vendor": "Dots Studio",
-      "vendor_slug": "dots-studio",
-      "released": "2026-08-14",
-      "slugs": [
-        "dots-studio/dots-3-note-preview:free"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 18,
-      "ne": 0.1667,
-      "rank_gi": 170,
-      "rank_nl": 78,
-      "rank_ne": 205
+      "rank_gi": 174,
+      "rank_nl": 55,
+      "rank_ne": 198
     },
     {
       "model_id": "sao10k/l3-lunaris-8b",
@@ -4056,33 +4014,14 @@
       "slugs": [
         "sao10k/l3-lunaris-8b"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 18,
       "ne": 0.1667,
-      "rank_gi": 170,
-      "rank_nl": 78,
-      "rank_ne": 205
-    },
-    {
-      "model_id": "inclusionai/ling-3.0-flash-vl",
-      "display_name": "inclusionAI: Ling 3.0 Flash VL",
-      "canonical_name": "Ling 3.0 Flash VL",
-      "vendor": "inclusionAI",
-      "vendor_slug": "inclusionai",
-      "released": "2026-09-10",
-      "slugs": [
-        "inclusionai/ling-3.0-flash-vl"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3.0",
-      "gi": 3.0,
-      "nl": 17,
-      "ne": 0.1765,
-      "rank_gi": 170,
-      "rank_nl": 87,
-      "rank_ne": 198
+      "rank_gi": 174,
+      "rank_nl": 67,
+      "rank_ne": 193
     },
     {
       "model_id": "qwen/qwen3-coder-flash",
@@ -4099,9 +4038,9 @@
       "gi": 3.0,
       "nl": 17,
       "ne": 0.1765,
-      "rank_gi": 170,
-      "rank_nl": 87,
-      "rank_ne": 198
+      "rank_gi": 174,
+      "rank_nl": 77,
+      "rank_ne": 187
     },
     {
       "model_id": "deepseek/deepseek-chat-v3-0324",
@@ -4118,28 +4057,9 @@
       "gi": 3.0,
       "nl": 16,
       "ne": 0.1875,
-      "rank_gi": 170,
-      "rank_nl": 102,
-      "rank_ne": 185
-    },
-    {
-      "model_id": "mistralai/mistral-medium-3",
-      "display_name": "Mistral: Mistral Medium 3",
-      "canonical_name": "Mistral Medium 3",
-      "vendor": "Mistral",
-      "vendor_slug": "mistralai",
-      "released": "2025-05-07",
-      "slugs": [
-        "mistralai/mistral-medium-3"
-      ],
-      "endpoints": 3,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 16,
-      "ne": 0.1875,
-      "rank_gi": 170,
-      "rank_nl": 102,
-      "rank_ne": 185
+      "rank_gi": 174,
+      "rank_nl": 92,
+      "rank_ne": 177
     },
     {
       "model_id": "nvidia/nemotron-3-super-120b-a12b",
@@ -4149,17 +4069,16 @@
       "vendor_slug": "nvidia",
       "released": "2026-03-11",
       "slugs": [
-        "nvidia/nemotron-3-super-120b-a12b",
-        "nvidia/nemotron-3-super-120b-a12b:free"
+        "nvidia/nemotron-3-super-120b-a12b"
       ],
-      "endpoints": 4,
+      "endpoints": 3,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 16,
       "ne": 0.1875,
-      "rank_gi": 170,
-      "rank_nl": 102,
-      "rank_ne": 185
+      "rank_gi": 174,
+      "rank_nl": 92,
+      "rank_ne": 177
     },
     {
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -4172,14 +4091,14 @@
         "nvidia/nemotron-3-ultra-550b-a55b",
         "nvidia/nemotron-3-ultra-550b-a55b:free"
       ],
-      "endpoints": 6,
+      "endpoints": 9,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 16,
       "ne": 0.1875,
-      "rank_gi": 170,
-      "rank_nl": 102,
-      "rank_ne": 185
+      "rank_gi": 174,
+      "rank_nl": 92,
+      "rank_ne": 177
     },
     {
       "model_id": "qwen/qwen3-coder-next",
@@ -4196,9 +4115,28 @@
       "gi": 3.0,
       "nl": 16,
       "ne": 0.1875,
-      "rank_gi": 170,
-      "rank_nl": 102,
-      "rank_ne": 185
+      "rank_gi": 174,
+      "rank_nl": 92,
+      "rank_ne": 177
+    },
+    {
+      "model_id": "kt/midm-k-3.0-pro",
+      "display_name": "KT: Mi:dm K 3.0 Pro",
+      "canonical_name": "Mi:dm K 3.0 Pro",
+      "vendor": "KT",
+      "vendor_slug": "kt",
+      "released": "2026-11-05",
+      "slugs": [
+        "kt/midm-k-3.0-pro"
+      ],
+      "endpoints": 1,
+      "gi_raw": "3.0",
+      "gi": 3.0,
+      "nl": 15,
+      "ne": 0.2,
+      "rank_gi": 174,
+      "rank_nl": 111,
+      "rank_ne": 168
     },
     {
       "model_id": "mistralai/mistral-small-24b-instruct-2501",
@@ -4210,14 +4148,14 @@
       "slugs": [
         "mistralai/mistral-small-24b-instruct-2501"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 15,
       "ne": 0.2,
-      "rank_gi": 170,
-      "rank_nl": 125,
-      "rank_ne": 173
+      "rank_gi": 174,
+      "rank_nl": 111,
+      "rank_ne": 168
     },
     {
       "model_id": "inclusionai/ling-3.0-flash",
@@ -4229,14 +4167,14 @@
       "slugs": [
         "inclusionai/ling-3.0-flash"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "3.0",
       "gi": 3.0,
       "nl": 14,
       "ne": 0.2143,
-      "rank_gi": 170,
-      "rank_nl": 147,
-      "rank_ne": 160
+      "rank_gi": 174,
+      "rank_nl": 135,
+      "rank_ne": 157
     },
     {
       "model_id": "morph/morph-v3-large",
@@ -4246,16 +4184,17 @@
       "vendor_slug": "morph",
       "released": "2025-07-07",
       "slugs": [
-        "morph/morph-v3-large"
+        "morph/morph-v3-large",
+        "morph/morph-v3-large:batch"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 14,
       "ne": 0.2143,
-      "rank_gi": 170,
-      "rank_nl": 147,
-      "rank_ne": 160
+      "rank_gi": 174,
+      "rank_nl": 135,
+      "rank_ne": 157
     },
     {
       "model_id": "relace/relace-apply-3",
@@ -4272,9 +4211,9 @@
       "gi": 3.0,
       "nl": 14,
       "ne": 0.2143,
-      "rank_gi": 170,
-      "rank_nl": 147,
-      "rank_ne": 160
+      "rank_gi": 174,
+      "rank_nl": 135,
+      "rank_ne": 157
     },
     {
       "model_id": "aion-labs/aion-3.0-mini",
@@ -4291,9 +4230,9 @@
       "gi": 3.0,
       "nl": 13,
       "ne": 0.2308,
-      "rank_gi": 170,
-      "rank_nl": 177,
-      "rank_ne": 146
+      "rank_gi": 174,
+      "rank_nl": 162,
+      "rank_ne": 145
     },
     {
       "model_id": "morph/morph-v3-fast",
@@ -4310,9 +4249,9 @@
       "gi": 3.0,
       "nl": 13,
       "ne": 0.2308,
-      "rank_gi": 170,
-      "rank_nl": 177,
-      "rank_ne": 146
+      "rank_gi": 174,
+      "rank_nl": 162,
+      "rank_ne": 145
     },
     {
       "model_id": "qwen/qwen3-30b-a3b",
@@ -4324,33 +4263,14 @@
       "slugs": [
         "qwen/qwen3-30b-a3b"
       ],
-      "endpoints": 1,
+      "endpoints": 3,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 13,
       "ne": 0.2308,
-      "rank_gi": 170,
-      "rank_nl": 177,
-      "rank_ne": 146
-    },
-    {
-      "model_id": "openai/o3-mini-high",
-      "display_name": "OpenAI: o3 Mini High",
-      "canonical_name": "o3 Mini High",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-02-12",
-      "slugs": [
-        "openai/o3-mini-high"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 12,
-      "ne": 0.25,
-      "rank_gi": 170,
-      "rank_nl": 214,
-      "rank_ne": 132
+      "rank_gi": 174,
+      "rank_nl": 162,
+      "rank_ne": 145
     },
     {
       "model_id": "rekaai/reka-flash-3",
@@ -4367,8 +4287,8 @@
       "gi": 3.0,
       "nl": 12,
       "ne": 0.25,
-      "rank_gi": 170,
-      "rank_nl": 214,
+      "rank_gi": 174,
+      "rank_nl": 200,
       "rank_ne": 132
     },
     {
@@ -4386,9 +4306,9 @@
       "gi": 3.0,
       "nl": 11,
       "ne": 0.2727,
-      "rank_gi": 170,
-      "rank_nl": 238,
-      "rank_ne": 116
+      "rank_gi": 174,
+      "rank_nl": 216,
+      "rank_ne": 117
     },
     {
       "model_id": "google/gemma-3-12b-it",
@@ -4405,9 +4325,9 @@
       "gi": 3.0,
       "nl": 11,
       "ne": 0.2727,
-      "rank_gi": 170,
-      "rank_nl": 238,
-      "rank_ne": 116
+      "rank_gi": 174,
+      "rank_nl": 216,
+      "rank_ne": 117
     },
     {
       "model_id": "google/gemma-3-27b-it",
@@ -4424,47 +4344,9 @@
       "gi": 3.0,
       "nl": 11,
       "ne": 0.2727,
-      "rank_gi": 170,
-      "rank_nl": 238,
-      "rank_ne": 116
-    },
-    {
-      "model_id": "tencent/hy3-preview",
-      "display_name": "Tencent: Hy3 preview",
-      "canonical_name": "Hy3 preview",
-      "vendor": "Tencent",
-      "vendor_slug": "tencent",
-      "released": "2026-04-22",
-      "slugs": [
-        "tencent/hy3-preview"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 11,
-      "ne": 0.2727,
-      "rank_gi": 170,
-      "rank_nl": 238,
-      "rank_ne": 116
-    },
-    {
-      "model_id": "upstage/solar-pro-3",
-      "display_name": "Upstage: Solar Pro 3",
-      "canonical_name": "Solar Pro 3",
-      "vendor": "Upstage",
-      "vendor_slug": "upstage",
-      "released": "2026-01-27",
-      "slugs": [
-        "upstage/solar-pro-3"
-      ],
-      "endpoints": 1,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 11,
-      "ne": 0.2727,
-      "rank_gi": 170,
-      "rank_nl": 238,
-      "rank_ne": 116
+      "rank_gi": 174,
+      "rank_nl": 216,
+      "rank_ne": 117
     },
     {
       "model_id": "google/gemma-3-4b-it",
@@ -4476,14 +4358,14 @@
       "slugs": [
         "google/gemma-3-4b-it"
       ],
-      "endpoints": 2,
+      "endpoints": 4,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 10,
       "ne": 0.3,
-      "rank_gi": 170,
-      "rank_nl": 269,
-      "rank_ne": 100
+      "rank_gi": 174,
+      "rank_nl": 241,
+      "rank_ne": 102
     },
     {
       "model_id": "minimax/minimax-m3",
@@ -4493,16 +4375,37 @@
       "vendor_slug": "minimax",
       "released": "2026-05-31",
       "slugs": [
-        "minimax/minimax-m3"
+        "minimax/minimax-m3",
+        "minimax/minimax-m3:batch"
       ],
-      "endpoints": 14,
+      "endpoints": 8,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 10,
       "ne": 0.3,
-      "rank_gi": 170,
-      "rank_nl": 269,
-      "rank_ne": 100
+      "rank_gi": 174,
+      "rank_nl": 241,
+      "rank_ne": 102
+    },
+    {
+      "model_id": "liquid/lfm-3-1.7b",
+      "display_name": "LiquidAI: LFM3-1.7B",
+      "canonical_name": "LFM3-1.7B",
+      "vendor": "LiquidAI",
+      "vendor_slug": "liquid",
+      "released": "2026-11-06",
+      "slugs": [
+        "liquid/lfm-3-1.7b",
+        "liquid/lfm-3-1.7b:free"
+      ],
+      "endpoints": 2,
+      "gi_raw": "3",
+      "gi": 3.0,
+      "nl": 9,
+      "ne": 0.3333,
+      "rank_gi": 174,
+      "rank_nl": 255,
+      "rank_ne": 82
     },
     {
       "model_id": "qwen/qwen3-14b",
@@ -4514,14 +4417,14 @@
       "slugs": [
         "qwen/qwen3-14b"
       ],
-      "endpoints": 2,
+      "endpoints": 4,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 9,
       "ne": 0.3333,
-      "rank_gi": 170,
-      "rank_nl": 283,
-      "rank_ne": 83
+      "rank_gi": 174,
+      "rank_nl": 255,
+      "rank_ne": 82
     },
     {
       "model_id": "qwen/qwen3-32b",
@@ -4533,14 +4436,14 @@
       "slugs": [
         "qwen/qwen3-32b"
       ],
-      "endpoints": 3,
+      "endpoints": 5,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 9,
       "ne": 0.3333,
-      "rank_gi": 170,
-      "rank_nl": 283,
-      "rank_ne": 83
+      "rank_gi": 174,
+      "rank_nl": 255,
+      "rank_ne": 82
     },
     {
       "model_id": "aion-labs/aion-3.0",
@@ -4557,9 +4460,9 @@
       "gi": 3.0,
       "nl": 8,
       "ne": 0.375,
-      "rank_gi": 170,
-      "rank_nl": 298,
-      "rank_ne": 65
+      "rank_gi": 174,
+      "rank_nl": 271,
+      "rank_ne": 63
     },
     {
       "model_id": "moonshotai/kimi-k3",
@@ -4570,94 +4473,36 @@
       "released": "2026-07-16",
       "slugs": [
         "moonshotai/kimi-k3",
-        "moonshotai/kimi-k3:batch"
+        "moonshotai/kimi-k3:batch",
+        "moonshotai/kimi-k3:tee"
       ],
-      "endpoints": 27,
+      "endpoints": 33,
       "gi_raw": "3",
       "gi": 3.0,
       "nl": 7,
       "ne": 0.4286,
-      "rank_gi": 170,
-      "rank_nl": 309,
-      "rank_ne": 51
+      "rank_gi": 174,
+      "rank_nl": 281,
+      "rank_ne": 47
     },
     {
-      "model_id": "openai/o3-mini",
-      "display_name": "OpenAI: o3 Mini",
-      "canonical_name": "o3 Mini",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-01-31",
+      "model_id": "motif-technologies/motif-3",
+      "display_name": "Motif Technologies: Motif 3",
+      "canonical_name": "Motif 3",
+      "vendor": "Motif Technologies",
+      "vendor_slug": "motif-technologies",
+      "released": "2026-11-02",
       "slugs": [
-        "openai/o3-mini",
-        "openai/o3-mini:batch"
-      ],
-      "endpoints": 2,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 7,
-      "ne": 0.4286,
-      "rank_gi": 170,
-      "rank_nl": 309,
-      "rank_ne": 51
-    },
-    {
-      "model_id": "openai/o3-pro",
-      "display_name": "OpenAI: o3 Pro",
-      "canonical_name": "o3 Pro",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-06-10",
-      "slugs": [
-        "openai/o3-pro"
+        "motif-technologies/motif-3"
       ],
       "endpoints": 1,
       "gi_raw": "3",
       "gi": 3.0,
-      "nl": 6,
-      "ne": 0.5,
-      "rank_gi": 170,
-      "rank_nl": 328,
-      "rank_ne": 33
-    },
-    {
-      "model_id": "tencent/hy3",
-      "display_name": "Tencent: Hy3",
-      "canonical_name": "Hy3",
-      "vendor": "Tencent",
-      "vendor_slug": "tencent",
-      "released": "2026-07-06",
-      "slugs": [
-        "tencent/hy3"
-      ],
-      "endpoints": 5,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 3,
-      "ne": 1.0,
-      "rank_gi": 170,
-      "rank_nl": 337,
-      "rank_ne": 3
-    },
-    {
-      "model_id": "openai/o3",
-      "display_name": "OpenAI: o3",
-      "canonical_name": "o3",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-04-16",
-      "slugs": [
-        "openai/o3",
-        "openai/o3:batch"
-      ],
-      "endpoints": 2,
-      "gi_raw": "3",
-      "gi": 3.0,
-      "nl": 2,
-      "ne": 1.5,
-      "rank_gi": 170,
-      "rank_nl": 338,
-      "rank_ne": 2
+      "nl": 7,
+      "ne": 0.4286,
+      "rank_gi": 174,
+      "rank_nl": 281,
+      "rank_ne": 47
     },
     {
       "model_id": "moonshotai/kimi-k2.7-code",
@@ -4669,14 +4514,14 @@
       "slugs": [
         "moonshotai/kimi-k2.7-code"
       ],
-      "endpoints": 13,
+      "endpoints": 7,
       "gi_raw": "2.7",
       "gi": 2.7,
       "nl": 14,
       "ne": 0.1929,
-      "rank_gi": 224,
-      "rank_nl": 147,
-      "rank_ne": 181
+      "rank_gi": 215,
+      "rank_nl": 135,
+      "rank_ne": 175
     },
     {
       "model_id": "minimax/minimax-m2.7",
@@ -4688,14 +4533,14 @@
       "slugs": [
         "minimax/minimax-m2.7"
       ],
-      "endpoints": 6,
+      "endpoints": 1,
       "gi_raw": "2.7",
       "gi": 2.7,
       "nl": 12,
       "ne": 0.225,
-      "rank_gi": 224,
-      "rank_nl": 214,
-      "rank_ne": 151
+      "rank_gi": 215,
+      "rank_nl": 200,
+      "rank_ne": 149
     },
     {
       "model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -4712,9 +4557,28 @@
       "gi": 2.6,
       "nl": 24,
       "ne": 0.1083,
-      "rank_gi": 226,
-      "rank_nl": 20,
-      "rank_ne": 270
+      "rank_gi": 217,
+      "rank_nl": 11,
+      "rank_ne": 240
+    },
+    {
+      "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+      "display_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "canonical_name": "MiMo-V2.6-Flash-MOPD",
+      "vendor": "Xiaomi",
+      "vendor_slug": "xiaomi",
+      "released": "2026-11-23",
+      "slugs": [
+        "xiaomi/mimo-v2.6-flash-mopd"
+      ],
+      "endpoints": 1,
+      "gi_raw": "2.6",
+      "gi": 2.6,
+      "nl": 20,
+      "ne": 0.13,
+      "rank_gi": 217,
+      "rank_nl": 43,
+      "rank_ne": 231
     },
     {
       "model_id": "xiaomi/mimo-v2.6-flash",
@@ -4726,14 +4590,14 @@
       "slugs": [
         "xiaomi/mimo-v2.6-flash"
       ],
-      "endpoints": 8,
+      "endpoints": 5,
       "gi_raw": "2.6",
       "gi": 2.6,
       "nl": 15,
       "ne": 0.1733,
-      "rank_gi": 226,
-      "rank_nl": 125,
-      "rank_ne": 202
+      "rank_gi": 217,
+      "rank_nl": 111,
+      "rank_ne": 189
     },
     {
       "model_id": "xiaomi/mimo-v2.6-pro",
@@ -4745,14 +4609,14 @@
       "slugs": [
         "xiaomi/mimo-v2.6-pro"
       ],
-      "endpoints": 4,
+      "endpoints": 3,
       "gi_raw": "2.6",
       "gi": 2.6,
       "nl": 13,
       "ne": 0.2,
-      "rank_gi": 226,
-      "rank_nl": 177,
-      "rank_ne": 173
+      "rank_gi": 217,
+      "rank_nl": 162,
+      "rank_ne": 168
     },
     {
       "model_id": "moonshotai/kimi-k2.6",
@@ -4764,33 +4628,14 @@
       "slugs": [
         "moonshotai/kimi-k2.6"
       ],
-      "endpoints": 17,
+      "endpoints": 11,
       "gi_raw": "2.6",
       "gi": 2.6,
       "nl": 9,
       "ne": 0.2889,
-      "rank_gi": 226,
-      "rank_nl": 283,
-      "rank_ne": 107
-    },
-    {
-      "model_id": "google/gemini-2.5-pro-preview",
-      "display_name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "canonical_name": "Gemini 2.5 Pro Preview 06-05",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "released": "2025-06-05",
-      "slugs": [
-        "google/gemini-2.5-pro-preview"
-      ],
-      "endpoints": 7,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 28,
-      "ne": 0.0893,
-      "rank_gi": 230,
-      "rank_nl": 5,
-      "rank_ne": 283
+      "rank_gi": 217,
+      "rank_nl": 255,
+      "rank_ne": 109
     },
     {
       "model_id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -4807,9 +4652,9 @@
       "gi": 2.5,
       "nl": 26,
       "ne": 0.0962,
-      "rank_gi": 230,
-      "rank_nl": 14,
-      "rank_ne": 280
+      "rank_gi": 222,
+      "rank_nl": 9,
+      "rank_ne": 249
     },
     {
       "model_id": "qwen/qwen2.5-vl-72b-instruct",
@@ -4826,9 +4671,9 @@
       "gi": 2.5,
       "nl": 23,
       "ne": 0.1087,
-      "rank_gi": 230,
-      "rank_nl": 23,
-      "rank_ne": 269
+      "rank_gi": 222,
+      "rank_nl": 15,
+      "rank_ne": 239
     },
     {
       "model_id": "google/gemini-2.5-flash-lite",
@@ -4838,17 +4683,16 @@
       "vendor_slug": "google",
       "released": "2025-07-22",
       "slugs": [
-        "google/gemini-2.5-flash-lite",
-        "google/gemini-2.5-flash-lite:batch"
+        "google/gemini-2.5-flash-lite"
       ],
-      "endpoints": 7,
+      "endpoints": 3,
       "gi_raw": "2.5",
       "gi": 2.5,
       "nl": 21,
       "ne": 0.119,
-      "rank_gi": 230,
-      "rank_nl": 40,
-      "rank_ne": 263
+      "rank_gi": 222,
+      "rank_nl": 30,
+      "rank_ne": 235
     },
     {
       "model_id": "qwen/qwen-2.5-72b-instruct",
@@ -4860,73 +4704,14 @@
       "slugs": [
         "qwen/qwen-2.5-72b-instruct"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": "2.5",
       "gi": 2.5,
       "nl": 20,
       "ne": 0.125,
-      "rank_gi": 230,
-      "rank_nl": 56,
-      "rank_ne": 257
-    },
-    {
-      "model_id": "qwen/qwen-2.5-7b-instruct",
-      "display_name": "Qwen: Qwen2.5 7B Instruct",
-      "canonical_name": "Qwen2.5 7B Instruct",
-      "vendor": "Qwen",
-      "vendor_slug": "qwen",
-      "released": "2024-10-16",
-      "slugs": [
-        "qwen/qwen-2.5-7b-instruct"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 19,
-      "ne": 0.1316,
-      "rank_gi": 230,
-      "rank_nl": 65,
-      "rank_ne": 253
-    },
-    {
-      "model_id": "google/gemini-2.5-flash",
-      "display_name": "Google: Gemini 2.5 Flash",
-      "canonical_name": "Gemini 2.5 Flash",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "released": "2025-06-17",
-      "slugs": [
-        "google/gemini-2.5-flash",
-        "google/gemini-2.5-flash:batch"
-      ],
-      "endpoints": 8,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 16,
-      "ne": 0.1562,
-      "rank_gi": 230,
-      "rank_nl": 102,
-      "rank_ne": 220
-    },
-    {
-      "model_id": "google/gemini-2.5-pro",
-      "display_name": "Google: Gemini 2.5 Pro",
-      "canonical_name": "Gemini 2.5 Pro",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "released": "2025-06-17",
-      "slugs": [
-        "google/gemini-2.5-pro",
-        "google/gemini-2.5-pro:batch"
-      ],
-      "endpoints": 8,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 14,
-      "ne": 0.1786,
-      "rank_gi": 230,
-      "rank_nl": 147,
-      "rank_ne": 196
+      "rank_gi": 222,
+      "rank_nl": 43,
+      "rank_ne": 232
     },
     {
       "model_id": "liquid/lfm-2.5-24b-a2b",
@@ -4943,47 +4728,9 @@
       "gi": 2.5,
       "nl": 14,
       "ne": 0.1786,
-      "rank_gi": 230,
-      "rank_nl": 147,
-      "rank_ne": 196
-    },
-    {
-      "model_id": "nex-agi/nex-n2.5-mini",
-      "display_name": "Nex AGI: Nex-N2.5-Mini",
-      "canonical_name": "Nex-N2.5-Mini",
-      "vendor": "Nex AGI",
-      "vendor_slug": "nex-agi",
-      "released": "2026-09-08",
-      "slugs": [
-        "nex-agi/nex-n2.5-mini"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 13,
-      "ne": 0.1923,
-      "rank_gi": 230,
-      "rank_nl": 177,
-      "rank_ne": 182
-    },
-    {
-      "model_id": "xiaomi/mimo-v2.5-pro",
-      "display_name": "Xiaomi: MiMo-V2.5-Pro",
-      "canonical_name": "MiMo-V2.5-Pro",
-      "vendor": "Xiaomi",
-      "vendor_slug": "xiaomi",
-      "released": "2026-04-22",
-      "slugs": [
-        "xiaomi/mimo-v2.5-pro"
-      ],
-      "endpoints": 6,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 13,
-      "ne": 0.1923,
-      "rank_gi": 230,
-      "rank_nl": 177,
-      "rank_ne": 182
+      "rank_gi": 222,
+      "rank_nl": 135,
+      "rank_ne": 186
     },
     {
       "model_id": "minimax/minimax-m2.5",
@@ -4995,71 +4742,14 @@
       "slugs": [
         "minimax/minimax-m2.5"
       ],
-      "endpoints": 9,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 12,
-      "ne": 0.2083,
-      "rank_gi": 230,
-      "rank_nl": 214,
-      "rank_ne": 168
-    },
-    {
-      "model_id": "nex-agi/nex-n2.5-pro",
-      "display_name": "Nex AGI: Nex-N2.5-Pro",
-      "canonical_name": "Nex-N2.5-Pro",
-      "vendor": "Nex AGI",
-      "vendor_slug": "nex-agi",
-      "released": "2026-09-08",
-      "slugs": [
-        "nex-agi/nex-n2.5-pro"
-      ],
       "endpoints": 1,
       "gi_raw": "2.5",
       "gi": 2.5,
       "nl": 12,
       "ne": 0.2083,
-      "rank_gi": 230,
-      "rank_nl": 214,
-      "rank_ne": 168
-    },
-    {
-      "model_id": "inception/mercury-2.5",
-      "display_name": "Inception: Mercury 2.5",
-      "canonical_name": "Mercury 2.5",
-      "vendor": "Inception",
-      "vendor_slug": "inception",
-      "released": "2026-09-08",
-      "slugs": [
-        "inception/mercury-2.5"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 11,
-      "ne": 0.2273,
-      "rank_gi": 230,
-      "rank_nl": 238,
-      "rank_ne": 149
-    },
-    {
-      "model_id": "liquid/lfm-2.5-2.6b",
-      "display_name": "LiquidAI: LFM2.5-2.6B (free)",
-      "canonical_name": "LFM2.5-2.6B",
-      "vendor": "LiquidAI",
-      "vendor_slug": "liquid",
-      "released": "2026-08-11",
-      "slugs": [
-        "liquid/lfm-2.5-2.6b:free"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 11,
-      "ne": 0.2273,
-      "rank_gi": 230,
-      "rank_nl": 238,
-      "rank_ne": 149
+      "rank_gi": 222,
+      "rank_nl": 200,
+      "rank_ne": 165
     },
     {
       "model_id": "moonshotai/kimi-k2.5",
@@ -5071,33 +4761,14 @@
       "slugs": [
         "moonshotai/kimi-k2.5"
       ],
-      "endpoints": 5,
+      "endpoints": 3,
       "gi_raw": "2.5",
       "gi": 2.5,
       "nl": 9,
       "ne": 0.2778,
-      "rank_gi": 230,
-      "rank_nl": 283,
-      "rank_ne": 112
-    },
-    {
-      "model_id": "xiaomi/mimo-v2.5",
-      "display_name": "Xiaomi: MiMo-V2.5",
-      "canonical_name": "MiMo-V2.5",
-      "vendor": "Xiaomi",
-      "vendor_slug": "xiaomi",
-      "released": "2026-04-22",
-      "slugs": [
-        "xiaomi/mimo-v2.5"
-      ],
-      "endpoints": 5,
-      "gi_raw": "2.5",
-      "gi": 2.5,
-      "nl": 9,
-      "ne": 0.2778,
-      "rank_gi": 230,
-      "rank_nl": 283,
-      "rank_ne": 112
+      "rank_gi": 222,
+      "rank_nl": 255,
+      "rank_ne": 114
     },
     {
       "model_id": "bytedance-seed/seed-2-1-turbo",
@@ -5114,68 +4785,28 @@
       "gi": 2.1,
       "nl": 14,
       "ne": 0.15,
-      "rank_gi": 247,
-      "rank_nl": 147,
-      "rank_ne": 230
+      "rank_gi": 229,
+      "rank_nl": 135,
+      "rank_ne": 208
     },
     {
-      "model_id": "poolside/laguna-xs-2.1",
-      "display_name": "Poolside: Laguna XS 2.1",
-      "canonical_name": "Laguna XS 2.1",
-      "vendor": "Poolside",
-      "vendor_slug": "poolside",
-      "released": "2026-07-02",
+      "model_id": "tngtech/deepseek-r1t2-chimera",
+      "display_name": "TNG: DeepSeek R1T2 Chimera",
+      "canonical_name": "DeepSeek R1T2 Chimera",
+      "vendor": "TNG",
+      "vendor_slug": "tngtech",
+      "released": "2025-07-08",
       "slugs": [
-        "poolside/laguna-xs-2.1",
-        "poolside/laguna-xs-2.1:free"
+        "tngtech/deepseek-r1t2-chimera"
       ],
-      "endpoints": 2,
-      "gi_raw": "2.1",
-      "gi": 2.1,
-      "nl": 13,
-      "ne": 0.1615,
-      "rank_gi": 247,
-      "rank_nl": 177,
-      "rank_ne": 213
-    },
-    {
-      "model_id": "minimax/minimax-m2.1",
-      "display_name": "MiniMax: MiniMax M2.1",
-      "canonical_name": "MiniMax M2.1",
-      "vendor": "MiniMax",
-      "vendor_slug": "minimax",
-      "released": "2025-12-23",
-      "slugs": [
-        "minimax/minimax-m2.1"
-      ],
-      "endpoints": 2,
-      "gi_raw": "2.1",
-      "gi": 2.1,
-      "nl": 12,
-      "ne": 0.175,
-      "rank_gi": 247,
-      "rank_nl": 214,
-      "rank_ne": 200
-    },
-    {
-      "model_id": "poolside/laguna-s-2.1",
-      "display_name": "Poolside: Laguna S 2.1",
-      "canonical_name": "Laguna S 2.1",
-      "vendor": "Poolside",
-      "vendor_slug": "poolside",
-      "released": "2026-07-21",
-      "slugs": [
-        "poolside/laguna-s-2.1",
-        "poolside/laguna-s-2.1:free"
-      ],
-      "endpoints": 2,
-      "gi_raw": "2.1",
-      "gi": 2.1,
-      "nl": 12,
-      "ne": 0.175,
-      "rank_gi": 247,
-      "rank_nl": 214,
-      "rank_ne": 200
+      "endpoints": 1,
+      "gi_raw": "2",
+      "gi": 2.0,
+      "nl": 21,
+      "ne": 0.0952,
+      "rank_gi": 230,
+      "rank_nl": 30,
+      "rank_ne": 250
     },
     {
       "model_id": "prism-ml/ternary-bonsai-2-27b",
@@ -5192,9 +4823,9 @@
       "gi": 2.0,
       "nl": 20,
       "ne": 0.1,
-      "rank_gi": 251,
-      "rank_nl": 56,
-      "rank_ne": 277
+      "rank_gi": 230,
+      "rank_nl": 43,
+      "rank_ne": 247
     },
     {
       "model_id": "inference-net/schematron-v2-small",
@@ -5206,14 +4837,14 @@
       "slugs": [
         "inference-net/schematron-v2-small"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": "2",
       "gi": 2.0,
       "nl": 19,
       "ne": 0.1053,
-      "rank_gi": 251,
-      "rank_nl": 65,
-      "rank_ne": 273
+      "rank_gi": 230,
+      "rank_nl": 55,
+      "rank_ne": 243
     },
     {
       "model_id": "inference-net/schematron-v2-turbo",
@@ -5225,90 +4856,52 @@
       "slugs": [
         "inference-net/schematron-v2-turbo"
       ],
+      "endpoints": 2,
+      "gi_raw": "2",
+      "gi": 2.0,
+      "nl": 19,
+      "ne": 0.1053,
+      "rank_gi": 230,
+      "rank_nl": 55,
+      "rank_ne": 243
+    },
+    {
+      "model_id": "prism-ml/ternary-bonsai-2-9b",
+      "display_name": "PrismML: Ternary Bonsai 2 9B",
+      "canonical_name": "Ternary Bonsai 2 9B",
+      "vendor": "PrismML",
+      "vendor_slug": "prism-ml",
+      "released": "2026-10-16",
+      "slugs": [
+        "prism-ml/ternary-bonsai-2-9b"
+      ],
       "endpoints": 1,
       "gi_raw": "2",
       "gi": 2.0,
       "nl": 19,
       "ne": 0.1053,
-      "rank_gi": 251,
-      "rank_nl": 65,
-      "rank_ne": 273
+      "rank_gi": 230,
+      "rank_nl": 55,
+      "rank_ne": 243
     },
     {
-      "model_id": "microsoft/wizardlm-2-8x22b",
-      "display_name": "WizardLM-2 8x22B",
-      "canonical_name": "WizardLM-2 8x22B",
-      "vendor": "Microsoft",
-      "vendor_slug": "microsoft",
-      "released": "2024-04-16",
+      "model_id": "thinkingmachines/inkling-2-small",
+      "display_name": "Thinking Machines: Inkling 2 Small",
+      "canonical_name": "Inkling 2 Small",
+      "vendor": "Thinking Machines",
+      "vendor_slug": "thinkingmachines",
+      "released": "2026-11-09",
       "slugs": [
-        "microsoft/wizardlm-2-8x22b"
+        "thinkingmachines/inkling-2-small"
       ],
-      "endpoints": 1,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 16,
-      "ne": 0.125,
-      "rank_gi": 251,
-      "rank_nl": 102,
-      "rank_ne": 257
-    },
-    {
-      "model_id": "moonshotai/kimi-k2-thinking",
-      "display_name": "MoonshotAI: Kimi K2 Thinking",
-      "canonical_name": "Kimi K2 Thinking",
-      "vendor": "MoonshotAI",
-      "vendor_slug": "moonshotai",
-      "released": "2025-11-06",
-      "slugs": [
-        "moonshotai/kimi-k2-thinking"
-      ],
-      "endpoints": 2,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 16,
-      "ne": 0.125,
-      "rank_gi": 251,
-      "rank_nl": 102,
-      "rank_ne": 257
-    },
-    {
-      "model_id": "mistralai/devstral-2512",
-      "display_name": "Mistral: Devstral 2 2512",
-      "canonical_name": "Devstral 2 2512",
-      "vendor": "Mistral",
-      "vendor_slug": "mistralai",
-      "released": "2025-12-09",
-      "slugs": [
-        "mistralai/devstral-2512"
-      ],
-      "endpoints": 1,
+      "endpoints": 12,
       "gi_raw": "2",
       "gi": 2.0,
       "nl": 15,
       "ne": 0.1333,
-      "rank_gi": 251,
-      "rank_nl": 125,
-      "rank_ne": 252
-    },
-    {
-      "model_id": "minimax/minimax-m2-her",
-      "display_name": "MiniMax: MiniMax M2-her",
-      "canonical_name": "MiniMax M2-her",
-      "vendor": "MiniMax",
-      "vendor_slug": "minimax",
-      "released": "2026-01-23",
-      "slugs": [
-        "minimax/minimax-m2-her"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 14,
-      "ne": 0.1429,
-      "rank_gi": 251,
-      "rank_nl": 147,
-      "rank_ne": 239
+      "rank_gi": 230,
+      "rank_nl": 111,
+      "rank_ne": 229
     },
     {
       "model_id": "tencent/hy-mt2-30b-a3b",
@@ -5325,9 +4918,9 @@
       "gi": 2.0,
       "nl": 14,
       "ne": 0.1429,
-      "rank_gi": 251,
-      "rank_nl": 147,
-      "rank_ne": 239
+      "rank_gi": 230,
+      "rank_nl": 135,
+      "rank_ne": 217
     },
     {
       "model_id": "thedrummer/skyfall-36b-v2",
@@ -5344,28 +4937,29 @@
       "gi": 2.0,
       "nl": 14,
       "ne": 0.1429,
-      "rank_gi": 251,
-      "rank_nl": 147,
-      "rank_ne": 239
+      "rank_gi": 230,
+      "rank_nl": 135,
+      "rank_ne": 217
     },
     {
-      "model_id": "bytedance-seed/seed-2.0-code",
-      "display_name": "ByteDance Seed: Seed-2.0-Code",
-      "canonical_name": "Seed-2.0-Code",
-      "vendor": "ByteDance Seed",
-      "vendor_slug": "bytedance-seed",
-      "released": "2026-08-12",
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "display_name": "Thinking Machines: Inkling 2 Mini",
+      "canonical_name": "Inkling 2 Mini",
+      "vendor": "Thinking Machines",
+      "vendor_slug": "thinkingmachines",
+      "released": "2026-11-21",
       "slugs": [
-        "bytedance-seed/seed-2.0-code"
+        "thinkingmachines/inkling-2-mini",
+        "thinkingmachines/inkling-2-mini:tee"
       ],
-      "endpoints": 1,
-      "gi_raw": "2.0",
+      "endpoints": 11,
+      "gi_raw": "2",
       "gi": 2.0,
-      "nl": 13,
-      "ne": 0.1538,
-      "rank_gi": 251,
-      "rank_nl": 177,
-      "rank_ne": 221
+      "nl": 14,
+      "ne": 0.1429,
+      "rank_gi": 230,
+      "rank_nl": 135,
+      "rank_ne": 217
     },
     {
       "model_id": "bytedance-seed/seed-2.0-lite",
@@ -5382,9 +4976,9 @@
       "gi": 2.0,
       "nl": 13,
       "ne": 0.1538,
-      "rank_gi": 251,
-      "rank_nl": 177,
-      "rank_ne": 221
+      "rank_gi": 230,
+      "rank_nl": 162,
+      "rank_ne": 201
     },
     {
       "model_id": "bytedance-seed/seed-2.0-mini",
@@ -5401,9 +4995,9 @@
       "gi": 2.0,
       "nl": 13,
       "ne": 0.1538,
-      "rank_gi": 251,
-      "rank_nl": 177,
-      "rank_ne": 221
+      "rank_gi": 230,
+      "rank_nl": 162,
+      "rank_ne": 201
     },
     {
       "model_id": "sakana/fugu-ultra-v2",
@@ -5420,47 +5014,9 @@
       "gi": 2.0,
       "nl": 13,
       "ne": 0.1538,
-      "rank_gi": 251,
-      "rank_nl": 177,
-      "rank_ne": 221
-    },
-    {
-      "model_id": "moonshotai/kimi-k2",
-      "display_name": "MoonshotAI: Kimi K2 0711",
-      "canonical_name": "Kimi K2 0711",
-      "vendor": "MoonshotAI",
-      "vendor_slug": "moonshotai",
-      "released": "2025-07-11",
-      "slugs": [
-        "moonshotai/kimi-k2"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 12,
-      "ne": 0.1667,
-      "rank_gi": 251,
-      "rank_nl": 214,
-      "rank_ne": 205
-    },
-    {
-      "model_id": "moonshotai/kimi-k2-0905",
-      "display_name": "MoonshotAI: Kimi K2 0905",
-      "canonical_name": "Kimi K2 0905",
-      "vendor": "MoonshotAI",
-      "vendor_slug": "moonshotai",
-      "released": "2025-09-04",
-      "slugs": [
-        "moonshotai/kimi-k2-0905"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 12,
-      "ne": 0.1667,
-      "rank_gi": 251,
-      "rank_nl": 214,
-      "rank_ne": 205
+      "rank_gi": 230,
+      "rank_nl": 162,
+      "rank_ne": 201
     },
     {
       "model_id": "amazon/nova-2-lite-v1",
@@ -5472,14 +5028,14 @@
       "slugs": [
         "amazon/nova-2-lite-v1"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "2",
       "gi": 2.0,
       "nl": 11,
       "ne": 0.1818,
-      "rank_gi": 251,
-      "rank_nl": 238,
-      "rank_ne": 190
+      "rank_gi": 230,
+      "rank_nl": 216,
+      "rank_ne": 181
     },
     {
       "model_id": "google/gemma-2-27b-it",
@@ -5496,28 +5052,9 @@
       "gi": 2.0,
       "nl": 11,
       "ne": 0.1818,
-      "rank_gi": 251,
-      "rank_nl": 238,
-      "rank_ne": 190
-    },
-    {
-      "model_id": "meituan/longcat-2.0",
-      "display_name": "Meituan: LongCat 2.0",
-      "canonical_name": "LongCat 2.0",
-      "vendor": "Meituan",
-      "vendor_slug": "meituan",
-      "released": "2026-07-20",
-      "slugs": [
-        "meituan/longcat-2.0"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2.0",
-      "gi": 2.0,
-      "nl": 11,
-      "ne": 0.1818,
-      "rank_gi": 251,
-      "rank_nl": 238,
-      "rank_ne": 190
+      "rank_gi": 230,
+      "rank_nl": 216,
+      "rank_ne": 181
     },
     {
       "model_id": "tencent/hy-mt2-1.8b",
@@ -5534,47 +5071,9 @@
       "gi": 2.0,
       "nl": 11,
       "ne": 0.1818,
-      "rank_gi": 251,
-      "rank_nl": 238,
-      "rank_ne": 190
-    },
-    {
-      "model_id": "minimax/minimax-m2",
-      "display_name": "MiniMax: MiniMax M2",
-      "canonical_name": "MiniMax M2",
-      "vendor": "MiniMax",
-      "vendor_slug": "minimax",
-      "released": "2025-10-23",
-      "slugs": [
-        "minimax/minimax-m2"
-      ],
-      "endpoints": 2,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 10,
-      "ne": 0.2,
-      "rank_gi": 251,
-      "rank_nl": 269,
-      "rank_ne": 173
-    },
-    {
-      "model_id": "inception/mercury-2",
-      "display_name": "Inception: Mercury 2",
-      "canonical_name": "Mercury 2",
-      "vendor": "Inception",
-      "vendor_slug": "inception",
-      "released": "2026-03-04",
-      "slugs": [
-        "inception/mercury-2"
-      ],
-      "endpoints": 1,
-      "gi_raw": "2",
-      "gi": 2.0,
-      "nl": 9,
-      "ne": 0.2222,
-      "rank_gi": 251,
-      "rank_nl": 283,
-      "rank_ne": 155
+      "rank_gi": 230,
+      "rank_nl": 216,
+      "rank_ne": 181
     },
     {
       "model_id": "tencent/hy-mt2-7b",
@@ -5591,9 +5090,9 @@
       "gi": 2.0,
       "nl": 9,
       "ne": 0.2222,
-      "rank_gi": 251,
-      "rank_nl": 283,
-      "rank_ne": 155
+      "rank_gi": 230,
+      "rank_nl": 255,
+      "rank_ne": 153
     },
     {
       "model_id": "aion-labs/aion-2.0",
@@ -5610,47 +5109,9 @@
       "gi": 2.0,
       "nl": 8,
       "ne": 0.25,
-      "rank_gi": 251,
-      "rank_nl": 298,
+      "rank_gi": 230,
+      "rank_nl": 271,
       "rank_ne": 132
-    },
-    {
-      "model_id": "bytedance-seed/seed-1.6-flash",
-      "display_name": "ByteDance Seed: Seed 1.6 Flash",
-      "canonical_name": "Seed 1.6 Flash",
-      "vendor": "ByteDance Seed",
-      "vendor_slug": "bytedance-seed",
-      "released": "2025-12-23",
-      "slugs": [
-        "bytedance-seed/seed-1.6-flash"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1.6",
-      "gi": 1.6,
-      "nl": 14,
-      "ne": 0.1143,
-      "rank_gi": 274,
-      "rank_nl": 147,
-      "rank_ne": 264
-    },
-    {
-      "model_id": "bytedance-seed/seed-1.6",
-      "display_name": "ByteDance Seed: Seed 1.6",
-      "canonical_name": "Seed 1.6",
-      "vendor": "ByteDance Seed",
-      "vendor_slug": "bytedance-seed",
-      "released": "2025-12-23",
-      "slugs": [
-        "bytedance-seed/seed-1.6"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1.6",
-      "gi": 1.6,
-      "nl": 8,
-      "ne": 0.2,
-      "rank_gi": 274,
-      "rank_nl": 298,
-      "rank_ne": 173
     },
     {
       "model_id": "perceptron/perceptron-mk1.5",
@@ -5667,28 +5128,9 @@
       "gi": 1.5,
       "nl": 16,
       "ne": 0.0938,
-      "rank_gi": 276,
-      "rank_nl": 102,
-      "rank_ne": 281
-    },
-    {
-      "model_id": "meta/muse-spark-1.3-contributor",
-      "display_name": "Meta: Muse Spark 1.3 Contributor",
-      "canonical_name": "Muse Spark 1.3 Contributor",
-      "vendor": "Meta",
-      "vendor_slug": "meta",
-      "released": "2026-09-02",
-      "slugs": [
-        "meta/muse-spark-1.3-contributor"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1.3",
-      "gi": 1.3,
-      "nl": 26,
-      "ne": 0.05,
-      "rank_gi": 277,
-      "rank_nl": 14,
-      "rank_ne": 294
+      "rank_gi": 247,
+      "rank_nl": 92,
+      "rank_ne": 251
     },
     {
       "model_id": "meta/muse-spark-1.3",
@@ -5700,33 +5142,14 @@
       "slugs": [
         "meta/muse-spark-1.3"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": "1.3",
       "gi": 1.3,
       "nl": 14,
       "ne": 0.0929,
-      "rank_gi": 277,
-      "rank_nl": 147,
-      "rank_ne": 282
-    },
-    {
-      "model_id": "meta/muse-spark-1.2-contributor",
-      "display_name": "Meta: Muse Spark 1.2 Contributor",
-      "canonical_name": "Muse Spark 1.2 Contributor",
-      "vendor": "Meta",
-      "vendor_slug": "meta",
-      "released": "2026-08-21",
-      "slugs": [
-        "meta/muse-spark-1.2-contributor"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1.2",
-      "gi": 1.2,
-      "nl": 26,
-      "ne": 0.0462,
-      "rank_gi": 279,
-      "rank_nl": 14,
-      "rank_ne": 295
+      "rank_gi": 248,
+      "rank_nl": 135,
+      "rank_ne": 252
     },
     {
       "model_id": "meta/muse-spark-1.2",
@@ -5743,9 +5166,28 @@
       "gi": 1.2,
       "nl": 14,
       "ne": 0.0857,
-      "rank_gi": 279,
-      "rank_nl": 147,
-      "rank_ne": 285
+      "rank_gi": 249,
+      "rank_nl": 135,
+      "rank_ne": 254
+    },
+    {
+      "model_id": "meta/muse-ember-1.1",
+      "display_name": "Meta: Muse Ember 1.1",
+      "canonical_name": "Muse Ember 1.1",
+      "vendor": "Meta",
+      "vendor_slug": "meta",
+      "released": "2026-12-08",
+      "slugs": [
+        "meta/muse-ember-1.1"
+      ],
+      "endpoints": 2,
+      "gi_raw": "1.1",
+      "gi": 1.1,
+      "nl": 14,
+      "ne": 0.0786,
+      "rank_gi": 250,
+      "rank_nl": 135,
+      "rank_ne": 256
     },
     {
       "model_id": "meta/muse-spark-1.1",
@@ -5762,9 +5204,47 @@
       "gi": 1.1,
       "nl": 14,
       "ne": 0.0786,
-      "rank_gi": 281,
-      "rank_nl": 147,
-      "rank_ne": 287
+      "rank_gi": 250,
+      "rank_nl": 135,
+      "rank_ne": 256
+    },
+    {
+      "model_id": "recursive/flint-v1.1",
+      "display_name": "Recursive: Flint 1.1 (free)",
+      "canonical_name": "Flint 1.1",
+      "vendor": "Recursive",
+      "vendor_slug": "recursive",
+      "released": "2026-12-02",
+      "slugs": [
+        "recursive/flint-v1.1:free"
+      ],
+      "endpoints": 1,
+      "gi_raw": "1.1",
+      "gi": 1.1,
+      "nl": 9,
+      "ne": 0.1222,
+      "rank_gi": 250,
+      "rank_nl": 255,
+      "rank_ne": 233
+    },
+    {
+      "model_id": "baidu/ernie-light-dt-1.0-intl",
+      "display_name": "Baidu: ERNIE-Light-DT-1.0",
+      "canonical_name": "ERNIE-Light-DT-1.0",
+      "vendor": "Baidu",
+      "vendor_slug": "baidu",
+      "released": "2026-11-10",
+      "slugs": [
+        "baidu/ernie-light-dt-1.0-intl"
+      ],
+      "endpoints": 1,
+      "gi_raw": "1.0",
+      "gi": 1.0,
+      "nl": 18,
+      "ne": 0.0556,
+      "rank_gi": 253,
+      "rank_nl": 67,
+      "rank_ne": 262
     },
     {
       "model_id": "reflection/beam-1.0-501b-a23b",
@@ -5776,14 +5256,14 @@
       "slugs": [
         "reflection/beam-1.0-501b-a23b"
       ],
-      "endpoints": 4,
+      "endpoints": 6,
       "gi_raw": "1.0",
       "gi": 1.0,
       "nl": 18,
       "ne": 0.0556,
-      "rank_gi": 282,
-      "rank_nl": 78,
-      "rank_ne": 293
+      "rank_gi": 253,
+      "rank_nl": 67,
+      "rank_ne": 262
     },
     {
       "model_id": "aion-labs/aion-rp-llama-3.1-8b",
@@ -5800,28 +5280,9 @@
       "gi": 1.0,
       "nl": 16,
       "ne": 0.0625,
-      "rank_gi": 282,
-      "rank_nl": 102,
-      "rank_ne": 291
-    },
-    {
-      "model_id": "amazon/nova-premier-v1",
-      "display_name": "Amazon: Nova Premier 1.0",
-      "canonical_name": "Nova Premier 1.0",
-      "vendor": "Amazon",
-      "vendor_slug": "amazon",
-      "released": "2025-10-31",
-      "slugs": [
-        "amazon/nova-premier-v1"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1.0",
-      "gi": 1.0,
-      "nl": 16,
-      "ne": 0.0625,
-      "rank_gi": 282,
-      "rank_nl": 102,
-      "rank_ne": 291
+      "rank_gi": 253,
+      "rank_nl": 92,
+      "rank_ne": 261
     },
     {
       "model_id": "amazon/nova-micro-v1",
@@ -5833,14 +5294,14 @@
       "slugs": [
         "amazon/nova-micro-v1"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "1.0",
       "gi": 1.0,
       "nl": 14,
       "ne": 0.0714,
-      "rank_gi": 282,
-      "rank_nl": 147,
-      "rank_ne": 289
+      "rank_gi": 253,
+      "rank_nl": 135,
+      "rank_ne": 259
     },
     {
       "model_id": "perceptron/perceptron-mk1",
@@ -5857,9 +5318,9 @@
       "gi": 1.0,
       "nl": 14,
       "ne": 0.0714,
-      "rank_gi": 282,
-      "rank_nl": 147,
-      "rank_ne": 289
+      "rank_gi": 253,
+      "rank_nl": 135,
+      "rank_ne": 259
     },
     {
       "model_id": "amazon/nova-lite-v1",
@@ -5871,14 +5332,14 @@
       "slugs": [
         "amazon/nova-lite-v1"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "1.0",
       "gi": 1.0,
       "nl": 13,
       "ne": 0.0769,
-      "rank_gi": 282,
-      "rank_nl": 177,
-      "rank_ne": 288
+      "rank_gi": 253,
+      "rank_nl": 162,
+      "rank_ne": 258
     },
     {
       "model_id": "amazon/nova-pro-v1",
@@ -5890,52 +5351,33 @@
       "slugs": [
         "amazon/nova-pro-v1"
       ],
-      "endpoints": 2,
+      "endpoints": 1,
       "gi_raw": "1.0",
       "gi": 1.0,
       "nl": 12,
       "ne": 0.0833,
-      "rank_gi": 282,
-      "rank_nl": 214,
-      "rank_ne": 286
+      "rank_gi": 253,
+      "rank_nl": 200,
+      "rank_ne": 255
     },
     {
-      "model_id": "minimax/minimax-01",
-      "display_name": "MiniMax: MiniMax-01",
-      "canonical_name": "MiniMax-01",
-      "vendor": "MiniMax",
-      "vendor_slug": "minimax",
-      "released": "2025-01-15",
+      "model_id": "particle-ai/particle-1",
+      "display_name": "Particle AI: Particle-1",
+      "canonical_name": "Particle-1",
+      "vendor": "Particle AI",
+      "vendor_slug": "particle-ai",
+      "released": "2026-10-28",
       "slugs": [
-        "minimax/minimax-01"
+        "particle-ai/particle-1"
       ],
       "endpoints": 1,
-      "gi_raw": "01",
-      "gi": 1.0,
-      "nl": 10,
-      "ne": 0.1,
-      "rank_gi": 282,
-      "rank_nl": 269,
-      "rank_ne": 277
-    },
-    {
-      "model_id": "minimax/minimax-m1",
-      "display_name": "MiniMax: MiniMax M1",
-      "canonical_name": "MiniMax M1",
-      "vendor": "MiniMax",
-      "vendor_slug": "minimax",
-      "released": "2025-06-17",
-      "slugs": [
-        "minimax/minimax-m1"
-      ],
-      "endpoints": 2,
       "gi_raw": "1",
       "gi": 1.0,
       "nl": 10,
       "ne": 0.1,
-      "rank_gi": 282,
-      "rank_nl": 269,
-      "rank_ne": 277
+      "rank_gi": 253,
+      "rank_nl": 241,
+      "rank_ne": 247
     },
     {
       "model_id": "deepseek/deepseek-r1-0528",
@@ -5947,14 +5389,14 @@
       "slugs": [
         "deepseek/deepseek-r1-0528"
       ],
-      "endpoints": 4,
+      "endpoints": 5,
       "gi_raw": "1",
       "gi": 1.0,
       "nl": 7,
       "ne": 0.1429,
-      "rank_gi": 282,
-      "rank_nl": 309,
-      "rank_ne": 239
+      "rank_gi": 253,
+      "rank_nl": 281,
+      "rank_ne": 217
     },
     {
       "model_id": "fireworks/ember-1",
@@ -5971,123 +5413,28 @@
       "gi": 1.0,
       "nl": 7,
       "ne": 0.1429,
-      "rank_gi": 282,
-      "rank_nl": 309,
-      "rank_ne": 239
+      "rank_gi": 253,
+      "rank_nl": 281,
+      "rank_ne": 217
     },
     {
-      "model_id": "openai/o1-pro",
-      "display_name": "OpenAI: o1-pro",
-      "canonical_name": "o1-pro",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2025-03-19",
+      "model_id": "juice/juice-1",
+      "display_name": "MagicPath: Juice 1",
+      "canonical_name": "Juice 1",
+      "vendor": "MagicPath",
+      "vendor_slug": "juice",
+      "released": "2026-12-15",
       "slugs": [
-        "openai/o1-pro"
+        "juice/juice-1"
       ],
       "endpoints": 1,
       "gi_raw": "1",
       "gi": 1.0,
-      "nl": 6,
-      "ne": 0.1667,
-      "rank_gi": 282,
-      "rank_nl": 328,
-      "rank_ne": 205
-    },
-    {
-      "model_id": "deepseek/deepseek-r1",
-      "display_name": "DeepSeek: R1",
-      "canonical_name": "R1",
-      "vendor": "DeepSeek",
-      "vendor_slug": "deepseek",
-      "released": "2025-01-20",
-      "slugs": [
-        "deepseek/deepseek-r1"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1",
-      "gi": 1.0,
-      "nl": 2,
-      "ne": 0.5,
-      "rank_gi": 282,
-      "rank_nl": 338,
-      "rank_ne": 33
-    },
-    {
-      "model_id": "openai/o1",
-      "display_name": "OpenAI: o1",
-      "canonical_name": "o1",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "released": "2024-12-17",
-      "slugs": [
-        "openai/o1"
-      ],
-      "endpoints": 1,
-      "gi_raw": "1",
-      "gi": 1.0,
-      "nl": 2,
-      "ne": 0.5,
-      "rank_gi": 282,
-      "rank_nl": 338,
-      "rank_ne": 33
-    },
-    {
-      "model_id": "x-ai/grok-build-0.1",
-      "display_name": "SpaceXAI: Grok Build 0.1",
-      "canonical_name": "Grok Build 0.1",
-      "vendor": "SpaceXAI",
-      "vendor_slug": "x-ai",
-      "released": "2026-05-20",
-      "slugs": [
-        "x-ai/grok-build-0.1"
-      ],
-      "endpoints": 4,
-      "gi_raw": "0.1",
-      "gi": 0.1,
-      "nl": 14,
-      "ne": 0.0071,
-      "rank_gi": 296,
-      "rank_nl": 147,
-      "rank_ne": 296
-    },
-    {
-      "model_id": "arcee-ai/trinity-large-thinking",
-      "display_name": "Arcee AI: Trinity Large Thinking",
-      "canonical_name": "Trinity Large Thinking",
-      "vendor": "Arcee AI",
-      "vendor_slug": "arcee-ai",
-      "released": "2026-04-01",
-      "slugs": [
-        "arcee-ai/trinity-large-thinking"
-      ],
-      "endpoints": 1,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 22,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 27,
-      "rank_ne": null
-    },
-    {
-      "model_id": "mistralai/mixtral-8x22b-instruct",
-      "display_name": "Mistral: Mixtral 8x22B Instruct",
-      "canonical_name": "Mixtral 8x22B Instruct",
-      "vendor": "Mistral",
-      "vendor_slug": "mistralai",
-      "released": "2024-04-17",
-      "slugs": [
-        "mistralai/mixtral-8x22b-instruct"
-      ],
-      "endpoints": 3,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 22,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 27,
-      "rank_ne": null
+      "nl": 7,
+      "ne": 0.1429,
+      "rank_gi": 253,
+      "rank_nl": 281,
+      "rank_ne": 217
     },
     {
       "model_id": "mistralai/voxtral-small-24b-2507",
@@ -6099,13 +5446,13 @@
       "slugs": [
         "mistralai/voxtral-small-24b-2507"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": null,
       "gi": null,
       "nl": 22,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 27,
+      "rank_nl": 21,
       "rank_ne": null
     },
     {
@@ -6124,7 +5471,7 @@
       "nl": 21,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 40,
+      "rank_nl": 30,
       "rank_ne": null
     },
     {
@@ -6137,32 +5484,13 @@
       "slugs": [
         "openai/gpt-oss-safeguard-20b"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": null,
       "gi": null,
       "nl": 21,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 40,
-      "rank_ne": null
-    },
-    {
-      "model_id": "tencent/hunyuan-a13b-instruct",
-      "display_name": "Tencent: Hunyuan A13B Instruct",
-      "canonical_name": "Hunyuan A13B Instruct",
-      "vendor": "Tencent",
-      "vendor_slug": "tencent",
-      "released": "2025-07-08",
-      "slugs": [
-        "tencent/hunyuan-a13b-instruct"
-      ],
-      "endpoints": 1,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 21,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 40,
+      "rank_nl": 30,
       "rank_ne": null
     },
     {
@@ -6181,7 +5509,7 @@
       "nl": 20,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 56,
+      "rank_nl": 43,
       "rank_ne": null
     },
     {
@@ -6200,7 +5528,7 @@
       "nl": 19,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 65,
+      "rank_nl": 55,
       "rank_ne": null
     },
     {
@@ -6219,7 +5547,7 @@
       "nl": 19,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 65,
+      "rank_nl": 55,
       "rank_ne": null
     },
     {
@@ -6238,26 +5566,45 @@
       "nl": 19,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 65,
+      "rank_nl": 55,
       "rank_ne": null
     },
     {
-      "model_id": "mistralai/mistral-large-2407",
-      "display_name": "Mistral Large 2407",
-      "canonical_name": "Mistral Large 2407",
+      "model_id": "mistralai/pixtral-large-2502",
+      "display_name": "Mistral: Pixtral Large 2502",
+      "canonical_name": "Pixtral Large 2502",
       "vendor": "Mistral",
       "vendor_slug": "mistralai",
-      "released": "2024-11-19",
+      "released": "2026-11-20",
       "slugs": [
-        "mistralai/mistral-large-2407"
+        "mistralai/pixtral-large-2502"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": null,
       "gi": null,
       "nl": 18,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 78,
+      "rank_nl": 67,
+      "rank_ne": null
+    },
+    {
+      "model_id": "ricursiveai/ripple-65b-preview",
+      "display_name": "Ricursive: Ripple 65B Preview",
+      "canonical_name": "Ripple 65B Preview",
+      "vendor": "Ricursive",
+      "vendor_slug": "ricursiveai",
+      "released": "2026-11-04",
+      "slugs": [
+        "ricursiveai/ripple-65b-preview"
+      ],
+      "endpoints": 1,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 18,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 67,
       "rank_ne": null
     },
     {
@@ -6268,15 +5615,16 @@
       "vendor_slug": "meta",
       "released": "2026-08-09",
       "slugs": [
-        "meta/muse-glimmer-30b"
+        "meta/muse-glimmer-30b",
+        "meta/muse-glimmer-30b:batch"
       ],
-      "endpoints": 2,
+      "endpoints": 4,
       "gi_raw": null,
       "gi": null,
       "nl": 16,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 102,
+      "rank_nl": 92,
       "rank_ne": null
     },
     {
@@ -6295,26 +5643,7 @@
       "nl": 16,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 102,
-      "rank_ne": null
-    },
-    {
-      "model_id": "cohere/north-mini-code",
-      "display_name": "Cohere: North Mini Code (free)",
-      "canonical_name": "North Mini Code",
-      "vendor": "Cohere",
-      "vendor_slug": "cohere",
-      "released": "2026-06-17",
-      "slugs": [
-        "cohere/north-mini-code:free"
-      ],
-      "endpoints": 1,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 15,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 125,
+      "rank_nl": 92,
       "rank_ne": null
     },
     {
@@ -6333,7 +5662,7 @@
       "nl": 15,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 125,
+      "rank_nl": 111,
       "rank_ne": null
     },
     {
@@ -6352,26 +5681,7 @@
       "nl": 15,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 125,
-      "rank_ne": null
-    },
-    {
-      "model_id": "mancer/weaver",
-      "display_name": "Mancer: Weaver (alpha)",
-      "canonical_name": "Weaver (alpha)",
-      "vendor": "Mancer",
-      "vendor_slug": "mancer",
-      "released": "2023-08-02",
-      "slugs": [
-        "mancer/weaver"
-      ],
-      "endpoints": 1,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 14,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 147,
+      "rank_nl": 111,
       "rank_ne": null
     },
     {
@@ -6385,13 +5695,13 @@
         "mistralai/codestral-2508",
         "mistralai/codestral-2508:batch"
       ],
-      "endpoints": 3,
+      "endpoints": 2,
       "gi_raw": null,
       "gi": null,
       "nl": 14,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 147,
+      "rank_nl": 135,
       "rank_ne": null
     },
     {
@@ -6410,45 +5720,46 @@
       "nl": 14,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 147,
+      "rank_nl": 135,
       "rank_ne": null
     },
     {
-      "model_id": "undi95/remm-slerp-l2-13b",
-      "display_name": "ReMM SLERP 13B",
-      "canonical_name": "ReMM SLERP 13B",
-      "vendor": "undi95",
-      "vendor_slug": "undi95",
-      "released": "2023-07-22",
+      "model_id": "google/gemini-helium",
+      "display_name": "Google: Gemini Helium",
+      "canonical_name": "Gemini Helium",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "released": "2026-12-18",
       "slugs": [
-        "undi95/remm-slerp-l2-13b"
+        "google/gemini-helium",
+        "google/gemini-helium:batch"
       ],
-      "endpoints": 2,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 14,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 147,
-      "rank_ne": null
-    },
-    {
-      "model_id": "mistralai/mistral-large",
-      "display_name": "Mistral Large",
-      "canonical_name": "Mistral Large",
-      "vendor": "Mistral",
-      "vendor_slug": "mistralai",
-      "released": "2024-02-26",
-      "slugs": [
-        "mistralai/mistral-large"
-      ],
-      "endpoints": 2,
+      "endpoints": 6,
       "gi_raw": null,
       "gi": null,
       "nl": 13,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 177,
+      "rank_nl": 162,
+      "rank_ne": null
+    },
+    {
+      "model_id": "radixark/daisyrose-27b",
+      "display_name": "RadixArk: DaisyRose 27B",
+      "canonical_name": "DaisyRose 27B",
+      "vendor": "RadixArk",
+      "vendor_slug": "radixark",
+      "released": "2026-11-21",
+      "slugs": [
+        "radixark/daisyrose-27b"
+      ],
+      "endpoints": 1,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 13,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 162,
       "rank_ne": null
     },
     {
@@ -6467,7 +5778,7 @@
       "nl": 13,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 177,
+      "rank_nl": 162,
       "rank_ne": null
     },
     {
@@ -6486,7 +5797,26 @@
       "nl": 13,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 177,
+      "rank_nl": 162,
+      "rank_ne": null
+    },
+    {
+      "model_id": "scaledown/toolcall-fast",
+      "display_name": "ScaleDown: Toolcall Fast (free)",
+      "canonical_name": "Toolcall Fast",
+      "vendor": "ScaleDown",
+      "vendor_slug": "scaledown",
+      "released": "2026-12-15",
+      "slugs": [
+        "scaledown/toolcall-fast:free"
+      ],
+      "endpoints": 1,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 13,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 162,
       "rank_ne": null
     },
     {
@@ -6498,7 +5828,7 @@
       "released": "2026-07-30",
       "slugs": [
         "thinkingmachines/inkling-small",
-        "thinkingmachines/inkling-small:free"
+        "thinkingmachines/inkling-small:batch"
       ],
       "endpoints": 2,
       "gi_raw": null,
@@ -6506,7 +5836,7 @@
       "nl": 13,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 177,
+      "rank_nl": 162,
       "rank_ne": null
     },
     {
@@ -6519,13 +5849,13 @@
       "slugs": [
         "gryphe/mythomax-l2-13b"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": null,
       "gi": null,
       "nl": 12,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 214,
+      "rank_nl": 200,
       "rank_ne": null
     },
     {
@@ -6544,7 +5874,7 @@
       "nl": 12,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 214,
+      "rank_nl": 200,
       "rank_ne": null
     },
     {
@@ -6558,13 +5888,34 @@
         "openai/gpt-oss-120b",
         "openai/gpt-oss-120b:batch"
       ],
-      "endpoints": 25,
+      "endpoints": 20,
       "gi_raw": null,
       "gi": null,
       "nl": 12,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 214,
+      "rank_nl": 200,
+      "rank_ne": null
+    },
+    {
+      "model_id": "amazon/ergo-1.0",
+      "display_name": "Amazon Ergo",
+      "canonical_name": "Amazon Ergo",
+      "vendor": "Amazon",
+      "vendor_slug": "amazon",
+      "released": "2026-12-01",
+      "slugs": [
+        "amazon/ergo-1.0",
+        "amazon/ergo-1.0:batch",
+        "amazon/ergo-1.0:tee"
+      ],
+      "endpoints": 14,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 11,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 216,
       "rank_ne": null
     },
     {
@@ -6577,13 +5928,13 @@
       "slugs": [
         "meta/muse-wonder"
       ],
-      "endpoints": 1,
+      "endpoints": 2,
       "gi_raw": null,
       "gi": null,
       "nl": 11,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 238,
+      "rank_nl": 216,
       "rank_ne": null
     },
     {
@@ -6603,7 +5954,7 @@
       "nl": 11,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 238,
+      "rank_nl": 216,
       "rank_ne": null
     },
     {
@@ -6622,7 +5973,7 @@
       "nl": 10,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 269,
+      "rank_nl": 241,
       "rank_ne": null
     },
     {
@@ -6641,7 +5992,7 @@
       "nl": 10,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 269,
+      "rank_nl": 241,
       "rank_ne": null
     },
     {
@@ -6660,7 +6011,26 @@
       "nl": 10,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 269,
+      "rank_nl": 241,
+      "rank_ne": null
+    },
+    {
+      "model_id": "meta/muse-ember",
+      "display_name": "Meta: Muse Ember",
+      "canonical_name": "Muse Ember",
+      "vendor": "Meta",
+      "vendor_slug": "meta",
+      "released": "2026-11-09",
+      "slugs": [
+        "meta/muse-ember"
+      ],
+      "endpoints": 2,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 10,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 241,
       "rank_ne": null
     },
     {
@@ -6679,7 +6049,7 @@
       "nl": 10,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 269,
+      "rank_nl": 241,
       "rank_ne": null
     },
     {
@@ -6698,7 +6068,7 @@
       "nl": 9,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 283,
+      "rank_nl": 255,
       "rank_ne": null
     },
     {
@@ -6717,7 +6087,7 @@
       "nl": 9,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 283,
+      "rank_nl": 255,
       "rank_ne": null
     },
     {
@@ -6736,7 +6106,7 @@
       "nl": 9,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 283,
+      "rank_nl": 255,
       "rank_ne": null
     },
     {
@@ -6755,7 +6125,7 @@
       "nl": 9,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 283,
+      "rank_nl": 255,
       "rank_ne": null
     },
     {
@@ -6774,7 +6144,7 @@
       "nl": 9,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 283,
+      "rank_nl": 255,
       "rank_ne": null
     },
     {
@@ -6793,7 +6163,26 @@
       "nl": 8,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 298,
+      "rank_nl": 271,
+      "rank_ne": null
+    },
+    {
+      "model_id": "scaledown/toolcall",
+      "display_name": "ScaleDown: Toolcall (free)",
+      "canonical_name": "Toolcall",
+      "vendor": "ScaleDown",
+      "vendor_slug": "scaledown",
+      "released": "2026-12-01",
+      "slugs": [
+        "scaledown/toolcall:free"
+      ],
+      "endpoints": 1,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 8,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 271,
       "rank_ne": null
     },
     {
@@ -6812,7 +6201,7 @@
       "nl": 7,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 309,
+      "rank_nl": 281,
       "rank_ne": null
     },
     {
@@ -6831,7 +6220,7 @@
       "nl": 7,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 309,
+      "rank_nl": 281,
       "rank_ne": null
     },
     {
@@ -6842,16 +6231,34 @@
       "vendor_slug": "thinkingmachines",
       "released": "2026-07-17",
       "slugs": [
-        "thinkingmachines/inkling",
-        "thinkingmachines/inkling:free"
+        "thinkingmachines/inkling"
       ],
-      "endpoints": 3,
+      "endpoints": 1,
       "gi_raw": null,
       "gi": null,
       "nl": 7,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 309,
+      "rank_nl": 281,
+      "rank_ne": null
+    },
+    {
+      "model_id": "nex-agi/nex-ic",
+      "display_name": "Nex AGI: Nex-IC",
+      "canonical_name": "Nex-IC",
+      "vendor": "Nex AGI",
+      "vendor_slug": "nex-agi",
+      "released": "2026-12-17",
+      "slugs": [
+        "nex-agi/nex-ic"
+      ],
+      "endpoints": 1,
+      "gi_raw": null,
+      "gi": null,
+      "nl": 6,
+      "ne": null,
+      "rank_gi": null,
+      "rank_nl": 300,
       "rank_ne": null
     },
     {
@@ -6870,26 +6277,7 @@
       "nl": 5,
       "ne": null,
       "rank_gi": null,
-      "rank_nl": 331,
-      "rank_ne": null
-    },
-    {
-      "model_id": "mistralai/mistral-saba",
-      "display_name": "Mistral: Saba",
-      "canonical_name": "Saba",
-      "vendor": "Mistral",
-      "vendor_slug": "mistralai",
-      "released": "2025-02-17",
-      "slugs": [
-        "mistralai/mistral-saba"
-      ],
-      "endpoints": 3,
-      "gi_raw": null,
-      "gi": null,
-      "nl": 4,
-      "ne": null,
-      "rank_gi": null,
-      "rank_nl": 336,
+      "rank_nl": 303,
       "rank_ne": null
     }
   ]
