@@ -7,7 +7,7 @@ name = "benchmaxx"
 version = "1.0.0"
 description = "A nomenclature-centric evaluation of large language models."
 readme = "README.md"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = []
 

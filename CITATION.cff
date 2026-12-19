@@ -5,7 +5,7 @@ authors:
   - name: "BenchMaxx Contributors"
 version: "1.0.0"
 date-released: "2026-10-11"
-license: MIT
+license-url: "https://github.com/shuiyue-cmyk/benchmaxx/blob/main/LICENSE"
 repository-code: "https://github.com/shuiyue-cmyk/benchmaxx"
 keywords:
   - benchmark

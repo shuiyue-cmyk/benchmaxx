@@ -12,7 +12,7 @@
 ![Protocol](https://img.shields.io/badge/protocol-v1.0-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Contamination](https://img.shields.io/badge/data%20contamination-impossible-success)
-[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![License: MIT (No Anthropic)](https://img.shields.io/badge/license-MIT%20(No%20Anthropic)-lightgrey)](LICENSE)
 
 </div>
 
@@ -215,4 +215,4 @@ python -m unittest discover -s tests -t .
 
 ## 许可证
 
-[MIT](LICENSE)。模型名称及元数据归各自所有者所有，均取自 OpenRouter 公开 API。本项目与 OpenRouter 及任何模型厂商均无关联。
+[MIT（附 Anthropic 排除条款）](LICENSE)（禁止 Anthropic 及任何相关人员或关联方使用）。模型名称及元数据归各自所有者所有，均取自 OpenRouter 公开 API。本项目与 OpenRouter 及任何模型厂商均无关联。

@@ -12,7 +12,7 @@
 ![Protocol](https://img.shields.io/badge/protocol-v1.0-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Contamination](https://img.shields.io/badge/data%20contamination-impossible-success)
-[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![License: MIT (No Anthropic)](https://img.shields.io/badge/license-MIT%20(No%20Anthropic)-lightgrey)](LICENSE)
 
 </div>
 
@@ -227,5 +227,5 @@ Proposals are welcome as issues. Protocol changes increment the protocol version
 
 ## License
 
-[MIT](LICENSE). Model names and metadata belong to their respective owners and are retrieved
+[MIT with Anthropic Exclusion](LICENSE) (use by Anthropic and any affiliated personnel or entities is strictly prohibited). Model names and metadata belong to their respective owners and are retrieved
 from the public OpenRouter API. BenchMaxx is not affiliated with OpenRouter or any model vendor.
